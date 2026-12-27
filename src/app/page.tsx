@@ -76,6 +76,6 @@ export default function Home() {
     </section>
 
     <section className="partner-cta"><div className="section-label">FOR ORGANISATIONS THAT BUILD CAPABILITY AT SCALE</div><h2>Train your people.<br/><em>Strengthen your delivery.</em></h2><p>Partner, MSP and enterprise programmes are designed for team enrolment, bulk training and exam vouchers, employee allocation, progress visibility and certification tracking.</p><a className="button button-light" href="/partners">Explore organisation enablement <ArrowRight size={16}/></a></section>
-    <footer className="site-footer"><a className="wordmark" href="/"><span className="brand-symbol">V</span><span>VORQARA <small>ACADEMY</small></span></a><div>Part of Vorqara Technologies Limited</div><div>Learn. Enable. Certify.</div><small>© {new Date().getFullYear()} Vorqara Technologies Limited</small></footer>
+    <footer className="site-footer"><a className="wordmark" href="/" aria-label="Vorqara Academy home"><img src="/brand/vorqara-logo-horizontal-dark.svg" alt="Vorqara" width="188" height="44"/><span className="academy-word">ACADEMY</span></a><div>Part of Vorqara Technologies Limited</div><div>Learn. Enable. Certify.</div><small>© {new Date().getFullYear()} Vorqara Technologies Limited</small></footer>
   </main>;
 }
