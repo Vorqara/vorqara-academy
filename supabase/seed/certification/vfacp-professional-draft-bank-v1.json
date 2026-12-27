@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-121",
+      "prompt": "A production release is blocked because Forge detects a critical vulnerable dependency. The engineering team says the package is present only in a dormant administrative feature. What should the release authority do?",
+      "options": [
+        "Validate the exact artifact, feature reachability and exposure, apply the release policy and require an independently approved time-bound exception if risk is accepted",
+        "Suppress the finding globally",
+        "Release immediately because the feature is dormant",
+        "Delete the dependency from the SBOM"
+      ],
+      "answer_key": "A",
+      "explanation": "The decision should use evidence about the released artifact and reachability while preserving accountable risk acceptance.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-122",
+      "prompt": "A team fixes a vulnerable package in the main branch, but the release pipeline deploys a cached image from the previous build. What should Forge enforce?",
+      "options": [
+        "Trust the main branch scan",
+        "Verify the immutable artifact digest and provenance at deployment, and block any image that does not match the scanned and approved build",
+        "Change the image tag",
+        "Close all package findings"
+      ],
+      "answer_key": "B",
+      "explanation": "Source remediation is not sufficient if the deployed artifact remains the old vulnerable image.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-123",
+      "prompt": "A SAST rule reports a critical command injection, but the developer claims the input is validated by a custom library. What should the reviewer require?",
+      "options": [
+        "A verbal confirmation",
+        "A screenshot of the library",
+        "Data-flow and test evidence showing the validation is effective for all reachable paths and that shell interpretation cannot be manipulated",
+        "A change to the finding title"
+      ],
+      "answer_key": "C",
+      "explanation": "A claimed validation library must be assessed in the actual data flow and tested against bypasses.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-124",
+      "prompt": "A security team discovers that a CI runner used by several repositories had access to a deployment token and was compromised through a pull-request script. What should happen?",
+      "options": [
+        "Restart the runner and continue",
+        "Only notify the repository owner",
+        "Delete the pull request",
+        "Revoke the deployment token, isolate and rebuild runners, assess affected repositories and artifacts, review deployment activity and separate untrusted scan jobs from secret-bearing release jobs"
+      ],
+      "answer_key": "D",
+      "explanation": "Runner compromise can affect every repository and credential available to it; containment must cover tokens, artifacts and shared execution boundaries.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-125",
+      "prompt": "A customer wants to release a hotfix while the vulnerability intelligence feed is unavailable. The last signed feed is 12 days old and policy requires freshness within 7 days. What should happen?",
+      "options": [
+        "Apply the documented stale-intelligence exception process with independent approval and compensating controls, or defer release; do not silently treat stale data as current",
+        "Assume no new vulnerabilities exist",
+        "Disable the freshness policy",
+        "Mark the feed as current"
+      ],
+      "answer_key": "A",
+      "explanation": "Stale intelligence fails the defined evidence requirement and needs an explicit risk decision.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-126",
+      "prompt": "A scan reports a critical vulnerability in a base image used by 40 services. What is the most effective response?",
+      "options": [
+        "Open 40 unrelated tickets with no shared context",
+        "Identify the base image lineage, prioritise affected deployed artifacts, update the maintained base image and coordinate rebuild/verification across consumers",
+        "Suppress the finding in every repository",
+        "Wait for each service team to discover it"
+      ],
+      "answer_key": "B",
+      "explanation": "A shared base-image remediation can reduce risk across many services, with per-artifact verification.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-127",
+      "prompt": "A developer asks for a suppression because the scanner's rule is wrong for a specific framework version. What should Forge require?",
+      "options": [
+        "Disable the rule globally",
+        "Close all findings from that framework",
+        "Reproducible evidence, affected version scope, reviewer approval and an expiry or rule correction plan",
+        "A note that the developer disagrees"
+      ],
+      "answer_key": "C",
+      "explanation": "A version-specific false positive needs evidence and narrow scope while the detection rule is corrected.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-128",
+      "prompt": "A production artifact passes SAST and SCA, but no DAST or API security testing ran although policy requires it. What should Forge report?",
+      "options": [
+        "Clean",
+        "Passed with no caveat",
+        "A warning that can be hidden",
+        "Incomplete required coverage and a blocked or exception-gated release decision"
+      ],
+      "answer_key": "D",
+      "explanation": "Passing some engines does not satisfy a policy requiring all specified checks.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-129",
+      "prompt": "A security engineer discovers that an SBOM uploaded by a supplier describes a different artifact digest than the one delivered. What should happen?",
+      "options": [
+        "Reject or quarantine the SBOM evidence, verify the delivered artifact independently and request a corrected provenance-bound SBOM",
+        "Accept it because the supplier is trusted",
+        "Change the digest in the SBOM manually",
+        "Ignore the mismatch"
+      ],
+      "answer_key": "A",
+      "explanation": "An SBOM that does not match the delivered artifact cannot support reliable component assurance.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-130",
+      "prompt": "A team wants to deploy an emergency exception for one vulnerable artifact. The exception is approved, but the deployment system reuses the exception for the next release. What is the flaw?",
+      "options": [
+        "The exception approval was too fast",
+        "The exception was not bound to an immutable artifact digest and release identity",
+        "The vulnerability is too severe",
+        "The scanner is too slow"
+      ],
+      "answer_key": "B",
+      "explanation": "Exceptions must be artifact-specific so they cannot silently carry forward to later builds.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-131",
+      "prompt": "A customer finds that the same vulnerability appears under different IDs from SAST and DAST. What should the analyst do?",
+      "options": [
+        "Delete one finding",
+        "Suppress both",
+        "Correlate evidence and root cause while preserving each source result, then manage a linked remediation record",
+        "Change both severities to low"
+      ],
+      "answer_key": "C",
+      "explanation": "Correlation can reduce duplicate work without discarding distinct evidence or test context.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-132",
+      "prompt": "A production deployment is blocked because Forge cannot verify the provenance signature on the artifact. The release manager says the build is known. What is the correct action?",
+      "options": [
+        "Allow deployment based on familiarity",
+        "Disable signature verification",
+        "Change the artifact name",
+        "Treat provenance as unverified and block or use a formal emergency exception while restoring the trusted attestation chain"
+      ],
+      "answer_key": "D",
+      "explanation": "Trust in the build process must be established cryptographically; familiarity is not evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
