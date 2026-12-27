@@ -10,7 +10,7 @@ export default function ProfessionalCertificationExam(){
   const [attempt,setAttempt]=useState<Attempt|null>(null);
   const [answers,setAnswers]=useState<Record<string,string>>({});
   const [seconds,setSeconds]=useState(0);
-  const [busy,setBusy]=useState(false);
+  const [busy,setBusy]=useState(false);\n  const [autoSubmitTriggered,setAutoSubmitTriggered]=useState(false);
   const [result,setResult]=useState<any>(null);
   const [error,setError]=useState("");
   async function start(){
@@ -18,7 +18,7 @@ export default function ProfessionalCertificationExam(){
     const response=await fetch("/api/academy/certifications/start",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({programId:id})});
     const data=await response.json().catch(()=>({}));
     if(!response.ok){setError(data.error||"Unable to start examination.");setBusy(false);return;}
-    setAttempt(data);setSeconds(Math.max(0,Math.floor((new Date(data.deadline_at).getTime()-Date.now())/1000)));setAnswers({});setBusy(false);
+    setAttempt(data);setSeconds(Math.max(0,Math.floor((new Date(data.deadline_at).getTime()-Date.now())/1000)));setAnswers({});setAutoSubmitTriggered(false);setBusy(false);
   }
   async function submit(){
     if(!attempt||busy||result)return;
@@ -29,7 +29,7 @@ export default function ProfessionalCertificationExam(){
     setBusy(false);
   }
   useEffect(()=>{if(!attempt||result||seconds<=0)return;const timer=setInterval(()=>setSeconds(s=>Math.max(0,s-1)),1000);return()=>clearInterval(timer)},[attempt,result,seconds]);
-  useEffect(()=>{if(attempt&&seconds===0&&!result&&!busy)submit()},[attempt,seconds,result,busy]);
+  useEffect(()=>{if(attempt&&seconds===0&&!result&&!busy&&!autoSubmitTriggered)submit()},[attempt,seconds,result,busy,autoSubmitTriggered]);
   const fmt=(n:number)=>String(Math.floor(n/60)).padStart(2,"0")+":"+String(n%60).padStart(2,"0");
   return <main className="exam-shell">
     <header className="dash-header"><Link href="/" className="auth-logo"><img src="/brand/vorqara-logo-horizontal-dark.svg" width="155" alt="Vorqara"/><b>ACADEMY</b></Link><nav><Link href="/dashboard">My workspace</Link><Link href="/certifications">Certifications</Link></nav></header>
