@@ -6,7 +6,7 @@ The `/organization` workspace supports three organisation kinds: channel partner
 ## Free team course assignment
 - Organisation owners, organisation administrators and training administrators can assign published courses that are explicitly marked free.
 - Administrators select one or more active organisation members and the course.
-- The server validates organisation membership, course publication/free status, role and selected learner list. Assignments can be marked mandatory or optional and can carry an optional due date; these values are retained in the assignment history.
+- The server validates organisation membership, course publication/free status, role and selected learner list. Assignments can be marked mandatory or optional and can carry an optional due date; these values are retained in the assignment history. Authorised organisation administrators and auditors can export learning-progress and certification-record CSV reports.
 - Enrolments are created or linked to the selected organisation, and the assignment history records who assigned the course and when.
 - Learner progress is visible in the organisation workspace alongside the existing course completion and certificate reports.
 - Direct client reads/writes of the assignment table are denied. All operations use authenticated RPCs with internal role checks and audit events.
@@ -21,6 +21,6 @@ This implementation assigns only courses already marked free in the Academy cata
 - Automated product-subscription entitlement sync and product-scoped training access.
 - Paid bulk voucher checkout and invoice/payment reconciliation after Paystack integration.
 - Email delivery of invitations after branded Academy email configuration.
-- CSV/XLSX reporting export and scheduled corporate learning reports.
+- XLSX reporting export and scheduled corporate learning reports (CSV export is available).
 - Organisation-level learning plans with due dates and mandatory course assignments.
 - Authenticated end-to-end tests with separate owner, admin, training-admin, auditor and learner accounts.
