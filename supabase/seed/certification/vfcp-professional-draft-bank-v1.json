@@ -25,10 +25,10 @@
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 12,
+      "A": 20,
       "B": 12,
       "C": 12,
-      "D": 11
+      "D": 3
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -42,7 +42,7 @@
         "Disable health reporting to reduce alert volume",
         "Push a more permissive policy to the entire fleet without testing"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "A staged rollout is a control, not a guarantee. Halt promotion, establish the regression’s scope and recover through a tested rollback or corrective release.",
       "domain": "technical",
       "difficulty": "professional",
@@ -52,7 +52,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000002-f20c-4a01-9a01-000000000002",
@@ -73,7 +73,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000003-f20c-4a01-9a01-000000000003",
@@ -84,7 +84,7 @@
         "Keep the old credential active indefinitely to avoid disruption",
         "Reuse the same credential across all customer organisations"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "Credential rotation must invalidate exposed material, scope replacement credentials and monitor the transition to avoid both compromise and avoidable fleet disruption.",
       "domain": "technical",
       "difficulty": "professional",
@@ -94,7 +94,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000004-f20c-4a01-9a01-000000000004",
@@ -105,7 +105,7 @@
         "Authenticate the endpoint, retrieve the currently authorised policy and apply it with version and integrity checks",
         "Apply whichever policy was cached most recently without checking authority"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "Offline endpoints may have stale policy. On reconnection, establish identity and apply the current authorised, integrity-checked version with observable status.",
       "domain": "technical",
       "difficulty": "professional",
@@ -115,7 +115,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000005-f20c-4a01-9a01-000000000005",
@@ -136,7 +136,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000006-f20c-4a01-9a01-000000000006",
@@ -147,7 +147,7 @@
         "Disable certificate validation to see whether the policy downloads",
         "Mark the endpoint compliant because it authenticated"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Separate assignment, transport, integrity validation and local application to isolate the failing stage without weakening trust controls.",
       "domain": "technical",
       "difficulty": "professional",
@@ -157,7 +157,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000007-f20c-4a01-9a01-000000000007",
@@ -168,7 +168,7 @@
         "Expose isolation to all users and rely on training",
         "Let the endpoint user decide whether the action is authorised"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "Disruptive containment should be limited by role and policy, with approval and audit evidence appropriate to the customer’s risk model.",
       "domain": "technical",
       "difficulty": "professional",
@@ -178,7 +178,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000008-f20c-4a01-9a01-000000000008",
@@ -189,7 +189,7 @@
         "Compare agent build, platform support matrix, permissions and collection errors for the affected Linux versions",
         "Assume the Linux devices are compromised"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "The symptom is platform-specific; compare supported versions and collection prerequisites before making fleet-wide policy changes or inferring compromise.",
       "domain": "technical",
       "difficulty": "professional",
@@ -199,7 +199,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000009-f20c-4a01-9a01-000000000009",
@@ -220,7 +220,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000010-f20c-4a01-9a01-000000000010",
@@ -231,7 +231,7 @@
         "The endpoint has never enrolled",
         "The endpoint is confirmed compromised"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Different signals describe different properties. A current heartbeat proves recent communication, not that every inventory component is current.",
       "domain": "technical",
       "difficulty": "professional",
@@ -241,7 +241,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000011-f20c-4a01-9a01-000000000011",
@@ -252,7 +252,7 @@
         "Send unauthenticated webhook messages to a public endpoint",
         "Allow the receiving system to query every tenant without scope checks"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "Reliable integrations need authentication, narrow authorisation, stable schemas and safe retry semantics while preserving tenant boundaries.",
       "domain": "technical",
       "difficulty": "professional",
@@ -262,7 +262,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000012-f20c-4a01-9a01-000000000012",
@@ -273,7 +273,7 @@
         "Separate the purposes, assess legal and policy authority, minimise collection and define distinct access and retention controls",
         "Enable all available collection fields by default"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "Security telemetry should not silently become general employee surveillance. Purpose limitation, minimisation, access segregation and retention governance are required.",
       "domain": "technical",
       "difficulty": "professional",
@@ -283,7 +283,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000013-f20c-4a01-9a01-000000000013",
@@ -304,7 +304,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000014-f20c-4a01-9a01-000000000014",
@@ -315,7 +315,7 @@
         "Ignore the remaining devices until the next quarter",
         "Lower the success threshold without customer approval"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Aggregate percentages can hide high-impact exceptions. Completion criteria should account for asset criticality and unresolved failures.",
       "domain": "technical",
       "difficulty": "professional",
@@ -325,7 +325,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000015-f20c-4a01-9a01-000000000015",
@@ -336,7 +336,7 @@
         "Allow endpoints to download unsigned binaries from any mirror",
         "Require administrators to disable endpoint protection during every update"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "A secure update chain authenticates the publisher and package, limits distribution trust, stages changes and provides a recovery mechanism.",
       "domain": "technical",
       "difficulty": "professional",
@@ -346,7 +346,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000016-f20c-4a01-9a01-000000000016",
@@ -357,7 +357,7 @@
         "The request is queued or pending delivery; endpoint-side enforcement remains unconfirmed until acknowledged",
         "Isolation succeeded because the API accepted the request"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "Command acceptance by the control plane is not proof of endpoint execution. Status must distinguish requested, delivered, applied and verified states.",
       "domain": "technical",
       "difficulty": "professional",
@@ -367,7 +367,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000017-f20c-4a01-9a01-000000000017",
@@ -388,7 +388,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000018-f20c-4a01-9a01-000000000018",
@@ -399,7 +399,7 @@
         "Ask the customer to disable its firewall permanently",
         "Route all endpoint traffic through an unauthenticated public proxy"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Network requirements should be explicit and minimal. Validate only the required destinations and protocols within the customer’s controls.",
       "domain": "technical",
       "difficulty": "professional",
@@ -409,7 +409,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000019-f20c-4a01-9a01-000000000019",
@@ -420,7 +420,7 @@
         "Use hostname alone as the unique identifier",
         "Merge both records automatically"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "Hostnames are not guaranteed unique. Resolve identity using the stable enrolled identifier and corroborating evidence before changing records.",
       "domain": "technical",
       "difficulty": "professional",
@@ -430,7 +430,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000020-f20c-4a01-9a01-000000000020",
@@ -441,7 +441,7 @@
         "Use a defined change window, staged rings, health gates, exception handling and rollback criteria",
         "Upgrade every device immediately regardless of business criticality"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "A maintenance window is only one control. Staging, health gates and explicit rollback conditions limit impact if the upgrade regresses.",
       "domain": "technical",
       "difficulty": "professional",
@@ -451,7 +451,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000021-f20c-4a01-9a01-000000000021",
@@ -472,7 +472,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000022-f20c-4a01-9a01-000000000022",
@@ -483,7 +483,7 @@
         "Disabling retries entirely",
         "Sending each retry with a new event identifier"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Retries are necessary for reliability, but stable event IDs and idempotent handling prevent repeated delivery from creating duplicate cases.",
       "domain": "technical",
       "difficulty": "professional",
@@ -493,7 +493,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000023-f20c-4a01-9a01-000000000023",
@@ -504,7 +504,7 @@
         "Remove isolation without checking the incident or approval policy",
         "Ask the user to disable the agent"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "Containment changes require controlled review. Any release should be authorised, risk-assessed and auditable, with the endpoint’s state verified.",
       "domain": "technical",
       "difficulty": "professional",
@@ -514,7 +514,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000024-f20c-4a01-9a01-000000000024",
@@ -525,7 +525,7 @@
         "Segment-specific DNS, routing, proxy, TLS and agent communication results compared with a healthy segment",
         "The number of employees in the region"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "A regional network path issue should be investigated with comparable connectivity evidence across affected and healthy segments.",
       "domain": "technical",
       "difficulty": "professional",
@@ -535,7 +535,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000025-f20c-4a01-9a01-000000000025",
@@ -556,7 +556,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000026-f20c-4a01-9a01-000000000026",
@@ -567,7 +567,7 @@
         "The employee’s private browsing history",
         "A copy of every file on the endpoint"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Targeted diagnostic evidence can isolate the fault while avoiding unnecessary collection of personal information.",
       "domain": "technical",
       "difficulty": "professional",
@@ -577,7 +577,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000027-f20c-4a01-9a01-000000000027",
@@ -588,7 +588,7 @@
         "Count all stale endpoints as compliant",
         "Treat all stale endpoints as failed without context"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "A trustworthy report exposes coverage gaps and freshness, rather than hiding missing data or making unsupported compliance claims.",
       "domain": "technical",
       "difficulty": "professional",
@@ -598,7 +598,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000028-f20c-4a01-9a01-000000000028",
@@ -609,7 +609,7 @@
         "Define a minimal field mapping, scoped authentication, controlled sync direction and auditable error handling",
         "Send every available endpoint field regardless of purpose"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "Integrations should expose only necessary fields and enforce scoped access, with clear sync behaviour and observable failures.",
       "domain": "technical",
       "difficulty": "professional",
@@ -619,7 +619,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000029-f20c-4a01-9a01-000000000029",
@@ -640,7 +640,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000030-f20c-4a01-9a01-000000000030",
@@ -651,7 +651,7 @@
         "Disable all policy enforcement",
         "Manually edit each endpoint’s local configuration"
       ],
-      "answer_key": "B",
+      "answer_key": "A",
       "explanation": "Resolve the source of conflicting assignment logic and verify the simplified policy model against representative devices.",
       "domain": "technical",
       "difficulty": "professional",
@@ -661,7 +661,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000031-f20c-4a01-9a01-000000000031",
@@ -672,7 +672,7 @@
         "Always trust the Flock dashboard without question",
         "Delete the native management report"
       ],
-      "answer_key": "C",
+      "answer_key": "B",
       "explanation": "Posture discrepancies can arise from differing definitions or timestamps. Reconcile evidence and provenance before assigning compliance.",
       "domain": "technical",
       "difficulty": "professional",
@@ -682,7 +682,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000032-f20c-4a01-9a01-000000000032",
@@ -693,7 +693,7 @@
         "Provide a read-only, tenant-scoped role and verify that mutation APIs enforce the same restriction",
         "Give the partner tenant-owner privileges and ask them not to use them"
       ],
-      "answer_key": "D",
+      "answer_key": "C",
       "explanation": "Read-only access must be enforced server-side for every operation, not merely presented as a limited dashboard.",
       "domain": "technical",
       "difficulty": "professional",
@@ -703,7 +703,7 @@
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internal AI-assisted review corrected the answer-key mapping and rechecked the selected option against the rationale. Owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "00000033-f20c-4a01-9a01-000000000033",
