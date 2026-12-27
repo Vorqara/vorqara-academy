@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 84,
+    "total": 96,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 21,
-      "B": 21,
-      "C": 21,
-      "D": 21
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1787,6 +1787,258 @@
       ],
       "answer_key": "D",
       "explanation": "Custom extensions should inherit only the project permissions required for their task.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-085",
+      "prompt": "A customer wants to scale Forge across thousands of repositories while maintaining consistent finding identity and ownership. What should the architecture provide?",
+      "options": [
+        "Stable finding fingerprints, repository/project hierarchy, ownership mapping, deduplicated component correlation and lifecycle history",
+        "One global finding title field",
+        "A separate unrelated database for every repository",
+        "Manual assignment by email"
+      ],
+      "answer_key": "A",
+      "explanation": "Stable identifiers and ownership relationships allow findings to remain traceable as repositories and components scale.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-086",
+      "prompt": "A customer requires that source snippets be accessible only to the project team, while enterprise risk analysts can see finding metadata. What is the best data model?",
+      "options": [
+        "One shared role for all analysts",
+        "Separate source-evidence access from finding metadata access, with project-scoped authorization, redaction and audited retrieval",
+        "Copy all snippets into global analytics",
+        "Hide snippets only in the UI"
+      ],
+      "answer_key": "B",
+      "explanation": "Source content and finding metadata have different sensitivity levels and should have distinct permissions.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-087",
+      "prompt": "Forge must support both synchronous pull-request checks and asynchronous deep scans. Which architecture is appropriate?",
+      "options": [
+        "Run every scan in the pull-request request thread",
+        "Use a single worker with no priority",
+        "Separate fast incremental checks from queued deep analysis, expose clear job states and enforce release policy on required coverage",
+        "Scan only when the developer asks"
+      ],
+      "answer_key": "C",
+      "explanation": "Different scan workloads need separate execution paths and transparent coverage semantics.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-088",
+      "prompt": "A customer wants to ensure that a release gate cannot be bypassed by deploying an artifact outside the Forge pipeline. What is required?",
+      "options": [
+        "A reminder to developers",
+        "A policy document only",
+        "A scan badge in the repository",
+        "Deployment-side verification of signed artifact provenance and policy attestation against the exact digest before promotion"
+      ],
+      "answer_key": "D",
+      "explanation": "A secure release gate must be enforced at deployment, not only inside the source pipeline.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-089",
+      "prompt": "A customer wants to run Forge inside a sovereign cloud with no cross-border source or finding transfer. What should the product support?",
+      "options": [
+        "Regional control and execution planes, local data custody and key management, residency-aware telemetry and customer-controlled support access",
+        "A global data lake with tenant tags",
+        "A requirement to export all scan results to SaaS",
+        "A vendor VPN into the region"
+      ],
+      "answer_key": "A",
+      "explanation": "Sovereignty requires end-to-end control of execution, data, keys, telemetry and support boundaries.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-090",
+      "prompt": "A customer needs to manage custom vulnerability rules while preventing one team's rule change from affecting all projects. What is appropriate?",
+      "options": [
+        "A single global editable rule set",
+        "Versioned policy packs with scoped assignment, protected baselines, approval and staged rollout",
+        "A shared administrator account",
+        "A local text file with no audit"
+      ],
+      "answer_key": "B",
+      "explanation": "Policy pack versioning and scope prevent accidental or unauthorised global impact.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-091",
+      "prompt": "A Forge worker must access an internal source repository and a package registry but no other internal services. What should network policy enforce?",
+      "options": [
+        "Flat network connectivity",
+        "A public internet proxy",
+        "Explicit egress allowlists and scoped service routes for the required repository and registry endpoints only",
+        "A shared VPN for all workers"
+      ],
+      "answer_key": "C",
+      "explanation": "Worker network access should be restricted to the minimum services needed for the scan.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-092",
+      "prompt": "A customer wants to compare findings across projects without exposing source code or secrets. What should the analytics layer use?",
+      "options": [
+        "Full source archives",
+        "Raw build environment variables",
+        "Unredacted command logs",
+        "Minimised finding and component metadata with tenant/project authorization and aggregation controls"
+      ],
+      "answer_key": "D",
+      "explanation": "Cross-project analytics can be useful without centralising sensitive source or execution secrets.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-093",
+      "prompt": "A customer needs to recover Forge findings after accidental deletion without restoring unrelated tenants. What capability is required?",
+      "options": [
+        "Tenant-scoped point-in-time recovery with integrity validation and audit of restoration actions",
+        "A full platform database restore only",
+        "A manual re-entry spreadsheet",
+        "A public export file"
+      ],
+      "answer_key": "A",
+      "explanation": "Tenant-scoped recovery reduces collateral impact and preserves isolation.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-094",
+      "prompt": "A custom scanner returns a malformed severity value that would bypass the release gate. What should Forge do?",
+      "options": [
+        "Treat unknown severity as informational",
+        "Validate and quarantine malformed results, apply safe policy semantics for missing data and alert on integration errors",
+        "Convert every malformed result to low",
+        "Ignore the source scanner"
+      ],
+      "answer_key": "B",
+      "explanation": "Malformed external data should not weaken policy; safe validation and quarantine preserve gate integrity.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-095",
+      "prompt": "A customer wants to prove that all production services are covered by Forge scanning. What evidence should be assembled?",
+      "options": [
+        "A list of repository names",
+        "A count of completed scans",
+        "Asset-to-repository and artifact mapping, scan coverage by required engine, freshness, exclusions and exception approvals",
+        "A screenshot of the homepage"
+      ],
+      "answer_key": "C",
+      "explanation": "Coverage assurance requires mapping business services to code and artifacts and identifying any unscanned scope.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-096",
+      "prompt": "A customer requires that Forge can be operated by an MSP without the MSP accessing customer source code. What model is strongest?",
+      "options": [
+        "MSP receives global repository admin",
+        "Customer shares source archives with the MSP",
+        "MSP uses a shared customer account",
+        "Customer-controlled workers and source access with MSP-scoped policy/operations roles and minimised findings access"
+      ],
+      "answer_key": "D",
+      "explanation": "An MSP can administer policy and reporting without source custody if execution and data access remain customer-controlled.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
