@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 96,
+    "total": 108,
     "technical": 60,
-    "architecture": 36,
+    "architecture": 48,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 24,
-      "B": 24,
-      "C": 24,
-      "D": 24
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 27
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2039,6 +2039,258 @@
       ],
       "answer_key": "D",
       "explanation": "High-risk decisions need measurable freshness and defined handling for stale or unavailable attributes.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-097",
+      "prompt": "A customer requires an identity service that can be operated by the customer without vendor access, while still receiving signed updates and support. Which architecture best meets this?",
+      "options": [
+        "Customer-operated control and data plane, signed and verifiable update artifacts, customer-controlled promotion and explicit time-bound support grants",
+        "Permanent vendor administrator access with a customer approval email",
+        "A shared vendor credential stored in the customer environment",
+        "Unverified update packages downloaded from a public file share"
+      ],
+      "answer_key": "A",
+      "explanation": "Customer autonomy and supportability are compatible through signed releases and customer-controlled access.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-098",
+      "prompt": "A global enterprise needs to separate identity lifecycle processing from interactive authentication so connector backlogs do not delay sign-in. What is the best architecture?",
+      "options": [
+        "Make authentication synchronously call every provisioning connector",
+        "Decouple lifecycle event processing and target provisioning from authentication, with clear state consistency and bounded authorization dependencies",
+        "Disable provisioning when users sign in",
+        "Use one database transaction across every connected application"
+      ],
+      "answer_key": "B",
+      "explanation": "Separating asynchronous lifecycle work from interactive authentication protects sign-in availability while preserving state semantics.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-099",
+      "prompt": "A customer wants to provide cross-subsidiary access while preventing unrestricted identity visibility between entities. What should the design support?",
+      "options": [
+        "One global directory view for every administrator",
+        "Email-based access with no role restrictions",
+        "Explicit cross-entity relationship and entitlement objects, purpose-bound visibility and auditable approval within tenant boundaries",
+        "A shared identity for employees who work across subsidiaries"
+      ],
+      "answer_key": "C",
+      "explanation": "Cross-entity access should be represented as an explicit governed relationship rather than broad directory visibility.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-100",
+      "prompt": "A customer requires a verifiable audit trail for every access decision across federated applications. What is the best architecture?",
+      "options": [
+        "Store only the final allow/deny value",
+        "Ask each application to send an unstructured email",
+        "Keep audit records only in the browser",
+        "Correlate identity provider decisions with relying-party context, policy versions, entitlement provenance and target-side outcomes using stable event identifiers"
+      ],
+      "answer_key": "D",
+      "explanation": "Correlated evidence connects central identity decisions to the actual relying-party context and outcome.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-101",
+      "prompt": "An enterprise needs to enforce tenant-specific encryption and data deletion while using shared compute infrastructure. Which design is strongest?",
+      "options": [
+        "Tenant-scoped cryptographic keys and authorization boundaries with data lifecycle mapping across shared storage, replicas, backups and archives",
+        "One shared encryption key for every tenant",
+        "Rely only on tenant IDs in application queries",
+        "Delete tenant rows from the primary database only"
+      ],
+      "answer_key": "A",
+      "explanation": "Cryptographic separation and complete data lifecycle mapping provide stronger isolation and deletion assurance than logical labels alone.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-102",
+      "prompt": "A customer wants to ensure that changes to identity policy are reviewed and tested before they affect production. What should be implemented?",
+      "options": [
+        "Direct editing of live database rows",
+        "Versioned policy-as-code with schema validation, peer review, test fixtures, approval and staged promotion/rollback",
+        "A monthly email summary",
+        "A policy document that is not connected to deployment"
+      ],
+      "answer_key": "B",
+      "explanation": "Policy-as-code creates a controlled, testable path from change proposal to production enforcement.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-103",
+      "prompt": "A customer wants to use biometric authentication on mobile devices but retain central identity governance. What is the correct architecture?",
+      "options": [
+        "Store raw biometric templates centrally in Entry",
+        "Treat a successful biometric prompt as permanent administrator approval",
+        "Use platform-backed authenticators and cryptographic assertions, while Entry governs credential registration, recovery, policy and session lifecycle",
+        "Allow users to upload biometric images to their profile"
+      ],
+      "answer_key": "C",
+      "explanation": "Biometric matching should remain within trusted platform authenticators; central governance manages the resulting credential and access lifecycle.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-104",
+      "prompt": "An enterprise wants to ensure that a compromised region cannot export all identity records through a global reporting interface. What should be enforced?",
+      "options": [
+        "A warning banner on exports",
+        "A hidden export button",
+        "A global administrator password",
+        "Region- and tenant-aware server-side authorization, minimised reporting schemas, export approval and auditable destination controls"
+      ],
+      "answer_key": "D",
+      "explanation": "Global reporting should not bypass regional and tenant data boundaries.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-105",
+      "prompt": "A customer needs to preserve identity lifecycle integrity while migrating from an old HR source to a new one. What should the migration plan include?",
+      "options": [
+        "Attribute authority transition, stable identity correlation, effective dates, version handling, parallel validation and controlled cutover/rollback",
+        "Replace all identities with new random IDs",
+        "Allow both sources to overwrite every attribute during transition",
+        "Delete old HR records before reconciliation"
+      ],
+      "answer_key": "A",
+      "explanation": "Source migration must preserve identity continuity and define when each source becomes authoritative.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-106",
+      "prompt": "A customer wants to guarantee that a partner identity cannot access a tenant after its sponsorship ends. What architecture should enforce?",
+      "options": [
+        "A quarterly email to the partner",
+        "Sponsor-linked lifecycle and delegation revocation, including sessions/tokens, target application grants and verified expiry",
+        "A change to the partner's display name",
+        "A public list of approved partners"
+      ],
+      "answer_key": "B",
+      "explanation": "Partner access must be coupled to sponsor and relationship lifecycle, with full revocation verification.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-107",
+      "prompt": "An enterprise requires that identity analytics cannot re-identify users from aggregated reports without approval. What should the design include?",
+      "options": [
+        "Export raw identity keys with every aggregate",
+        "Allow analysts to join reports with any production table",
+        "Aggregation thresholds, pseudonymisation or tokenisation, restricted join capability, access logging and governed re-identification approval",
+        "A shared analytics administrator account"
+      ],
+      "answer_key": "C",
+      "explanation": "Privacy-preserving analytics need controls over granularity, joins and any re-identification path.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-108",
+      "prompt": "A customer wants to verify that a failover region has the same effective policy as the primary before taking authority. What should be used?",
+      "options": [
+        "A manual statement from the regional administrator",
+        "A count of policy records only",
+        "A screenshot of the policy list",
+        "Versioned policy integrity checks, dependency readiness, replication-lag thresholds and promotion gates before write authority is transferred"
+      ],
+      "answer_key": "D",
+      "explanation": "Failover promotion should be evidence-based and verify both policy state and its dependencies.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
