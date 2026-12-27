@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 132,
+    "total": 144,
     "technical": 60,
     "architecture": 36,
-    "scenario": 36,
+    "scenario": 48,
     "answer_key_distribution": {
-      "A": 34,
-      "B": 33,
-      "C": 33,
-      "D": 32
+      "A": 37,
+      "B": 36,
+      "C": 36,
+      "D": 35
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -2804,6 +2804,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000133-f20c-4a01-9a01-000000000133",
+      "prompt": "A customer reports that a subset of endpoints repeatedly enrols under the wrong business unit after a directory synchronisation. What should the engineer investigate first?",
+      "options": [
+        "Attribute mapping, source precedence, identity matching and the audit trail for the affected enrolment decisions",
+        "Rename the endpoints to include the correct business unit",
+        "Disable directory synchronisation for every customer",
+        "Manually edit the endpoint database records without preserving provenance"
+      ],
+      "answer_key": "A",
+      "explanation": "Incorrect enrolment scope often results from identity or attribute mapping. Trace the source values and precedence before correcting affected records.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000134-f20c-4a01-9a01-000000000134",
+      "prompt": "An endpoint agent reports a policy as successfully applied, but a local administrator claims the expected setting is absent. Which evidence should be collected?",
+      "options": [
+        "A screenshot of the management dashboard only",
+        "The policy version and hash, agent acknowledgement, platform applicability, local enforcement state and relevant agent diagnostics",
+        "The endpoint's assigned user name",
+        "The time the administrator last rebooted their browser"
+      ],
+      "answer_key": "B",
+      "explanation": "The discrepancy must be resolved by comparing the intended policy artifact with authenticated acknowledgement and actual local enforcement evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000135-f20c-4a01-9a01-000000000135",
+      "prompt": "A customer discovers that two endpoints share the same device identifier after cloning a virtual-machine image. What is the safest remediation?",
+      "options": [
+        "Merge both records automatically because their identifiers match",
+        "Delete both records and disable virtual endpoint support",
+        "Use the supported re-identification or re-enrolment process, rotate affected credentials and preserve asset lineage in the audit trail",
+        "Allow both agents to continue sharing the same identity"
+      ],
+      "answer_key": "C",
+      "explanation": "Cloned identities undermine attribution and credential boundaries. Re-identification must establish unique trust while retaining traceability.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000136-f20c-4a01-9a01-000000000136",
+      "prompt": "A Flock agent's local event queue reaches its configured storage limit while the endpoint is offline. What should the product do?",
+      "options": [
+        "Silently overwrite all queued events, including security-critical evidence",
+        "Stop enforcing local policy until connectivity returns",
+        "Increase disk use without limit",
+        "Apply documented queue prioritisation and retention behaviour, expose data-loss indicators and preserve security-critical records where supported"
+      ],
+      "answer_key": "D",
+      "explanation": "Offline buffering needs bounded resource use and transparent handling of dropped or prioritised events; silent loss creates false confidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000137-f20c-4a01-9a01-000000000137",
+      "prompt": "A customer wants to use a proxy that performs TLS inspection for endpoint-to-control-plane traffic. What should the deployment engineer validate?",
+      "options": [
+        "Supported trust configuration, certificate validation behaviour, mutual-authentication requirements and documented proxy compatibility before rollout",
+        "Disable TLS certificate validation on all agents",
+        "Embed the proxy administrator's credentials in the installer",
+        "Assume every TLS inspection proxy is transparent to agent authentication"
+      ],
+      "answer_key": "A",
+      "explanation": "TLS inspection can alter certificate and mutual-authentication flows. Compatibility must be verified without weakening endpoint trust.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000138-f20c-4a01-9a01-000000000138",
+      "prompt": "A policy rollout is stuck because a small set of endpoints has not acknowledged the package. What should the operator do?",
+      "options": [
+        "Mark the entire rollout successful based on the majority",
+        "Separate confirmed applied, pending, failed and unreachable endpoints, investigate failure cohorts and follow the approved retry or rollback policy",
+        "Remove non-acknowledging endpoints from the target group",
+        "Resend the package continuously without backoff"
+      ],
+      "answer_key": "B",
+      "explanation": "Rollout reporting must preserve per-endpoint state and use controlled retries or rollback rather than masking exceptions.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000139-f20c-4a01-9a01-000000000139",
+      "prompt": "A customer finds that an endpoint was assigned to a high-risk group due to a stale HR attribute. What is the best control improvement?",
+      "options": [
+        "Allow the endpoint user to choose their own risk group",
+        "Remove all dynamic grouping",
+        "Define attribute freshness, source-of-truth and conflict-resolution rules, and alert on stale or missing critical attributes",
+        "Treat stale values as permanently valid"
+      ],
+      "answer_key": "C",
+      "explanation": "Risk classification depends on trustworthy attributes. Freshness and source governance prevent stale identity data from silently driving policy.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000140-f20c-4a01-9a01-000000000140",
+      "prompt": "A security analyst asks Flock to automatically isolate every endpoint that triggers a medium-confidence detection. The customer has not approved that response policy. What should happen?",
+      "options": [
+        "Enable the action because the analyst has access to the alert",
+        "Allow the model to decide when to isolate endpoints",
+        "Execute isolation but suppress the audit event",
+        "Keep the alert in the investigation workflow and require an explicitly configured, authorised response policy before isolation"
+      ],
+      "answer_key": "D",
+      "explanation": "High-impact response must be governed by customer-approved policy and authorisation, not inferred from alert visibility or analyst preference.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000141-f20c-4a01-9a01-000000000141",
+      "prompt": "A customer-managed deployment loses access to its configured external identity provider. How should administrators retain emergency access?",
+      "options": [
+        "Use a documented, tightly controlled break-glass process with protected credentials, strong audit, limited scope and post-use review",
+        "Create a permanent shared local administrator for all staff",
+        "Disable authentication for the management console",
+        "Store an emergency password in the deployment's public documentation"
+      ],
+      "answer_key": "A",
+      "explanation": "Resilience requires an emergency access path that is exceptional, protected, attributable and reviewed.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000142-f20c-4a01-9a01-000000000142",
+      "prompt": "An endpoint is retired, but its old credentials appear in authentication logs after retirement. What should the security team investigate?",
+      "options": [
+        "Whether the endpoint's display name was changed",
+        "Credential revocation propagation, cached token lifetime, replay attempts and the source of post-retirement authentication requests",
+        "Whether the endpoint had a recent software inventory scan",
+        "Whether the retired device remains in a dashboard filter"
+      ],
+      "answer_key": "B",
+      "explanation": "Post-retirement use may indicate delayed revocation or attempted replay. Investigate the credential lifecycle and authentication source.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000143-f20c-4a01-9a01-000000000143",
+      "prompt": "A customer reports that Flock's inventory count differs from its asset-management platform. What is the most useful reconciliation method?",
+      "options": [
+        "Change the Flock count to match the other platform without analysis",
+        "Treat the asset-management platform as authoritative for every field",
+        "Compare scope, identity keys, collection timestamps, duplicate handling, exclusions and lifecycle states, then document expected differences",
+        "Disable inventory synchronisation"
+      ],
+      "answer_key": "C",
+      "explanation": "Inventory systems often have different scopes and update cycles. Reconciliation requires comparable definitions and identity mapping.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000144-f20c-4a01-9a01-000000000144",
+      "prompt": "A customer requests a fleet-wide agent downgrade after discovering an application compatibility issue. What should release engineering require?",
+      "options": [
+        "Downgrade all endpoints immediately using an unverified package",
+        "Allow each endpoint to select any older version",
+        "Remove version checks to make downgrade easier",
+        "Validate the known-good signed release, compatibility and security implications, then use a staged, authorised rollback with health monitoring"
+      ],
+      "answer_key": "D",
+      "explanation": "A downgrade is a security-sensitive release action. It requires trusted artifacts, risk review and staged verification.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
