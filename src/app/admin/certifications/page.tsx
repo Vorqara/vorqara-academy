@@ -30,7 +30,7 @@ export default function CertificationReviewPage(){
  const [editExplanation,setEditExplanation]=useState("");
  const [editDomain,setEditDomain]=useState("technical");
  const [editDifficulty,setEditDifficulty]=useState("associate");
- const [editing,setEditing]=useState(false);
+ const [editing,setEditing]=useState(false);\n const [importJson,setImportJson]=useState("");
  const selectedProgramme=programmes.find(p=>p.id===selected)||null;
  const loadProgrammes=useCallback(async()=>{
   const r=await fetch("/api/admin/certifications");if(r.status===401){router.replace("/login");return}
@@ -63,7 +63,7 @@ export default function CertificationReviewPage(){
   try{const r=await fetch("/api/admin/certifications",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({question_id:question.id,prompt:editPrompt,options:editOptions,answer_key:editAnswer,explanation:editExplanation,domain:editDomain,difficulty:editDifficulty})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice("Question updated. All prior review approvals were reset; it must go through the review process again.");setEditing(false);await refresh()}
   catch(e){setError(e instanceof Error?e.message:"Unable to update question.")}finally{setBusy(false)}
  }
- async function publish(published:boolean){
+ async function importQuestions(){\n  if(!selected)return;setBusy(true);setError("");setNotice("");\n  try{const parsed=JSON.parse(importJson);if(!Array.isArray(parsed))throw Error("The import file must contain a JSON array.");const r=await fetch("/api/admin/certifications/import",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({program_id:selected,questions:parsed})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice(`${d.result.imported} questions imported as drafts. No review approvals were applied.`);setImportJson("");await refresh()}\n  catch(e){setError(e instanceof Error?e.message:"Unable to import question batch.")}finally{setBusy(false)}\n }\n async function publish(published:boolean){
   if(!selectedProgramme)return;const warning=published?"Publish this certification programme? Only questions with technical review, owner approval and recorded SME validation count toward the 200-question gate.":"Unpublish this certification programme?";
   if(!window.confirm(warning))return;setBusy(true);setError("");setNotice("");
   try{const r=await fetch("/api/admin/certifications",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({program_id:selected,published})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice(published?"Programme published.":"Programme unpublished.");await refresh()}
@@ -92,6 +92,7 @@ export default function CertificationReviewPage(){
      </div>
      <div className="cert-review-stats">{stats.map(([label,value])=><article key={String(label)}><b>{value}</b><small>{label}</small></article>)}</div>
      <div className="cert-review-bank-gate"><b>Publication standard</b><span>200+ fully approved questions · 30% technical · 30% architecture · 40% scenario · 100 per sitting · 80 minutes · 80% pass · 2-year credential.</span></div>
+     <details className="cert-import-panel"><summary>Import a reviewed draft batch (JSON)</summary><p>Use this for generated question batches. Imports are limited to 200 per request, validated for unique prompts, four distinct options, a valid answer key, explanation, domain and difficulty. All imported questions start as drafts with technical, owner and SME review pending.</p><textarea rows={8} value={importJson} onChange={e=>setImportJson(e.target.value)} placeholder={'[{"prompt":"...","options":["A","B","C","D"],"answer_key":"A","explanation":"...","domain":"technical","difficulty":"associate"}]'}/><button className="button" disabled={busy||!importJson.trim()} onClick={importQuestions}>Validate and import draft questions</button></details>
      <div className="cert-review-tools"><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search question text"/><select value={filter} onChange={e=>setFilter(e.target.value)}><option value="all">All questions</option><option value="draft">Draft</option><option value="approved">Fully approved</option><option value="rejected">Rejected</option><option value="passed">Technical review passed</option><option value="needs_revision">Needs revision</option><option value="pending">Pending review</option></select></div>
      <div className="cert-question-workspace">
       <div className="cert-question-list"><div className="cert-question-list-title">Question bank <span>{visible.length} shown / {questions.length}</span></div>
