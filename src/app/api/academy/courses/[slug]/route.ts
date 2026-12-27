@@ -28,5 +28,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ slu
     ...module,
     lessons: (module.lessons || []).filter((lesson) => enrolled || lesson.is_preview)
   }));
-  return NextResponse.json({ course, enrolled, progress_percent: enrollments[0]?.progress_percent || 0, completed_lesson_ids: completed });
+  const examRes = await supabaseFetch("exams?select=id,title,duration_minutes,pass_mark,question_count&course_id=eq." + encodeURIComponent(course.id) + "&is_published=eq.true");
+  const exams = examRes?.ok ? await examRes.json() : [];
+  return NextResponse.json({ course, enrolled, progress_percent: enrollments[0]?.progress_percent || 0, completed_lesson_ids: completed, exam: exams[0] || null });
 }
