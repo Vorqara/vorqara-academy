@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";
+export async function GET(){const u=process.env.NEXT_PUBLIC_SUPABASE_URL!,k=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;const r=await fetch(u+"/rest/v1/courses?select=id,slug,title,summary,track,level,estimated_minutes,products(name,slug)&status=eq.published&order=title.asc",{headers:{apikey:k,Authorization:"Bearer "+k},cache:"no-store"});if(!r.ok)return NextResponse.json({error:"Course catalogue is temporarily unavailable."},{status:503});return NextResponse.json({courses:await r.json()});}
