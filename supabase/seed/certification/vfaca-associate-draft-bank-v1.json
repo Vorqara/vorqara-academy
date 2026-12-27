@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 150,
+    "total": 160,
     "technical": 60,
     "architecture": 60,
-    "scenario": 30,
+    "scenario": 40,
     "answer_key_distribution": {
-      "A": 39,
-      "B": 39,
-      "C": 36,
-      "D": 36
+      "A": 42,
+      "B": 42,
+      "C": 38,
+      "D": 38
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3173,6 +3173,216 @@
       ],
       "answer_key": "B",
       "explanation": "Immutable artifact identity ensures the deployed binary is the one that was actually scanned and approved.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-151",
+      "prompt": "A pull request adds an endpoint that returns detailed stack traces to unauthenticated callers. What is the appropriate remediation?",
+      "options": [
+        "Return safe generic errors to users, keep detailed diagnostics in protected logs and ensure secrets and personal data are redacted",
+        "Hide the endpoint from the navigation menu",
+        "Allow the stack trace only on weekends",
+        "Disable all application logging"
+      ],
+      "answer_key": "A",
+      "explanation": "User-facing errors should not disclose implementation details; protected logs can retain necessary diagnostics with redaction.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-152",
+      "prompt": "A developer introduces a dependency from an untrusted package registry that has the same name as an internal package. What risk should be investigated?",
+      "options": [
+        "Weak endpoint posture",
+        "Dependency confusion or namespace substitution, requiring trusted registry configuration, package provenance and namespace controls",
+        "Expired identity accounts",
+        "Privileged session timeout"
+      ],
+      "answer_key": "B",
+      "explanation": "Package resolution can be manipulated when internal and public namespaces are not safely separated.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-153",
+      "prompt": "A team uses a cloud role with wildcard permissions in an IaC template. What should Forge flag?",
+      "options": [
+        "A missing application logo",
+        "A short resource name",
+        "Overly broad permissions that violate least privilege and increase impact if the workload is compromised",
+        "A low scan frequency"
+      ],
+      "answer_key": "C",
+      "explanation": "Wildcard permissions can grant unnecessary authority and should be narrowed to required actions and resources.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-154",
+      "prompt": "A developer fixes a vulnerability but the deployment pipeline uses a cached image from before the fix. What should happen?",
+      "options": [
+        "Close the finding because source code changed",
+        "Rename the container tag",
+        "Skip artifact verification",
+        "Rebuild and scan the exact artifact, verify its digest and ensure deployment promotes the fixed image"
+      ],
+      "answer_key": "D",
+      "explanation": "Source changes do not remediate a deployed artifact until the corrected image is rebuilt, scanned and promoted.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-155",
+      "prompt": "A security analyst finds a critical dependency vulnerability with no vendor patch. What is the best immediate course?",
+      "options": [
+        "Assess exploitability and exposure, apply compensating controls or remove the component where feasible, track an approved exception and monitor for a fix",
+        "Suppress the finding permanently",
+        "Ignore it because no patch exists",
+        "Upgrade to an unrelated package"
+      ],
+      "answer_key": "A",
+      "explanation": "When no fix exists, risk must be managed with compensating controls and active tracking.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-156",
+      "prompt": "A developer asks to store an encryption key in an environment variable in a long-running shared server process. What should be considered?",
+      "options": [
+        "Environment variables are always secret and risk-free",
+        "Use a managed secret or key service with scoped access, rotation and limited process exposure; avoid unnecessary key material in shared environments",
+        "Print the key at startup for troubleshooting",
+        "Commit the key to a deployment manifest"
+      ],
+      "answer_key": "B",
+      "explanation": "Environment variables can leak through diagnostics or process inspection; managed key services reduce exposure and improve lifecycle control.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-157",
+      "prompt": "A team wants to enforce secure defaults in newly created cloud resources. Which Forge capability supports this?",
+      "options": [
+        "A list of employee birthdays",
+        "A dashboard of endpoint check-ins",
+        "IaC policy checks and reusable secure configuration baselines applied during pull requests and builds",
+        "A password vault"
+      ],
+      "answer_key": "C",
+      "explanation": "Policy-as-code checks can catch insecure cloud resource definitions before deployment.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-158",
+      "prompt": "A code scanner finds that an API accepts an object field called role and trusts the client-provided value. What should be assessed?",
+      "options": [
+        "The field's spelling",
+        "The endpoint's response time",
+        "The user's browser version",
+        "Mass assignment or privilege escalation risk; bind sensitive attributes to server-side authorization and explicit allowlists"
+      ],
+      "answer_key": "D",
+      "explanation": "Client-controlled privilege attributes can let attackers modify protected fields unless the server enforces an allowlist.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-159",
+      "prompt": "A dependency update changes a cryptographic library's default behaviour. What should the team do?",
+      "options": [
+        "Review release notes and security impact, run compatibility and security tests, and validate the resulting artifact before release",
+        "Merge automatically because the version is newer",
+        "Disable cryptographic tests",
+        "Ignore transitive changes"
+      ],
+      "answer_key": "A",
+      "explanation": "Library updates can change security semantics and require tests beyond simply accepting the newer version.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-160",
+      "prompt": "A customer wants to identify which applications use a vulnerable component across its estate. What Forge data is needed?",
+      "options": [
+        "A list of developer usernames",
+        "An inventory of components and versions mapped to repositories, builds and deployed artifacts",
+        "A list of project logos",
+        "A report of endpoint battery levels"
+      ],
+      "answer_key": "B",
+      "explanation": "Component-to-project and artifact mapping supports enterprise-wide impact analysis and remediation.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
