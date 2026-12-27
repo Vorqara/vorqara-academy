@@ -21,6 +21,6 @@ The Instructor Learning Studio is the controlled content-contribution workspace 
 
 ## Current limitations / next steps
 - Approval makes a resource eligible for Academy content use; it does not yet attach it to a course lesson or publish it to learners.
-- Course authoring integration, lesson-level resource assignment, captions/transcript rendering, video playback, upload progress/resume, and live-session recording ingestion remain follow-on work.
+- Approved resources can now be assigned to a course lesson by Academy staff. Enrolled learners receive short-lived signed access to approved lesson attachments; MP4/WebM recordings render in the lesson player and other materials open as resources. Caption/transcript rendering and live-session recording ingestion remain follow-on work.
 - The browser uploader uses Supabase TUS resumable uploads in 6 MiB chunks with visible progress. A failed transfer currently requires starting a fresh upload; persisted resume/retry after page reload is a follow-on improvement.
 - No real instructor recordings have been uploaded or reviewed in the current environment. Authenticated end-to-end browser QA is still required.
