@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "programme": {
+    "id": "476a684c-0f62-4c91-a7da-b679a5c37610",
+    "code": "VEICE",
+    "product": "Vorqara Entry",
+    "level": "expert"
+  },
+  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "blueprint": {
+    "required_total": 200,
+    "required_domains": {
+      "technical": 60,
+      "architecture": 60,
+      "scenario": 80
+    },
+    "sitting_questions": 100,
+    "duration_minutes": 80,
+    "pass_mark": 80,
+    "validity_days": 730
+  },
+  "counts": {
+    "total": 12,
+    "technical": 12,
+    "architecture": 0,
+    "scenario": 0,
+    "answer_key_distribution": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3
+    }
+  },
+  "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
+  "questions": [
+    {
+      "id": "veice-exp-001",
+      "prompt": "A global identity platform experiences a suspected compromise of its canonical identity correlation service. Duplicate or misbound identities may have been created across tenants. What is the expert response?",
+      "options": [
+        "Contain identity merges and high-risk provisioning, preserve correlation lineage, assess tenant scope, validate authoritative mappings and execute controlled reconciliation with independent review",
+        "Delete all duplicate identities immediately",
+        "Continue provisioning while the issue is investigated",
+        "Use email address alone to reassign every account"
+      ],
+      "answer_key": "A",
+      "explanation": "Canonical identity corruption can propagate broadly; contain high-impact operations and restore mappings through evidence-backed reconciliation.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-002",
+      "prompt": "A regulated enterprise requires cryptographic separation of identity data across subsidiaries while sharing a central policy engine. Which architecture is strongest?",
+      "options": [
+        "A single global encryption key and one shared administrator role",
+        "Tenant-scoped key custody and data boundaries with a governed policy plane that consumes only the minimum authorised identity context",
+        "A single unsegmented identity database with UI filters",
+        "Copy all identity records to the central policy engine"
+      ],
+      "answer_key": "B",
+      "explanation": "Cryptographic and data boundaries can remain subsidiary-scoped while central policy consumes a controlled, minimised context.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-003",
+      "prompt": "An enterprise wants continuous access governance across thousands of SaaS and legacy applications. What is the most important architectural foundation?",
+      "options": [
+        "A larger access request form",
+        "A central directory with no application connectors",
+        "A reconciled application/identity inventory, canonical entitlement model, connector framework, ownership and evidence-backed policy workflows",
+        "A quarterly spreadsheet maintained by each manager"
+      ],
+      "answer_key": "C",
+      "explanation": "Continuous governance depends on complete inventory, consistent entitlement semantics and observable integrations.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-004",
+      "prompt": "A customer asks for assurance that a compromised identity provider cannot silently mint tokens accepted by every relying application. What should the design include?",
+      "options": [
+        "A shared signing key copied to every application",
+        "Long-lived tokens that never expire",
+        "A public signing key stored in a user profile",
+        "Isolated signing-key custody, strong issuance authorization, key rotation/revocation, relying-party trust segmentation and token/session containment"
+      ],
+      "answer_key": "D",
+      "explanation": "The identity provider is a trust root; key isolation and coordinated relying-party controls limit systemic compromise.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-005",
+      "prompt": "A global organisation requires active-active identity services but cannot accept conflicting writes to authoritative identity state. Which design is appropriate?",
+      "options": [
+        "Separate read/availability paths from authoritative writes, use consensus or a clear write leader with fencing, versioned events and controlled regional failover",
+        "Allow all regions to update identity attributes independently",
+        "Merge conflicting records by timestamp alone",
+        "Let endpoints choose the authoritative region"
+      ],
+      "answer_key": "A",
+      "explanation": "Strong write authority and fencing prevent split-brain identity state while allowing resilient reads and service availability.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-006",
+      "prompt": "A customer requires proof that privileged access was removed from every application after an executive's compromise. What evidence should be assembled?",
+      "options": [
+        "A central disabled-account screenshot",
+        "A correlated revocation record covering role/group grants, delegated access, tokens, sessions, connector outcomes and verified target application state",
+        "A password reset confirmation only",
+        "A list of applications the executive used last month"
+      ],
+      "answer_key": "B",
+      "explanation": "Complete revocation evidence must account for every access path and confirm target-side enforcement.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-007",
+      "prompt": "An enterprise wants to use machine-learning risk scores in identity decisions. What governance should be required?",
+      "options": [
+        "Allow the model to grant access directly without explanation",
+        "Treat the score as authoritative regardless of freshness",
+        "Model/version governance, input provenance, explainable policy mapping, bias and error monitoring, human exception controls and fail-safe behaviour",
+        "Store all raw personal data indefinitely for model training"
+      ],
+      "answer_key": "C",
+      "explanation": "Risk models should inform governed decisions with traceability, validation and safe handling of uncertainty.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-008",
+      "prompt": "A customer's identity platform must operate in a fully disconnected environment for extended periods. What architecture challenge is most critical?",
+      "options": [
+        "Changing the portal logo",
+        "Using longer-lived passwords for every account",
+        "Allowing all local administrators to create arbitrary identities",
+        "Bounded offline trust and policy validity, local identity lifecycle controls, signed updates, audit integrity and secure reconciliation on reconnection"
+      ],
+      "answer_key": "D",
+      "explanation": "Disconnected operation requires explicit limits and recovery semantics so local state does not become uncontrolled authority.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-009",
+      "prompt": "A customer discovers a compromised connector with permissions across many applications and directories. What containment strategy minimises blast radius?",
+      "options": [
+        "Revoke the connector identity, isolate its workloads, rotate exposed secrets and reissue narrowly scoped per-target credentials after impact assessment",
+        "Disable all employee identities",
+        "Keep the connector active until every target is audited",
+        "Share a new global credential with every integration"
+      ],
+      "answer_key": "A",
+      "explanation": "Connector compromise needs targeted containment and credential isolation to prevent lateral access across integrations.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-010",
+      "prompt": "An enterprise requires verifiable deletion of identity data at contract termination, including backups and replicas. What design is necessary?",
+      "options": [
+        "Delete only the user's portal profile",
+        "Tenant-scoped data lifecycle and cryptographic key controls covering active stores, replicas, archives, backups, legal holds and auditable verification",
+        "Hide the tenant from global reports",
+        "Remove the tenant's DNS record"
+      ],
+      "answer_key": "B",
+      "explanation": "Verifiable deletion requires lifecycle coverage across every copy and a controlled cryptographic/data-retention model.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-011",
+      "prompt": "A customer asks how Entry can prevent a compromised application from escalating privileges through its provisioning connector. What is the strongest control?",
+      "options": [
+        "Allow application callbacks to assign arbitrary central roles",
+        "Use a shared administrator token for all callbacks",
+        "One-way, scoped provisioning authority with explicit API permissions, input validation, approval for sensitive changes and audit",
+        "Allow the application to edit authoritative HR attributes"
+      ],
+      "answer_key": "C",
+      "explanation": "Connectors should have narrowly scoped authority and must not be able to alter identity sources or grant arbitrary central privilege.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-012",
+      "prompt": "An identity service recovery exercise restores user accounts but not federation signing metadata or connector secrets. What is the correct assessment?",
+      "options": [
+        "Recovery succeeded because accounts exist",
+        "The missing items can be recreated informally after go-live",
+        "The portal can use unsigned assertions temporarily",
+        "Recovery is incomplete because trust material and integration credentials are critical dependencies requiring protected backup and tested restoration"
+      ],
+      "answer_key": "D",
+      "explanation": "Identity availability depends on keys and connector credentials as well as user records; recovery must validate all trust dependencies.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    }
+  ]
+}
