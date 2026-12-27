@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 136,
+    "total": 144,
     "technical": 60,
     "architecture": 60,
-    "scenario": 16,
+    "scenario": 24,
     "answer_key_distribution": {
-      "A": 34,
-      "B": 34,
-      "C": 34,
-      "D": 34
+      "A": 36,
+      "B": 36,
+      "C": 36,
+      "D": 36
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2879,6 +2879,174 @@
       ],
       "answer_key": "D",
       "explanation": "Identity relationships influence authorization and risk analysis, so uncertain inferences must not silently become trusted facts.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-137",
+      "prompt": "A customer discovers that a privileged identity's access was removed in the IAM platform but remains active in three SaaS applications. What should the incident lead do?",
+      "options": [
+        "Contain the identity and downstream tokens, assess each application connector and local grant, preserve evidence and correct the deprovisioning control gap",
+        "Assume the IAM disablement is sufficient",
+        "Delete the user's central identity record",
+        "Wait for application owners to notice"
+      ],
+      "answer_key": "A",
+      "explanation": "Deprovisioning must be verified across downstream systems and active credentials; central status alone is not proof of access removal.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-138",
+      "prompt": "An enterprise's identity provider begins issuing tokens with a new signing certificate, but several relying parties still trust only the old certificate. What is the safest rollout approach?",
+      "options": [
+        "Replace the old certificate immediately without overlap",
+        "Use a controlled trust transition with validated metadata, bounded overlap, monitoring of relying-party adoption and scheduled retirement of the old key",
+        "Disable signature validation until every application updates",
+        "Send the private signing key to each application owner"
+      ],
+      "answer_key": "B",
+      "explanation": "A staged certificate rollover avoids authentication outages while maintaining signature validation and a defined retirement point.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-139",
+      "prompt": "A compromised identity governance account changes access-review outcomes for hundreds of privileged entitlements. What should be prioritised?",
+      "options": [
+        "Accept the changes because the account was authenticated",
+        "Delete all access review records",
+        "Revoke the compromised governance identity, preserve prior and changed decisions, identify affected entitlements and re-run independent reviews",
+        "Disable access reviews permanently"
+      ],
+      "answer_key": "C",
+      "explanation": "The response must restore trustworthy governance decisions and identify every entitlement influenced by the compromised identity.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-140",
+      "prompt": "An organisation has acquired a company whose users have conflicting role names and entitlement meanings. What is the best integration strategy?",
+      "options": [
+        "Map roles by name only",
+        "Merge all roles into a single administrator role",
+        "Allow each application to keep inconsistent access without oversight",
+        "Create a governed entitlement taxonomy, map source roles to approved target roles, validate business owners and monitor privilege changes during migration"
+      ],
+      "answer_key": "D",
+      "explanation": "Role-name similarity does not guarantee equivalent authority; semantic mapping and ownership validation are essential.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-141",
+      "prompt": "A workload identity uses a client secret embedded in a container image. What is the best remediation?",
+      "options": [
+        "Treat it as exposed, rotate it, remove it from the image and repository history where feasible, and use workload identity or short-lived secret injection",
+        "Make the container image private",
+        "Rename the environment variable",
+        "Ask developers not to inspect the image"
+      ],
+      "answer_key": "A",
+      "explanation": "Secrets embedded in images can be extracted by image readers; replace static secrets with managed workload identity.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-142",
+      "prompt": "An identity platform's risk engine flags a user as high risk, but the user is performing a business-critical operation. What should policy do?",
+      "options": [
+        "Ignore risk for business-critical users",
+        "Apply proportionate step-up or restricted access, route exceptional access through accountable approval and log the decision",
+        "Disable the risk engine",
+        "Grant permanent administrator rights"
+      ],
+      "answer_key": "B",
+      "explanation": "Business criticality may justify a controlled exception, not an unrecorded bypass of risk-based controls.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-143",
+      "prompt": "A federation trust is established with a partner organisation, but the partner begins sending unexpected group claims. What should the IAM team do?",
+      "options": [
+        "Accept all claims because the partner is trusted",
+        "Map every incoming group to an administrator role",
+        "Validate issuer, audience, claim contract and allowed mappings, reject unexpected privilege claims and review the trust configuration",
+        "Disable local authorisation checks"
+      ],
+      "answer_key": "C",
+      "explanation": "Federation trust must constrain claims and map only explicitly approved partner attributes to local authority.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-144",
+      "prompt": "A global identity service experiences replication lag, and a recently terminated administrator can still obtain a token in one region. What is the correct response?",
+      "options": [
+        "Wait for replication to catch up without containment",
+        "Allow the token because it was issued by a trusted service",
+        "Disable all identity replication",
+        "Use a revocation-aware issuance and validation path, contain the affected identity, assess token lifetime and reconcile regional state before restoring trust"
+      ],
+      "answer_key": "D",
+      "explanation": "Revocation latency can preserve dangerous authority; token issuance and validation must account for current revocation state.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
