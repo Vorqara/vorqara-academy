@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 48,
-    "technical": 48,
+    "total": 60,
+    "technical": 60,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 12,
-      "B": 12,
-      "C": 12,
-      "D": 12
+      "A": 15,
+      "B": 15,
+      "C": 15,
+      "D": 15
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1031,6 +1031,258 @@
       ],
       "answer_key": "D",
       "explanation": "Recovery must re-establish trust across evidence, detection and response components.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-049",
+      "prompt": "A customer requires Beacon to prove that no alert was suppressed by a compromised rule pack during a defined incident window. What is the strongest method?",
+      "options": [
+        "Reconstruct rule versions and signing provenance, identify affected events and evaluations, replay retained raw telemetry under trusted rules and compare detection outcomes",
+        "Trust the current rule pack",
+        "Delete the alert history",
+        "Ask analysts whether they saw alerts"
+      ],
+      "answer_key": "A",
+      "explanation": "Proof requires retrospective replay against trusted rule versions and an inventory of the affected evaluation period.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-050",
+      "prompt": "A customer wants to detect an attacker using a legitimate service principal to move laterally across cloud tenants. What should Beacon correlate?",
+      "options": [
+        "Only the service principal name",
+        "Token issuer/subject, tenant and role trust relationships, workload identity, API sequence, target resources and cross-tenant delegation",
+        "Only source IP addresses",
+        "The cloud provider logo"
+      ],
+      "answer_key": "B",
+      "explanation": "Cross-tenant movement depends on identity federation and delegation relationships, not just network source.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-051",
+      "prompt": "A customer discovers that a compromised SOAR credential executed actions in multiple customer tenants. What should the incident commander prioritise?",
+      "options": [
+        "Disable the SOAR dashboard only",
+        "Delete the playbook",
+        "Revoke the credential and active sessions, stop action APIs, identify all tenant and target actions, preserve evidence and verify endpoint/identity state",
+        "Change the SOAR service name"
+      ],
+      "answer_key": "C",
+      "explanation": "A shared automation identity can have broad blast radius; containment and full action inventory are required.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-052",
+      "prompt": "A customer requires a verifiable chain of custody for raw events, derived alerts, analyst annotations and exported evidence. What architecture should be used?",
+      "options": [
+        "One mutable case table",
+        "A shared file server",
+        "A manual spreadsheet",
+        "Immutable source evidence, versioned transformations and annotations, integrity-linked references and audited export manifests"
+      ],
+      "answer_key": "D",
+      "explanation": "Chain of custody requires preserving original evidence and making every transformation and export traceable.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-053",
+      "prompt": "A customer wants to ensure that an AI assistant cannot trigger a response action through an injected event payload. What is essential?",
+      "options": [
+        "Tool-level authorization that excludes direct action execution, tenant-scoped retrieval, untrusted-content handling and human approval for consequential actions",
+        "A prompt warning",
+        "A longer model context",
+        "A shared response API token"
+      ],
+      "answer_key": "A",
+      "explanation": "Prompt content must not confer authority; tool permissions and approval gates enforce the boundary.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-054",
+      "prompt": "A customer discovers that a regional collector's clock drift caused response actions to be correlated with the wrong incident. What should Beacon preserve and enforce?",
+      "options": [
+        "Use collector time without validation",
+        "Trusted time and clock-quality metadata, event and action sequence IDs, source/arrival timestamps and correlation confidence",
+        "Delete old events",
+        "Increase alert severity"
+      ],
+      "answer_key": "B",
+      "explanation": "Time quality and independent sequence information are needed to avoid false causal attribution.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-055",
+      "prompt": "A customer wants to prove that an endpoint isolation action was not executed against a different device with a reused hostname. What should be linked?",
+      "options": [
+        "Hostname and alert title",
+        "The endpoint's display name",
+        "Stable device identity and attestation, tenant scope, action request, current target validation and enforcement acknowledgement",
+        "A user comment"
+      ],
+      "answer_key": "C",
+      "explanation": "Stable asset identity prevents hostname reuse from redirecting response actions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-056",
+      "prompt": "A customer requires that a threat-intelligence update cannot change historical case severity without a traceable reassessment. What should Beacon do?",
+      "options": [
+        "Overwrite all case severities automatically",
+        "Delete the old indicator",
+        "Ignore intelligence updates",
+        "Preserve original evaluation, record intelligence version and effective time, and create explicit reassessment events with actor and rationale"
+      ],
+      "answer_key": "D",
+      "explanation": "Historical decisions must remain explainable while current assessments can be updated transparently.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-057",
+      "prompt": "A customer wants to ensure that a regional evidence store cannot alter the integrity key used to verify its own event records. What is the strongest design?",
+      "options": [
+        "Independent key custody and verification service, append-only event manifests and separate evidence storage administration",
+        "One shared storage administrator",
+        "A file hash stored beside the file in the same mutable bucket",
+        "A dashboard warning"
+      ],
+      "answer_key": "A",
+      "explanation": "Integrity verification must be independent of the storage control domain.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-058",
+      "prompt": "A customer requires an offline emergency response capability when central identity and case services are unavailable. What should be designed?",
+      "options": [
+        "A permanent shared administrator account",
+        "Customer-controlled break-glass authority with offline-verifiable approval, target/action scope, bounded validity, protected local audit and post-recovery reconciliation",
+        "Unrestricted local administrator access",
+        "Disable audit requirements"
+      ],
+      "answer_key": "B",
+      "explanation": "Emergency response can remain accountable through customer-controlled offline authority and verifiable evidence.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-059",
+      "prompt": "A customer wants to assess whether an alert suppression caused a missed detection in a cross-region incident. What should Beacon analyse?",
+      "options": [
+        "Only the current alert count",
+        "The analyst's case notes",
+        "Suppression rule/version and scope, affected raw events, parser and detection execution, region-specific coverage and replay results",
+        "The number of analysts"
+      ],
+      "answer_key": "C",
+      "explanation": "A suppression gap must be assessed against raw telemetry and actual detection coverage across regions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-060",
+      "prompt": "A customer wants to prove that a multi-region incident was fully contained after revoking compromised identities and isolating endpoints. What evidence should be reconciled?",
+      "options": [
+        "A final case status",
+        "A list of disabled users",
+        "A dashboard screenshot",
+        "Identity/token revocation acknowledgements, endpoint enforcement state, target-side activity, residual sessions, event coverage and independent verification"
+      ],
+      "answer_key": "D",
+      "explanation": "Containment is complete only when each enforcement point and residual access path is verified.",
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
