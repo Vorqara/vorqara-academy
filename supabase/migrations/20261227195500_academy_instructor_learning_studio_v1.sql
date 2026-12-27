@@ -31,6 +31,11 @@ returns boolean language sql stable security definer set search_path=''
 as $$ select exists(select 1 from public.academy_instructors i where i.user_id=(select auth.uid()) and i.approval_status='approved' and i.published=true); $$;
 revoke all on function private.academy_is_approved_instructor() from public, anon;
 grant execute on function private.academy_is_approved_instructor() to authenticated;
+create or replace function private.academy_is_admin()
+returns boolean language sql stable security definer set search_path=''
+as $ select exists(select 1 from private.academy_staff s where s.user_id=(select auth.uid()) and s.role='admin'); $;
+revoke all on function private.academy_is_admin() from public,anon;
+grant execute on function private.academy_is_admin() to authenticated;
 insert into storage.buckets(id,name,public,file_size_limit,allowed_mime_types)
 values ('academy-instructor-content','academy-instructor-content',false,262144000,
  array['video/mp4','video/webm','application/pdf','application/vnd.openxmlformats-officedocument.presentationml.presentation','application/vnd.openxmlformats-officedocument.wordprocessingml.document','text/vtt','text/plain'])
@@ -40,7 +45,7 @@ create policy "Approved instructors upload Academy content" on storage.objects f
 with check (bucket_id='academy-instructor-content' and (storage.foldername(name))[1]=(select auth.uid())::text and (select private.academy_is_approved_instructor()));
 drop policy if exists "Instructors and admins read Academy content" on storage.objects;
 create policy "Instructors and admins read Academy content" on storage.objects for select to authenticated
-using (bucket_id='academy-instructor-content' and (((storage.foldername(name))[1]=(select auth.uid())::text and (select private.academy_is_approved_instructor())) or exists(select 1 from private.academy_staff s where s.user_id=(select auth.uid()) and s.role='admin')));
+using (bucket_id='academy-instructor-content' and (((storage.foldername(name))[1]=(select auth.uid())::text and (select private.academy_is_approved_instructor())) or (select private.academy_is_admin())));
 create or replace function public.academy_instructor_create_resource(
  p_title text,p_description text,p_resource_type text,p_product_key text,p_course_slug text,
  p_storage_path text,p_file_name text,p_mime_type text,p_file_size_bytes bigint
@@ -57,7 +62,7 @@ begin
  if p_storage_path is null or split_part(p_storage_path,'/',1)<>auth.uid()::text or p_storage_path !~ ('^'||auth.uid()::text||'/[0-9a-f-]{36}/[A-Za-z0-9._-]+$') then raise exception 'Invalid storage path'; end if;
  if p_file_size_bytes not between 1 and 262144000 then raise exception 'File exceeds 250 MB limit'; end if;
  if p_mime_type not in ('video/mp4','video/webm','application/pdf','application/vnd.openxmlformats-officedocument.presentationml.presentation','application/vnd.openxmlformats-officedocument.wordprocessingml.document','text/vtt','text/plain') then raise exception 'Unsupported file type'; end if;
- if not exists(select 1 from storage.objects o where o.bucket_id='academy-instructor-content' and o.name=p_storage_path and o.owner_id=auth.uid()::text) then raise exception 'Upload not found or not owned by instructor'; end if;
+ if not exists(select 1 from storage.objects o where o.bucket_id='academy-instructor-content' and o.name=p_storage_path ) then raise exception 'Upload not found or not owned by instructor'; end if;
  insert into public.academy_instructor_resources(instructor_id,uploader_id,title,description,resource_type,product_key,course_slug,storage_path,file_name,mime_type,file_size_bytes)
  values(v_instructor_id,auth.uid(),trim(p_title),coalesce(p_description,''),p_resource_type,p_product_key,nullif(trim(coalesce(p_course_slug,'')),''),p_storage_path,p_file_name,p_mime_type,p_file_size_bytes)
  returning id into v_id;
