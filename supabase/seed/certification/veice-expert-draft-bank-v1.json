@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 144,
+    "total": 152,
     "technical": 60,
     "architecture": 60,
-    "scenario": 24,
+    "scenario": 32,
     "answer_key_distribution": {
-      "A": 36,
-      "B": 36,
-      "C": 36,
-      "D": 36
+      "A": 38,
+      "B": 38,
+      "C": 38,
+      "D": 38
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3047,6 +3047,174 @@
       ],
       "answer_key": "D",
       "explanation": "Revocation latency can preserve dangerous authority; token issuance and validation must account for current revocation state.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-145",
+      "prompt": "An identity administrator discovers that an access certification campaign was completed using a compromised manager account. What should happen?",
+      "options": [
+        "Invalidate the affected decisions, preserve evidence, identify all entitlements and users in scope and rerun reviews through verified independent approvers",
+        "Keep the decisions because the campaign closed",
+        "Delete the manager account and leave access unchanged",
+        "Assume every approved entitlement is valid"
+      ],
+      "answer_key": "A",
+      "explanation": "A compromised approver invalidates trust in the decisions; affected access must be independently recertified.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-146",
+      "prompt": "A customer wants to federate identities from a partner but prevent partner administrators from assigning internal privileged roles. What should be configured?",
+      "options": [
+        "Trust all partner group claims",
+        "Explicit claim allowlists and local role mappings that exclude privileged roles unless separately approved by an internal authority",
+        "A shared administrator group",
+        "A permanent trust exception"
+      ],
+      "answer_key": "B",
+      "explanation": "External claims should not directly confer sensitive internal authority; local governance must control privileged role assignment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-147",
+      "prompt": "A passwordless rollout includes users with shared workstations and no personal device. What is the best architecture decision?",
+      "options": [
+        "Force all users to share one passkey",
+        "Disable strong authentication for the entire workforce",
+        "Provide supported phishing-resistant or strong alternatives suited to shared-device scenarios, with secure identity proofing and recovery",
+        "Use a common hardware token for the whole department"
+      ],
+      "answer_key": "C",
+      "explanation": "Authentication design must support real operating contexts without introducing shared credentials or weak recovery paths.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-148",
+      "prompt": "An identity platform detects that an attacker created a new OAuth application and granted it broad delegated permissions. What should the response team do?",
+      "options": [
+        "Delete only the app's display name",
+        "Wait for the next consent review",
+        "Disable every application integration globally",
+        "Revoke the app registration or credentials and delegated grants, assess accessed resources and audit consent policies and user impact"
+      ],
+      "answer_key": "D",
+      "explanation": "Malicious OAuth applications can retain delegated access; revoke grants and credentials and investigate the full scope of access.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-149",
+      "prompt": "A global company uses multiple identity providers and needs consistent user lifecycle status across them. What architecture capability is required?",
+      "options": [
+        "Canonical identity correlation with source precedence, lifecycle event reconciliation and conflict handling",
+        "Assume matching email addresses always identify the same person",
+        "Allow each provider to independently decide whether a user is terminated",
+        "Create a new employee record every time a provider changes"
+      ],
+      "answer_key": "A",
+      "explanation": "A canonical identity model coordinates multiple sources while preserving provenance and resolving conflicts safely.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-150",
+      "prompt": "A conditional access policy blocks a service principal because its credential is nearing expiry. What is the correct response?",
+      "options": [
+        "Disable credential expiry",
+        "Use workload credential lifecycle automation with staged rotation, overlap where supported, health validation and revocation of the old credential",
+        "Give the service principal a permanent password",
+        "Exclude every workload identity from monitoring"
+      ],
+      "answer_key": "B",
+      "explanation": "Workload identities need automated credential rotation and validation to avoid outages without removing lifecycle control.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-151",
+      "prompt": "An access review identifies that a user has excessive permissions through nested group membership. What should the IAM platform report?",
+      "options": [
+        "Only direct group memberships",
+        "Only the user's job title",
+        "Effective entitlement paths, source groups, inherited roles, owners and downstream applications so the excess can be traced and removed",
+        "A count of all users in the organisation"
+      ],
+      "answer_key": "C",
+      "explanation": "Effective access requires visibility into nested and inherited grants, not just direct assignments.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-152",
+      "prompt": "A partner's identity provider is compromised, and the partner trust cannot be fully disabled because a critical integration is running. What is the safest containment?",
+      "options": [
+        "Continue trusting every assertion",
+        "Share a local administrator password with the partner",
+        "Disable all local identity controls",
+        "Constrain or suspend affected federation paths, limit claims and scopes, use separately governed emergency identities if necessary and monitor until trust is re-established"
+      ],
+      "answer_key": "D",
+      "explanation": "Containment should reduce the compromised trust surface while preserving only explicitly approved critical operations.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
