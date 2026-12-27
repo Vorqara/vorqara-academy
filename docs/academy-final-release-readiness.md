@@ -81,3 +81,11 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - Latest code changes must pass CI/build and preview smoke tests before merge and production deployment.
 
 **Release decision: NO-GO for a claim of complete Academy functionality until these gates are closed or explicitly excluded from the launch scope with clear product messaging.**
+
+
+## Update — 27 December 2026 (consolidated certification blueprint)
+
+- Added `docs/professional-certification-question-bank-blueprint.md` defining the topic/competency blueprint for all 18 programmes, the 30/30/40 question-domain balance, level expectations, structural/technical/editorial/security review gates, and the product-owner approval boundary.
+- A fresh live database count confirms all 18 programmes remain unpublished. Flock Associate has 51 draft questions and zero approved; the other 17 programmes have zero questions. The 3,600-question minimum is therefore not yet met, and no certification bank is ready for owner approval or publication.
+- Internal assistant review can assess technical accuracy against the approved product feature baseline, but it is not independent SME validation. Product-owner approval and qualified human SME review remain explicit gates.
+- The six guided lab simulations and three foundation paths were subsequently published in Supabase. These are guided/synthetic learning resources only; they do not provide executable isolated sandboxes, automated grading, readiness placement or exemption workflows.
