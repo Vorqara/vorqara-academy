@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 12,
-    "technical": 12,
+    "total": 24,
+    "technical": 24,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 3,
-      "B": 3,
-      "C": 3,
-      "D": 3
+      "A": 6,
+      "B": 6,
+      "C": 6,
+      "D": 6
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -284,6 +284,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-013",
+      "prompt": "An enterprise uses multiple identity providers after an acquisition. Users may authenticate through either provider, but access decisions must remain consistent. What architecture should be used?",
+      "options": [
+        "Federated identity correlation with stable subject mapping, central policy evaluation and explicit issuer trust and lifecycle ownership",
+        "Accept tokens from any provider if the email address matches",
+        "Merge all provider credentials into one shared account",
+        "Allow each application to select its own role mapping without governance"
+      ],
+      "answer_key": "A",
+      "explanation": "Stable identity correlation and governed issuer trust are required to avoid duplicate identities and inconsistent authorization across providers.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-014",
+      "prompt": "A customer needs to provision a user into an application that has no SCIM endpoint but exposes a documented API. What is the best approach?",
+      "options": [
+        "Store the user's API password in a spreadsheet",
+        "Build a scoped connector using a dedicated service identity, documented API contract, idempotent operations, secret rotation and audit",
+        "Allow the user to create their own account and report it later",
+        "Use the administrator's personal token indefinitely"
+      ],
+      "answer_key": "B",
+      "explanation": "A custom connector should follow least privilege and robust lifecycle semantics, not reuse personal or unmanaged credentials.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-015",
+      "prompt": "A user has conflicting role assignments from direct grants and nested groups. How should Entry resolve the effective access?",
+      "options": [
+        "Always grant the union of every permission",
+        "Always use the most recently created group",
+        "Apply documented precedence and conflict rules, expose entitlement provenance and flag incompatible combinations for review",
+        "Hide direct grants from administrators"
+      ],
+      "answer_key": "C",
+      "explanation": "Effective access needs transparent provenance and deterministic conflict handling, especially for incompatible or excessive combinations.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-016",
+      "prompt": "A customer wants to detect stale accounts that remain active in target applications despite no longer having an authoritative identity. Which capability is most useful?",
+      "options": [
+        "A report of all user display names",
+        "A list of application icons",
+        "A password complexity dashboard",
+        "Periodic reconciliation of authoritative identities against target accounts, with orphan detection, ownership assignment and controlled remediation"
+      ],
+      "answer_key": "D",
+      "explanation": "Reconciliation identifies orphaned accounts that may persist outside the central lifecycle path.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-017",
+      "prompt": "A provisioning API sometimes returns a timeout after successfully creating an account. What should the connector do on retry?",
+      "options": [
+        "Query target state using the stable external identifier and reconcile before retrying creation",
+        "Create a new account with a random username",
+        "Assume the operation failed and repeat without an idempotency key",
+        "Disable the target account"
+      ],
+      "answer_key": "A",
+      "explanation": "A timeout is an ambiguous result; checking target state prevents duplicate creation.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-018",
+      "prompt": "An enterprise requires just-in-time access to a privileged application. Which workflow best meets the requirement?",
+      "options": [
+        "Grant permanent membership in the administrator group",
+        "Request, approve and issue a scoped time-limited entitlement with strong authentication, session controls and automatic expiry",
+        "Use a shared administrator password during business hours",
+        "Allow the user to elevate themselves without recording it"
+      ],
+      "answer_key": "B",
+      "explanation": "Just-in-time privilege should be approved, time-bound, strongly authenticated and attributable.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-019",
+      "prompt": "A customer wants to use device posture as a condition for access. What should the policy engine do when posture data is stale or unavailable?",
+      "options": [
+        "Assume the device is compliant",
+        "Ignore posture permanently",
+        "Apply a defined fail-safe policy based on resource sensitivity, signal freshness and available remediation, rather than silently treating unknown as compliant",
+        "Allow the user to choose the outcome"
+      ],
+      "answer_key": "C",
+      "explanation": "Unknown or stale signals must remain explicit and follow risk-based policy rather than becoming implicit approval.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-020",
+      "prompt": "An organisation has a mix of SAML and OIDC applications. How should signing and encryption keys be managed?",
+      "options": [
+        "Use one private key shared with every application and connector",
+        "Allow application owners to generate keys without central tracking",
+        "Never rotate keys to avoid outages",
+        "Maintain governed key ownership, protected storage, scoped trust, rotation schedules, metadata distribution and revocation/recovery procedures"
+      ],
+      "answer_key": "D",
+      "explanation": "Federation keys are trust roots and require controlled custody, rotation and recovery across relying parties.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-021",
+      "prompt": "A customer's identity lifecycle service must meet a 15-minute deprovisioning objective. What metric should be monitored?",
+      "options": [
+        "Time from authoritative termination event to verified access removal across connected targets and sessions, including exceptions and failed connectors",
+        "Number of users who opened the portal",
+        "Average time to load the login page",
+        "Number of password resets per month"
+      ],
+      "answer_key": "A",
+      "explanation": "The service objective concerns end-to-end access removal, not merely event receipt or central account disablement.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-022",
+      "prompt": "A connector account has broader directory permissions than required. What should the identity security team do?",
+      "options": [
+        "Keep it because the connector is internal",
+        "Reduce permissions to the minimum required operations, rotate credentials and validate connector behaviour under the new scope",
+        "Disable all directory auditing",
+        "Share the connector account with administrators"
+      ],
+      "answer_key": "B",
+      "explanation": "Least-privilege connector credentials limit the blast radius of connector compromise.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-023",
+      "prompt": "A customer needs to enforce separation of duties between requesters, approvers and provisioning operators. What should the workflow engine support?",
+      "options": [
+        "A single administrator role for all steps",
+        "A free-text comment field only",
+        "Distinct role permissions, conflict detection, state transitions and immutable audit evidence for each workflow action",
+        "Automatic approval for every request"
+      ],
+      "answer_key": "C",
+      "explanation": "Workflow-level separation of duties prevents one identity from controlling the entire access lifecycle.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-024",
+      "prompt": "An application uses email as its subject identifier and email addresses are being renamed during a company rebrand. What is the safest migration approach?",
+      "options": [
+        "Create duplicate accounts for all renamed users",
+        "Delete all old email addresses immediately",
+        "Allow users to select any subject identifier",
+        "Use a controlled subject-mapping transition, validate account linkage and update relying-party identifiers without losing stable identity lineage"
+      ],
+      "answer_key": "D",
+      "explanation": "Changing subject identifiers can break federation linkage; migration must preserve the mapping to existing application accounts.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
