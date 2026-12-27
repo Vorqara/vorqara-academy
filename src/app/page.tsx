@@ -30,7 +30,7 @@ export default function Home() {
       <a className="wordmark" href="/" aria-label="Vorqara Academy home"><img src="/brand/vorqara-logo-horizontal-dark.svg" alt="Vorqara" width="188" height="44"/><span className="academy-word">ACADEMY</span></a>
       <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle navigation">☰</button>
       <nav className={mobileOpen ? "main-nav open" : "main-nav"}>
-        <a href="/catalog">Explore learning</a><a href="#products">Product paths</a><a href="/partners">Partners & MSPs</a>
+        <a href="/catalog">Explore learning</a><a href="#products">Product paths</a><a href="/partners">Partners & MSPs</a><a href="/organization">Team workspace</a>
         <a href="/login">Sign in</a><a className="button button-small" href="/register">Join Academy</a>
       </nav>
     </header>
