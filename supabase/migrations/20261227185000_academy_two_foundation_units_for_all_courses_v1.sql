@@ -43,7 +43,7 @@ Cybersecurity protects information, systems and business services against accide
 
 ## Practical reflection
 Write a short risk statement for a realistic organisation using %s. Include the asset, threat, weakness, business impact, proposed control and measurable evidence.',
-       v.title,p.name,p.name,p.area,
+       v.title,p.name,p.name,case p.slug when 'flock' then 'endpoint security' when 'entry' then 'identity and access management' when 'keybox' then 'privileged access management' when 'forge' then 'application and code security' when 'beacon' then 'security detection and operations' when 'spark' then 'AI and security intelligence' else 'cybersecurity' end,
        case c.track
         when 'sales' then 'Translate technical risk into business impact. Ask about the affected service, regulatory or contractual obligations, current controls, ownership, urgency and measurable success. Avoid fear-based selling or unsupported promises.'
         when 'sales_technical' then 'Translate requirements into a solution design. Identify assets, trust boundaries, identity dependencies, network paths, data flows, integrations, availability needs and operational owners. Validate every proposed capability against the approved release scope.'
@@ -94,7 +94,7 @@ For %s in the %s domain, map the users, devices, workloads, control plane, data 
 
 ## Practical reflection
 Create a high-level deployment diagram for a fictional customer. Mark trust boundaries, identities, network paths, integrations, data flows, logging and operational ownership. Label any assumption that needs product-team validation.',
-       v.title,p.name,p.name,p.area,
+       v.title,p.name,p.name,case p.slug when 'flock' then 'endpoint security' when 'entry' then 'identity and access management' when 'keybox' then 'privileged access management' when 'forge' then 'application and code security' when 'beacon' then 'security detection and operations' when 'spark' then 'AI and security intelligence' else 'cybersecurity' end,
        case c.track
         when 'sales' then 'Use infrastructure literacy to ask better discovery questions. Establish the customer environment, remote workforce, sites, identity sources, critical services, data-residency requirements and preferred operating model without prescribing unsupported architecture.'
         when 'sales_technical' then 'Build a defensible high-level design. Capture topology, identity and directory dependencies, ports/protocols to validate, data flows, integration points, deployment constraints, resilience requirements and a proof-of-concept acceptance plan.'
@@ -109,7 +109,10 @@ cross join (values
 ) v(title,lesson_order);
 
 update public.courses c
-set estimated_minutes=estimated_minutes+70
+set estimated_minutes=greatest(c.estimated_minutes,coalesce((
+  select sum(l.estimated_minutes)
+  from public.course_modules m join public.lessons l on l.module_id=m.id
+  where m.course_id=c.id
+),0))
 where c.status='published'
-  and exists(select 1 from public.course_modules m where m.course_id=c.id and m.title='Cybersecurity Fundamentals, Risk & Controls')
-  and not exists(select 1 from public.audit_events a where a.resource_type='course_foundation_expansion' and a.resource_id=c.id::text);
+  and exists(select 1 from public.course_modules m where m.course_id=c.id and m.title='Cybersecurity Fundamentals, Risk & Controls');
