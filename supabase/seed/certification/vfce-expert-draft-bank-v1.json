@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 36,
-    "technical": 36,
+    "total": 48,
+    "technical": 48,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 9,
-      "B": 9,
-      "C": 9,
-      "D": 9
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
     }
   },
   "review_statement": "Incomplete internal draft. Not approved, not imported and not available for live examinations. Owner approval and independent qualified SME validation remain pending.",
@@ -779,6 +779,258 @@
       ],
       "answer_key": "D",
       "explanation": "Incident communications must be operationally integrated, scoped to affected customers and verifiable.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-037",
+      "prompt": "A customer asks for cryptographic erasure of a tenant's data at contract termination. Which design makes this verifiable?",
+      "options": [
+        "Tenant-scoped encryption keys with documented destruction/rotation controls, dependency mapping, backup/replica handling and auditable completion evidence",
+        "Delete the tenant's dashboard account and assume all data is erased",
+        "Remove the tenant name from database rows",
+        "Disable the tenant's API key but retain all encrypted data under shared keys"
+      ],
+      "answer_key": "A",
+      "explanation": "Cryptographic erasure depends on key isolation and lifecycle, including copies, backups and proof that recoverable key material is retired.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-039",
+      "prompt": "A security assessment finds that a support microservice can retrieve raw endpoint telemetry without tenant-specific authorisation. What should be fixed first?",
+      "options": [
+        "Add a warning to the support portal",
+        "Enforce tenant-scoped service identity and authorization at the data access boundary, then review access logs and rotate exposed credentials if needed",
+        "Require support staff to use a VPN",
+        "Hide the telemetry endpoint from API documentation"
+      ],
+      "answer_key": "B",
+      "explanation": "Service-to-service access must enforce tenant scope where data is accessed; network location and obscurity are insufficient.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-041",
+      "prompt": "A customer wants to run a fleet-wide vulnerability scan through Flock's endpoint agent. What architectural risks should be assessed?",
+      "options": [
+        "Only the dashboard appearance",
+        "Whether the scan can run without a progress bar",
+        "Resource impact, privilege boundary, platform compatibility, scan scope, data minimisation, scheduling and safe cancellation/rollback behaviour",
+        "Whether the scan name fits in a table column"
+      ],
+      "answer_key": "C",
+      "explanation": "Endpoint scanning affects production workloads and must be bounded, observable and compatible with customer operations.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-043",
+      "prompt": "A customer requests a custom integration that can change endpoint policy when a ticket is marked approved. Which design is safest?",
+      "options": [
+        "Trust the ticket status string without validating its source",
+        "Give the ticketing platform global administrator access",
+        "Allow the integration to update database rows directly",
+        "Verify signed or authenticated event provenance, map ticket approval to explicit policy workflow and scope, enforce idempotency and retain linked audit evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Workflow integrations must validate provenance and translate external approvals into explicit internal authority and auditable actions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-045",
+      "prompt": "A large customer uses a strict proxy allowlist and asks for the minimal Flock network requirements. What should the architect provide?",
+      "options": [
+        "A versioned, deployment-specific endpoint and port matrix with direction, purpose, TLS/authentication requirements and change notification process",
+        "A wildcard allowlist for all internet destinations",
+        "A list of domains copied from a development laptop",
+        "A requirement to disable outbound filtering"
+      ],
+      "answer_key": "A",
+      "explanation": "A precise network matrix allows least-privilege connectivity and controlled operational change.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-047",
+      "prompt": "A customer reports a suspected supply-chain compromise of an agent update mirror. What is the correct release response?",
+      "options": [
+        "Continue distribution while checking logs later",
+        "Suspend the affected distribution path, verify release signatures and provenance independently, assess exposure and publish trusted recovery guidance",
+        "Ask customers to download installers from personal cloud drives",
+        "Disable signature validation to restore availability"
+      ],
+      "answer_key": "B",
+      "explanation": "A suspected compromised mirror is a trust incident; distribution should stop until artifact provenance is independently verified.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-049",
+      "prompt": "Flock must support customer-managed deployment across multiple cloud providers. Which product engineering strategy best avoids fragile provider-specific assumptions?",
+      "options": [
+        "Build separate unrelated codebases for every provider",
+        "Assume identical IAM and storage semantics everywhere",
+        "Define a tested infrastructure abstraction and support matrix, isolate provider adapters and validate security/operational semantics per provider",
+        "Use hard-coded cloud account identifiers"
+      ],
+      "answer_key": "C",
+      "explanation": "Abstraction is useful only when its provider-specific security and operational semantics are tested and documented.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-051",
+      "prompt": "An enterprise wants to export endpoint posture into an external GRC platform. What is the best way to preserve meaning?",
+      "options": [
+        "Export only a single percentage score",
+        "Translate unknown and unsupported states into compliant",
+        "Send raw database tables without schema documentation",
+        "Publish a versioned data contract with state definitions, freshness, coverage, provenance, timestamps and field-level access controls"
+      ],
+      "answer_key": "D",
+      "explanation": "GRC consumers need consistent semantics and context; a percentage without freshness or unknown-state definitions can mislead.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-053",
+      "prompt": "A customer's security team finds that an endpoint can replay a previously valid policy package after the policy was revoked. What protocol property is missing?",
+      "options": [
+        "Authenticated freshness and anti-replay controls, such as version/expiry binding and revocation-aware validation",
+        "A larger package filename",
+        "A different dashboard theme",
+        "An additional endpoint inventory field"
+      ],
+      "answer_key": "A",
+      "explanation": "Authenticity alone does not prevent replay; packages need freshness and revocation semantics.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-055",
+      "prompt": "A Flock agent communicates through intermittent low-bandwidth links. What should the protocol design prioritise?",
+      "options": [
+        "Send all telemetry as uncompressed synchronous requests",
+        "Use efficient batching/compression where appropriate, bounded retries, prioritisation, resumable delivery and clear acknowledgement semantics",
+        "Require continuous high-bandwidth connectivity",
+        "Drop all events whenever the link is slow"
+      ],
+      "answer_key": "B",
+      "explanation": "Intermittent links require efficient transfer and reliable recovery without overwhelming constrained networks.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-057",
+      "prompt": "A customer wants to validate Flock's endpoint response controls before broad deployment. What test programme is most appropriate?",
+      "options": [
+        "A single successful demo on a developer laptop",
+        "A survey asking analysts whether they trust the feature",
+        "Controlled tests across supported platforms and failure modes, including authorization, approval, action verification, rollback and audit evidence",
+        "Enable response actions in production and wait for an incident"
+      ],
+      "answer_key": "C",
+      "explanation": "Response controls require repeatable validation across platforms, authorisation and failure conditions before production use.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-059",
+      "prompt": "A product upgrade changes how endpoint identity is generated. What migration safeguard is essential?",
+      "options": [
+        "Regenerate every identity without mapping the prior one",
+        "Allow duplicate identities until cleanup",
+        "Delete old audit records to simplify migration",
+        "Use a versioned identity migration with stable lineage mapping, collision detection, staged rollout and rollback/reconciliation procedures"
+      ],
+      "answer_key": "D",
+      "explanation": "Identity migration must preserve attribution and relationships while detecting collisions and enabling safe recovery.",
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
