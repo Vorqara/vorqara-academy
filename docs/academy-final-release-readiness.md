@@ -142,4 +142,4 @@ If the 28 December release proceeds before certification banks, labs, instructor
 
 - GitHub Actions Academy CI completed successfully for the latest PR merge candidate after fixing a TypeScript nullability error in paid Academy Live event validation. The optimized Next.js production build and TypeScript checks passed, and the build generated the expected Academy routes, including the new professional certification examination page and APIs.
 - The Vercel status check remains failed because the account's daily deployment request limit was reached. This is a deployment-rate-limit issue, not a source compilation failure. No new production deployment was attempted, and the PR remains draft/open.
-- The feature branch is 122 commits ahead of main and zero commits behind. The branch is still not merged. Production remains on the earlier deployment until the release gates are closed and the deployment limit resets.
+- The feature branch is more than 120 commits ahead of main and zero commits behind. The branch is still not merged. Production remains on the earlier deployment until the release gates are closed and the deployment limit resets.
