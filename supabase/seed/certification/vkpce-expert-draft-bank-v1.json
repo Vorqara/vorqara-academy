@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 168,
+    "total": 176,
     "technical": 60,
     "architecture": 60,
-    "scenario": 48,
+    "scenario": 56,
     "answer_key_distribution": {
-      "A": 42,
-      "B": 42,
-      "C": 42,
-      "D": 42
+      "A": 44,
+      "B": 44,
+      "C": 44,
+      "D": 44
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3551,6 +3551,174 @@
       ],
       "answer_key": "D",
       "explanation": "A change to credential injection affects a critical trust boundary and needs comprehensive adversarial validation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-169",
+      "prompt": "A customer discovers that a control-plane administrator changed a target's privilege mapping and then approved a session using the new mapping. What should the incident team do?",
+      "options": [
+        "Contain the administrator and affected mappings, preserve prior and changed policy evidence, assess all sessions approved under the change and require independent revalidation",
+        "Accept the change because the session was approved",
+        "Delete the policy history",
+        "Disable all target integrations"
+      ],
+      "answer_key": "A",
+      "explanation": "The same compromised authority may have changed both policy and approval; the team must restore trusted mappings and review resulting access.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-170",
+      "prompt": "A regional Keybox service loses access to its central key provider but has a local cache of wrapped data keys. What should happen?",
+      "options": [
+        "Decrypt all secrets using cached plaintext keys indefinitely",
+        "Follow a bounded, approved offline cryptographic policy; validate key version and custody, restrict operations and fail safely when key trust cannot be established",
+        "Copy the keys to every gateway",
+        "Disable key access auditing"
+      ],
+      "answer_key": "B",
+      "explanation": "Cached key material must remain subject to custody, version and freshness policy rather than becoming an indefinite bypass.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-171",
+      "prompt": "A customer needs to verify that no unapproved session was launched during a period when the gateway's audit buffer was full. What is the right conclusion process?",
+      "options": [
+        "Assume no sessions occurred if none appear in the central log",
+        "Delete the gateway and close the incident",
+        "Treat event coverage as potentially incomplete, preserve remaining evidence, correlate target-side logs and report the limitation until completeness can be established",
+        "Generate missing records from operator recollection"
+      ],
+      "answer_key": "C",
+      "explanation": "A full buffer may create an evidence gap; the investigation must use independent target evidence and clearly state uncertainty.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-172",
+      "prompt": "A customer asks Keybox to automatically disable a privileged account when Beacon raises a critical alert. What is the safest integration?",
+      "options": [
+        "Allow any Beacon alert to execute a database update",
+        "Give Beacon a global Keybox administrator credential",
+        "Disable human approval for all response actions",
+        "Use authenticated, tenant- and target-bound alerts, confidence and freshness rules, approved response playbooks and explicit human approval for high-impact changes"
+      ],
+      "answer_key": "D",
+      "explanation": "Cross-product response needs strict trust and scope controls; high-impact actions should not be driven by unverified alerts.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-173",
+      "prompt": "A customer discovers that an MSP employee used a valid delegated session to retrieve a credential for a target outside the service contract. What should be assessed?",
+      "options": [
+        "Delegation scope enforcement, connector permissions, actual secret exposure and target activity, plus whether other tenants or targets were reachable",
+        "Only the MSP employee's training status",
+        "The MSP's invoice",
+        "The target server's operating system"
+      ],
+      "answer_key": "A",
+      "explanation": "The incident may reveal an authorization scope failure and requires assessing every target reachable through the same delegation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-174",
+      "prompt": "A customer's key provider rotates its root key, but some Keybox nodes continue using old key metadata. What is the correct architecture response?",
+      "options": [
+        "Allow both keys forever",
+        "Versioned key metadata distribution with staged trust transition, node acknowledgement, revocation schedule and fencing of stale nodes",
+        "Disable encryption on stale nodes",
+        "Use the old root key to sign the new one without validation"
+      ],
+      "answer_key": "B",
+      "explanation": "Key rollover must be coordinated and stale nodes prevented from continuing with superseded trust.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-175",
+      "prompt": "A privileged user is approved for a target but the target identity is re-enrolled under a new certificate after a rebuild. What should Keybox do?",
+      "options": [
+        "Assume the hostname is sufficient",
+        "Allow the old approval to connect to any host with that name",
+        "Revalidate the target's stable identity and trust chain, update inventory and require approval against the new target identity if materially changed",
+        "Disable certificate verification"
+      ],
+      "answer_key": "C",
+      "explanation": "A rebuilt target may be a different trust principal; hostname alone should not preserve privileged authorization.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-176",
+      "prompt": "A customer requires that Keybox's own administrators cannot change customer policy without customer approval. What is the strongest enforcement model?",
+      "options": [
+        "A support policy document",
+        "A hidden setting",
+        "A shared admin account",
+        "Customer-owned policy signing or approval authority, tenant-scoped vendor roles and gateway verification of customer-authorised policy artifacts"
+      ],
+      "answer_key": "D",
+      "explanation": "Customer policy authority should be cryptographically and operationally distinct from vendor administration.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
