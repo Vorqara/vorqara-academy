@@ -101,3 +101,11 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - These additions do not yet constitute the full Learning Studio: instructor approval administration, recording upload/storage, captions/transcripts, course authoring, live meeting provisioning, attendance administration and replay delivery remain outstanding.
 - No Academy Live event records have been seeded, so the event page will correctly show an empty-state until administrators schedule and publish real events.
 - This source change is committed on `academy/expanded-ecosystem-rollout` at `c92e59b258745310a8ef8ea27ef35fcef2b7a090`. It has not been deployed to production or verified by a fresh build.
+
+
+## Update — 27 December 2026 (learner practical-lab submissions)
+
+- Added authenticated reflection submission for published practical simulations. Learners submit structured written analysis against a selected lab; the server validates authentication, published-lab status and submission length before recording it against the learner account.
+- The database RPC is SECURITY DEFINER with a fixed empty search path, checks the authenticated user, and does not accept a client-supplied user ID. Execute permission is granted to authenticated users only.
+- Updated the learner-facing lab page with a reflection form and explicit messaging that submissions await instructor review. No automated grading, executable sandbox or practical-skill badge is claimed.
+- Instructor review, feedback, score assignment and learner resubmission remain to be built.
