@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 24,
-    "technical": 24,
+    "total": 36,
+    "technical": 36,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 6,
-      "B": 6,
-      "C": 6,
-      "D": 6
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 9
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -527,6 +527,258 @@
       ],
       "answer_key": "D",
       "explanation": "Unanalysed embedded components are a coverage gap, not evidence of absence of risk.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-025",
+      "prompt": "A customer discovers that a trusted scanner image was replaced in the registry, but its tag and version string are unchanged. What should Forge's supply-chain controls do?",
+      "options": [
+        "Verify image digest and signature/provenance against an approved source, quarantine mismatched content and assess every worker that pulled it",
+        "Trust the tag because it did not change",
+        "Only compare version strings",
+        "Allow the image if it starts successfully"
+      ],
+      "answer_key": "A",
+      "explanation": "Mutable tags do not establish artifact identity; immutable digest and provenance verification are required.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-026",
+      "prompt": "A customer wants to use a private AI model to explain code findings, but the model has access to repository source and build secrets. What is the correct architecture change?",
+      "options": [
+        "Keep all access because the model is private",
+        "Separate source retrieval from secret-bearing execution contexts, provide minimised code context, block secret access and audit every retrieval and output",
+        "Give the model a deployment token",
+        "Allow model-generated fixes to merge automatically"
+      ],
+      "answer_key": "B",
+      "explanation": "Private hosting does not eliminate data and authority risks; AI should receive only the context required for analysis.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-027",
+      "prompt": "A customer requires that a Forge scanner cannot falsify its own scan coverage report. What design is strongest?",
+      "options": [
+        "Trust the scanner's self-reported status",
+        "Allow scanner administrators to edit coverage",
+        "Independent orchestration records, worker attestation, per-engine job evidence and policy-side validation of required coverage",
+        "A green badge"
+      ],
+      "answer_key": "C",
+      "explanation": "Coverage should be independently measured by orchestration and policy services, not solely asserted by the scanner.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-028",
+      "prompt": "A malicious dependency attempts to exploit the package manager during installation and alter subsequent build steps. What should the architecture enforce?",
+      "options": [
+        "Run install scripts with unrestricted privileges",
+        "Disable dependency pinning",
+        "Trust packages from popular registries",
+        "Isolated install workers, restricted scripts and egress, immutable dependency inputs and build provenance capturing all executed steps"
+      ],
+      "answer_key": "D",
+      "explanation": "Package installation can execute code; isolation and provenance are necessary to contain and trace it.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-029",
+      "prompt": "A customer needs to determine whether a malicious build action accessed secrets across multiple repositories. What evidence is required?",
+      "options": [
+        "Runner identity and permission history, job execution logs, secret access events, workflow scope, artifact provenance and deployment records",
+        "Only the action's repository URL",
+        "The number of pull requests",
+        "A list of developers"
+      ],
+      "answer_key": "A",
+      "explanation": "Impact assessment must trace the action's authority and use across every workflow and artifact.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-030",
+      "prompt": "A vulnerability feed reports an actively exploited package but the customer's internal scanner has no matching CVE entry. What should Forge do?",
+      "options": [
+        "Ignore the report because the internal database differs",
+        "Validate the intelligence source and component mapping, then apply policy based on trusted exploitation evidence with provenance",
+        "Create a CVE number",
+        "Suppress the package"
+      ],
+      "answer_key": "B",
+      "explanation": "Trusted exploitation intelligence can inform risk even when conventional vulnerability identifiers are absent.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-031",
+      "prompt": "A customer wants to verify that no build artifact was modified between scanning and deployment. What should be checked?",
+      "options": [
+        "The release notes",
+        "The repository branch name",
+        "Immutable artifact digest and signed provenance at scan, registry transfer and deployment, including any packaging transformations",
+        "The developer's last login"
+      ],
+      "answer_key": "C",
+      "explanation": "Digest and provenance continuity demonstrate that the deployed artifact is the one that passed policy.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-032",
+      "prompt": "A Forge platform allows project admins to upload custom policy packs. What is the main risk if those packs are evaluated with control-plane privileges?",
+      "options": [
+        "The file may be too large",
+        "The UI may render slowly",
+        "The project name may be duplicated",
+        "A malicious policy can execute or access privileged platform resources; use constrained declarative policies or isolated signed evaluation"
+      ],
+      "answer_key": "D",
+      "explanation": "Policy content should not become arbitrary code with control-plane authority.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-033",
+      "prompt": "A customer needs to ensure that scan workers cannot read source from unrelated projects even when they share a host. What should be enforced?",
+      "options": [
+        "Per-job filesystem namespaces and identity-scoped source mounts, process isolation and cleanup verified by cross-project tests",
+        "A separate tenant colour",
+        "A shared directory with naming conventions",
+        "A developer warning"
+      ],
+      "answer_key": "A",
+      "explanation": "Host sharing is safe only with strict per-job process and storage boundaries.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-034",
+      "prompt": "A customer reports that Forge missed a vulnerability because the scanner did not understand a newly introduced language feature. What should the engineering team do?",
+      "options": [
+        "Wait for the next major release",
+        "Correct language parsing and rules, identify affected repositories and historical scans, notify customers and run retrospective analysis",
+        "Disable the language scanner",
+        "Mark all existing scans as complete"
+      ],
+      "answer_key": "B",
+      "explanation": "Parser gaps can create false assurance and require retrospective reassessment of affected code.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-035",
+      "prompt": "A customer requires a formal proof that a release gate used the correct policy, scanner and artifact. What should be generated?",
+      "options": [
+        "A dashboard screenshot",
+        "A CSV of finding titles",
+        "A signed release attestation linking policy version, scanner/rules, scan results, source revision, artifact digest, approvals and exception decisions",
+        "A developer email"
+      ],
+      "answer_key": "C",
+      "explanation": "A signed attestation creates a verifiable record of the complete release decision context.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-036",
+      "prompt": "A customer wants to support multiple vulnerability intelligence providers with conflicting affected-version ranges. What should Forge do?",
+      "options": [
+        "Choose the most severe result without provenance",
+        "Discard both feeds",
+        "Allow each project to choose its own answer without audit",
+        "Preserve source-specific intelligence and confidence, apply a transparent conflict-resolution policy and expose uncertainty to risk decisions"
+      ],
+      "answer_key": "D",
+      "explanation": "Conflicting intelligence should be handled transparently with provenance and confidence rather than hidden by arbitrary selection.",
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
