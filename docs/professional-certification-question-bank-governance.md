@@ -32,7 +32,7 @@ A programme can be published only when:
 
 ## Source control
 
-The current 166-question Flock Associate draft bank snapshot and its review-state metadata are committed at `supabase/seed/certification/vfca-associate-draft-bank-v1.json`. The seed artifact is a versioned source-of-truth snapshot; it does not publish the programme or make questions available to candidates.
+The current 200-question Flock Associate draft bank snapshot and its review-state metadata are committed at `supabase/seed/certification/vfca-associate-draft-bank-v1.json`. The seed artifact is a versioned source-of-truth snapshot; it does not publish the programme or make questions available to candidates.
 
 ## Current state
 
