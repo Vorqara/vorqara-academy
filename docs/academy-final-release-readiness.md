@@ -89,3 +89,15 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - A fresh live database count confirms all 18 programmes remain unpublished. Flock Associate has 51 draft questions and zero approved; the other 17 programmes have zero questions. The 3,600-question minimum is therefore not yet met, and no certification bank is ready for owner approval or publication.
 - Internal assistant review can assess technical accuracy against the approved product feature baseline, but it is not independent SME validation. Product-owner approval and qualified human SME review remain explicit gates.
 - The six guided lab simulations and three foundation paths were subsequently published in Supabase. These are guided/synthetic learning resources only; they do not provide executable isolated sandboxes, automated grading, readiness placement or exemption workflows.
+
+
+## Update — 27 December 2026 (Instructor Centre and Academy Live foundations)
+
+- Added authenticated instructor application submission through a narrowly scoped SECURITY DEFINER RPC. Applicants can submit a display name, biography, instructor category and expertise tags; applications remain pending and unpublished. Authenticated users cannot grant themselves instructor approval or publishing rights.
+- Added a public upcoming-event catalogue endpoint and authenticated event registration through a row-locked RPC that checks publication status, event end time, capacity and duplicate registration.
+- Paid event registration is explicitly blocked until Paystack checkout is implemented; no paid event can be registered without payment.
+- Added learner-facing Instructor Centre application page and Academy Live event listing/registration page, with navigation entry points from the home and course catalogue.
+- Database function privileges were verified: both RPCs are executable by authenticated users and not by anon.
+- These additions do not yet constitute the full Learning Studio: instructor approval administration, recording upload/storage, captions/transcripts, course authoring, live meeting provisioning, attendance administration and replay delivery remain outstanding.
+- No Academy Live event records have been seeded, so the event page will correctly show an empty-state until administrators schedule and publish real events.
+- This source change is committed on `academy/expanded-ecosystem-rollout` at `c92e59b258745310a8ef8ea27ef35fcef2b7a090`. It has not been deployed to production or verified by a fresh build.
