@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 72,
+    "total": 84,
     "technical": 60,
-    "architecture": 12,
+    "architecture": 24,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 18,
-      "B": 18,
-      "C": 18,
-      "D": 18
+      "A": 21,
+      "B": 21,
+      "C": 21,
+      "D": 21
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1535,6 +1535,258 @@
       ],
       "answer_key": "D",
       "explanation": "Policy hierarchy enables local exceptions without weakening global baseline controls.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-073",
+      "prompt": "An enterprise needs a common identity model across cloud, on-premises and SaaS applications. Which design is most resilient to differences in target capabilities?",
+      "options": [
+        "A canonical identity and entitlement model with protocol-specific adapters, explicit capability mapping and per-target reconciliation",
+        "One universal connector that assumes every application supports the same protocol",
+        "A separate identity record for each application with no correlation",
+        "A shared password database"
+      ],
+      "answer_key": "A",
+      "explanation": "A canonical model provides consistency while adapters handle target-specific capabilities and lifecycle semantics.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-074",
+      "prompt": "A customer wants to separate workforce authentication from customer-facing identity services. What is the strongest architectural reason?",
+      "options": [
+        "The user interface should use different colours",
+        "Different populations have different lifecycle, privacy, assurance, consent, scale and threat models that may require separate policy and data boundaries",
+        "Customer identities should never use MFA",
+        "Workforce and customer identities cannot share any technology"
+      ],
+      "answer_key": "B",
+      "explanation": "Separate boundaries can reflect materially different identity populations and security/privacy requirements.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-075",
+      "prompt": "A company wants a consistent authorization model across applications but cannot replace each application's native authorization engine. What is the best architecture?",
+      "options": [
+        "Force all applications to use one shared database",
+        "Remove native application roles",
+        "Define centrally governed entitlement semantics and map them to each application's native roles, with reconciliation and exception reporting",
+        "Trust every signed identity token as full authorization"
+      ],
+      "answer_key": "C",
+      "explanation": "A common entitlement model can be mapped to application-native authorization without pretending all applications enforce identical controls.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-076",
+      "prompt": "A customer requires regional identity data residency and central security monitoring. Which architecture best balances these needs?",
+      "options": [
+        "Replicate all raw identity records to a global monitoring database",
+        "Disable monitoring in regional deployments",
+        "Allow global administrators to query every regional database directly",
+        "Keep sensitive identity data regionally and export approved, minimised security events to a governed global monitoring layer"
+      ],
+      "answer_key": "D",
+      "explanation": "Regional storage and minimised global telemetry can support oversight without broad raw-data replication.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-077",
+      "prompt": "A customer wants the identity service to support independent recovery of one subsidiary without affecting others. What should be designed?",
+      "options": [
+        "Scoped backup and restore with tenant/organisation boundaries, identity mapping dependencies and tested selective recovery",
+        "Only a full platform backup that restores every subsidiary together",
+        "A manual export of user display names",
+        "A single shared recovery administrator account"
+      ],
+      "answer_key": "A",
+      "explanation": "Selective recovery requires backup boundaries and dependency-aware restore procedures.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-078",
+      "prompt": "An organisation wants to delegate identity administration to a managed service provider while retaining control of approval and audit. Which design is appropriate?",
+      "options": [
+        "Give the MSP a global administrator credential",
+        "Customer-authorised tenant-scoped delegated roles, separate approval authority, just-in-time access and customer-visible audit",
+        "Allow the MSP to approve its own privileged access",
+        "Share all customer identity databases with the MSP"
+      ],
+      "answer_key": "B",
+      "explanation": "Delegated operations should be scoped and attributable while approval and audit remain under customer governance.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-079",
+      "prompt": "A company needs to guarantee that an identity change in HR cannot silently overwrite a manually approved security exception. What architecture control is needed?",
+      "options": [
+        "Always let HR overwrite every field",
+        "Store exceptions in an email inbox",
+        "Separate authoritative attributes from governed exception objects, define precedence and expiry, and audit reconciliation outcomes",
+        "Allow each application to choose its own value"
+      ],
+      "answer_key": "C",
+      "explanation": "Separating source attributes from exception state prevents uncontrolled overwrites and makes precedence explicit.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-080",
+      "prompt": "An enterprise requires identity platform updates without interrupting SSO for critical applications. What deployment strategy is best?",
+      "options": [
+        "Deploy changes directly to all production nodes without validation",
+        "Disable all federation connections during every update",
+        "Use one identity server with no rollback",
+        "Use staged releases, backward-compatible metadata/protocol changes, health checks, canary relying parties and tested rollback"
+      ],
+      "answer_key": "D",
+      "explanation": "Staged and compatible releases reduce outage risk for identity services and dependent applications.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-081",
+      "prompt": "A customer wants to enforce tenant isolation for external identity records and their sponsors. What should the platform enforce?",
+      "options": [
+        "Server-side organisation scoping for identities, sponsor relationships, entitlements and audit queries, with cross-tenant negative tests",
+        "Frontend-only filters on the partner portal",
+        "Randomly generated user IDs without authorization checks",
+        "A global directory visible to every tenant administrator"
+      ],
+      "answer_key": "A",
+      "explanation": "Isolation must cover all related objects and queries, not just the external identity record or UI.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-082",
+      "prompt": "A business needs to use both SAML and OIDC for federation. Which architectural principle should guide the implementation?",
+      "options": [
+        "Treat every token and assertion as interchangeable",
+        "Maintain protocol-specific validation and trust configuration while mapping validated identity claims into a common internal identity context",
+        "Skip audience validation for OIDC",
+        "Accept SAML assertions without signature verification"
+      ],
+      "answer_key": "B",
+      "explanation": "A common identity context should be built only after each protocol's own trust and validation requirements are met.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-083",
+      "prompt": "A customer requires a reliable audit record of access decisions made using contextual risk signals. What should be logged?",
+      "options": [
+        "Only the final allow or deny result",
+        "Only the risk provider's name",
+        "Decision time, subject/resource, policy version, signal source and freshness, outcome, step-up or exception path and relevant provenance",
+        "All raw device data indefinitely"
+      ],
+      "answer_key": "C",
+      "explanation": "Decision evidence needs enough context to explain the outcome without collecting unnecessary sensitive telemetry.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-084",
+      "prompt": "An enterprise wants to support application-level access reviews while preserving central entitlement visibility. Which model is best?",
+      "options": [
+        "Let each application keep independent untracked spreadsheets",
+        "Remove application owners from reviews",
+        "Use a single annual review for every entitlement regardless of risk",
+        "Central review orchestration with application-owner decisions, entitlement provenance, target-state reconciliation and tracked remediation"
+      ],
+      "answer_key": "D",
+      "explanation": "Central orchestration can provide consistency while application owners remain accountable for business access decisions.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
