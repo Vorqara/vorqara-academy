@@ -118,3 +118,12 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - Readiness assessments help learners identify strengths and receive suggested review content. No score or foundation completion may block course enrolment, lesson access, course assessments, professional certification eligibility or checkout.
 - Learner-facing Foundations page now describes the pathways as optional and removes wording that implied a learner must complete them before progressing.
 - The foundation-readiness API explicitly returns recommendations only and states that foundation learning never gates access.
+
+
+## Update — 28 December 2026 (course assessments separated from professional certification)
+
+- The 18 published course assessments are now explicitly treated as free, repeatable course knowledge checks. They remain separate from the 18 paid professional certification programmes.
+- Course knowledge checks remain available after course completion, select 15 questions from the existing 20-question course bank, use the course-level timer/pass mark, and allow repeat attempts. A single active attempt is permitted; expired abandoned attempts are cleared server-side before another attempt can start.
+- Course knowledge checks no longer require examination vouchers. They do not create professional certificates. Historical course certificates, if any, are preserved; new course knowledge-check passes are recorded as learning assessment results only.
+- Learner pages now use “Course knowledge check” terminology and explicitly state that this is not a professional certification. The professional certification catalogue and paid exam entitlement flow remain separate.
+- Database RPCs enforce authentication, completed-course eligibility, server-side question selection, attempt ownership, timer expiry, server-side grading, and audit events.
