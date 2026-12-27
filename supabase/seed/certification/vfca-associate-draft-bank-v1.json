@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 151,
-    "technical": 45,
+    "total": 166,
+    "technical": 60,
     "architecture": 48,
     "scenario": 58,
     "answer_key_distribution": {
-      "A": 38,
-      "B": 38,
-      "C": 38,
-      "D": 37
+      "A": 4,
+      "B": 5,
+      "C": 4,
+      "D": 2
     }
   },
   "review_statement": "Internal AI-assisted first-pass technical review is recorded as passed. Owner approval and independent qualified SME validation remain pending. Do not publish this bank or use it for live examinations.",
@@ -3203,6 +3203,321 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internal AI-assisted technical review completed against the approved Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000152-f10c-4a01-9a01-000000000152",
+      "prompt": "Which signal most directly confirms that an enrolled endpoint is still communicating with the Flock service?",
+      "options": [
+        "A recent authenticated heartbeat associated with the device record",
+        "A locally stored hostname",
+        "A previous software inventory export",
+        "A user’s verbal confirmation"
+      ],
+      "correct_answer": "A",
+      "explanation": "A fresh authenticated heartbeat ties current device communication to its enrolled identity; static inventory and verbal reports do not prove present connectivity.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000153-f10c-4a01-9a01-000000000153",
+      "prompt": "Why should an endpoint agent validate the server certificate during TLS connection setup?",
+      "options": [
+        "To authenticate the server and resist interception",
+        "To increase the endpoint’s CPU allocation",
+        "To make device inventory public",
+        "To avoid rotating agent credentials"
+      ],
+      "correct_answer": "A",
+      "explanation": "Certificate validation helps the agent establish that it is communicating with the intended service rather than an impersonator.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000154-f10c-4a01-9a01-000000000154",
+      "prompt": "What is the safest interpretation when a device reports that its firewall posture cannot be determined?",
+      "options": [
+        "Automatically mark the firewall as disabled",
+        "Record the posture as unknown and investigate",
+        "Treat the device as fully compliant",
+        "Disable telemetry until the next reboot"
+      ],
+      "correct_answer": "B",
+      "explanation": "Unknown is not equivalent to disabled or compliant. Preserve uncertainty and collect authorised evidence before making a policy decision.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000155-f10c-4a01-9a01-000000000155",
+      "prompt": "Which record is most useful for tracing a policy change made by an administrator?",
+      "options": [
+        "A device’s processor model",
+        "An audit event with actor, timestamp, target and change details",
+        "A screenshot of the desktop wallpaper",
+        "A generic monthly device count"
+      ],
+      "correct_answer": "C",
+      "explanation": "An attributable audit event provides the who, when, what and target needed to reconstruct an administrative change.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000156-f10c-4a01-9a01-000000000156",
+      "prompt": "What is the primary purpose of device enrolment credentials?",
+      "options": [
+        "To establish and bind an endpoint’s identity during onboarding",
+        "To let any endpoint impersonate another device",
+        "To grant every local user administrator rights",
+        "To disable certificate validation"
+      ],
+      "correct_answer": "B",
+      "explanation": "Enrolment credentials should securely establish a device identity and be bound to the intended organisation/device lifecycle.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000157-f10c-4a01-9a01-000000000157",
+      "prompt": "Which approach best reduces the risk of replaying a previously captured enrolment request?",
+      "options": [
+        "Use a short-lived, single-use challenge or nonce",
+        "Accept the same request indefinitely",
+        "Store the request in a public log",
+        "Rely only on the device display name"
+      ],
+      "correct_answer": "B",
+      "explanation": "A short-lived, single-use challenge makes a captured request unusable after its intended enrolment window or first use.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000158-f10c-4a01-9a01-000000000158",
+      "prompt": "What should an endpoint agent do if its assigned policy version is older than the server’s current version?",
+      "options": [
+        "Ignore all future policy updates",
+        "Fetch and validate the authorised newer policy, then apply it safely",
+        "Silently invent a local policy",
+        "Delete its enrolment identity"
+      ],
+      "correct_answer": "C",
+      "explanation": "The agent should obtain the authorised current policy, validate its integrity and applicability, and apply it with safe error handling.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000159-f10c-4a01-9a01-000000000159",
+      "prompt": "Why is least-privilege execution important for an endpoint security agent?",
+      "options": [
+        "It limits the impact if the agent or a component is compromised",
+        "It guarantees that malware cannot run",
+        "It removes the need for audit logging",
+        "It allows every user to change security policy"
+      ],
+      "correct_answer": "A",
+      "explanation": "Running components with only necessary permissions reduces the potential damage from defects or compromise.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000160-f10c-4a01-9a01-000000000160",
+      "prompt": "Which information is most appropriate for a minimal endpoint health report?",
+      "options": [
+        "Complete contents of user documents",
+        "Relevant agent version, last check-in and supported security posture indicators",
+        "Every keystroke entered by the user",
+        "A copy of all browser history"
+      ],
+      "correct_answer": "C",
+      "explanation": "A minimal health report focuses on operationally necessary security and agent-health indicators, not unrelated personal content.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000161-f10c-4a01-9a01-000000000161",
+      "prompt": "What is the best response when an endpoint agent update package fails its integrity check?",
+      "options": [
+        "Quarantine or reject the package and record the failure",
+        "Install it anyway and report success",
+        "Disable all endpoint protections permanently",
+        "Retry with certificate checks disabled"
+      ],
+      "correct_answer": "B",
+      "explanation": "An integrity failure means the package cannot be trusted; reject it, preserve service safety and create an auditable failure record.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000162-f10c-4a01-9a01-000000000162",
+      "prompt": "Which distinction is important when interpreting endpoint detection telemetry?",
+      "options": [
+        "A detection signal is evidence to investigate, not automatic proof of compromise",
+        "Every alert proves data exfiltration",
+        "A missing alert proves the endpoint is safe",
+        "Telemetry can replace incident response"
+      ],
+      "correct_answer": "A",
+      "explanation": "Signals require contextual investigation; neither an alert nor its absence is conclusive on its own.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000163-f10c-4a01-9a01-000000000163",
+      "prompt": "What does a successful endpoint isolation action mean operationally?",
+      "options": [
+        "The authorised containment control was applied and its result should be verified",
+        "The endpoint has been physically destroyed",
+        "All evidence on the endpoint is automatically preserved",
+        "The endpoint can no longer be managed"
+      ],
+      "correct_answer": "B",
+      "explanation": "The action result must be confirmed and audited; isolation does not itself prove evidence preservation or permanent loss of management.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000164-f10c-4a01-9a01-000000000164",
+      "prompt": "Which control best protects sensitive agent-to-service API credentials at rest?",
+      "options": [
+        "Embed a reusable organisation-wide secret in the installer",
+        "Use an appropriate protected secret store and support credential rotation",
+        "Store them in a world-readable configuration file",
+        "Print them to diagnostic logs"
+      ],
+      "correct_answer": "C",
+      "explanation": "Protected storage, scoped credentials and rotation reduce exposure if a device or log is compromised.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000165-f10c-4a01-9a01-000000000165",
+      "prompt": "Why should agent logs avoid recording access tokens and private keys?",
+      "options": [
+        "Logs are never stored",
+        "Tokens are not security-sensitive",
+        "It makes timestamps inaccurate",
+        "Secrets in logs can be copied, retained and accessed beyond their intended scope"
+      ],
+      "correct_answer": "D",
+      "explanation": "Logs often have broad retention and readership; secrets written there can outlive their intended use and become an access path.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000166-f10c-4a01-9a01-000000000166",
+      "prompt": "What is the safest way to handle a requested remote remediation action that is not on the product’s approved action list?",
+      "options": [
+        "Translate it into an arbitrary shell command",
+        "Run it without recording the request",
+        "Reject the unsupported action and record the decision for authorised review",
+        "Execute it if the requester is an administrator"
+      ],
+      "correct_answer": "D",
+      "explanation": "Restricting remediation to explicitly supported actions prevents arbitrary command execution and preserves governance and auditability.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
