@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "programme": {
+    "id": "606fb0c2-1339-4d15-beb3-12aa7f3d7e7b",
+    "code": "VKPCP",
+    "product": "Vorqara Keybox",
+    "level": "professional"
+  },
+  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "blueprint": {
+    "required_total": 200,
+    "required_domains": {
+      "technical": 60,
+      "architecture": 60,
+      "scenario": 80
+    },
+    "sitting_questions": 100,
+    "duration_minutes": 80,
+    "pass_mark": 80,
+    "validity_days": 730
+  },
+  "counts": {
+    "total": 12,
+    "technical": 12,
+    "architecture": 0,
+    "scenario": 0,
+    "answer_key_distribution": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3
+    }
+  },
+  "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
+  "questions": [
+    {
+      "id": "vkpcp-prof-001",
+      "prompt": "A global enterprise operates privileged access across Windows, Linux, databases and cloud control planes. Which operating model best balances central governance and platform-specific enforcement?",
+      "options": [
+        "A common identity, request, approval and audit framework with target-specific connectors and policy adapters that enforce least privilege at each platform",
+        "One universal administrator password shared across platforms",
+        "Independent local vaults with no central lifecycle governance",
+        "A single connector identity with unrestricted permissions"
+      ],
+      "answer_key": "A",
+      "explanation": "A shared governance model can provide consistent oversight while target-specific adapters preserve the semantics and controls of each platform.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-002",
+      "prompt": "A customer requires just-in-time privilege for cloud roles that support native temporary credentials. Which integration pattern is strongest?",
+      "options": [
+        "Issue permanent cloud administrator keys and rotate them monthly",
+        "Federate a named user or workload identity to obtain short-lived scoped roles, record the approval and session context and verify expiry",
+        "Store all cloud root credentials in developer laptops",
+        "Use one shared cloud account for each team"
+      ],
+      "answer_key": "B",
+      "explanation": "Native short-lived role assumption avoids persistent keys and binds privilege to an attributable identity and approved scope.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-003",
+      "prompt": "A privileged account vault contains a mixture of human, service and emergency accounts. What is the best governance model?",
+      "options": [
+        "Apply one identical password policy to every account",
+        "Exclude service and emergency accounts from ownership review",
+        "Classify account types and apply tailored ownership, retrieval, rotation, approval, monitoring and exception policies",
+        "Allow account owners to choose whether controls apply"
+      ],
+      "answer_key": "C",
+      "explanation": "Different account classes have distinct operational needs but all require accountable lifecycle governance.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-004",
+      "prompt": "A database platform supports passwordless certificate authentication. What should Keybox's design prioritise?",
+      "options": [
+        "Store the certificate private key in a shared folder",
+        "Disable certificate expiry",
+        "Allow any administrator to issue database certificates",
+        "Govern certificate issuance, identity binding, private-key custody, expiry, revocation and target-side trust with auditable lifecycle"
+      ],
+      "answer_key": "D",
+      "explanation": "Certificate-based privileged access still requires strong identity binding and key lifecycle controls.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-005",
+      "prompt": "A customer wants to use Keybox for privileged access to Kubernetes clusters. Which design is most appropriate?",
+      "options": [
+        "Broker short-lived, namespace- or cluster-scoped identities and roles, enforce approval and record API activity without distributing long-lived admin kubeconfigs",
+        "Give every engineer cluster-admin",
+        "Store one permanent kubeconfig in a shared wiki",
+        "Disable Kubernetes audit logging"
+      ],
+      "answer_key": "A",
+      "explanation": "Kubernetes access should use short-lived scoped credentials and preserve both identity and API-level accountability.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-006",
+      "prompt": "A service account rotates successfully in the vault but a dependent application fails because it caches the old secret. What is the best architecture improvement?",
+      "options": [
+        "Disable rotation for all service accounts",
+        "Use coordinated rotation with dependency discovery, staged secret delivery, application refresh confirmation and rollback or recovery controls",
+        "Share the new secret with every developer",
+        "Mark the rotation successful without testing"
+      ],
+      "answer_key": "B",
+      "explanation": "Dependency-aware rotation must include consumer adoption and service health, not only changing the target credential.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-007",
+      "prompt": "An enterprise requires dual control for access to highly sensitive payment infrastructure. How should Keybox implement it?",
+      "options": [
+        "Allow a single administrator to self-approve and execute",
+        "Require two people to share one login",
+        "Enforce independent requester/approver roles, optional multi-party approval thresholds and separate execution authority with tamper-evident audit",
+        "Use a longer password"
+      ],
+      "answer_key": "C",
+      "explanation": "Dual control is meaningful only when approval identities and execution authority are distinct and independently recorded.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-008",
+      "prompt": "A privileged session gateway is compromised. What should the response team prioritise?",
+      "options": [
+        "Keep the gateway online to preserve availability",
+        "Delete all recordings",
+        "Rotate only the gateway hostname",
+        "Isolate the gateway, revoke its workload credentials, assess exposed sessions and secrets, preserve independent evidence and rebuild from trusted artifacts"
+      ],
+      "answer_key": "D",
+      "explanation": "A compromised gateway may expose credentials and sessions; containment must protect trust roots and preserve evidence outside the affected host.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-009",
+      "prompt": "A customer requires privileged session recording for database access but has strict privacy rules. What is the best design?",
+      "options": [
+        "Apply data minimisation, role-scoped recording access, retention and masking controls while preserving evidence required for security and compliance",
+        "Disable all recording without exception",
+        "Allow every database administrator to edit recordings",
+        "Store recordings indefinitely in a shared bucket"
+      ],
+      "answer_key": "A",
+      "explanation": "Privacy and accountability should be balanced through scoped capture, protected access and governed retention.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-010",
+      "prompt": "A production credential is used by multiple automation pipelines. What should the architect recommend?",
+      "options": [
+        "Keep the shared credential and rely on naming conventions",
+        "Separate workload identities and credentials by pipeline/environment, scope permissions and rotate independently",
+        "Use a human administrator's password",
+        "Store the credential in every repository"
+      ],
+      "answer_key": "B",
+      "explanation": "Separate workload identities improve attribution and prevent one pipeline compromise from affecting all environments.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-011",
+      "prompt": "A customer needs to manage SSH access to thousands of Linux servers across multiple network zones. Which architecture scales safely?",
+      "options": [
+        "Distribute one private key to every engineer",
+        "Permit direct SSH from all workstations",
+        "Use segmented gateways, target discovery, named identity mapping, short-lived certificates or controlled credential injection and per-zone policy",
+        "Disable host key verification"
+      ],
+      "answer_key": "C",
+      "explanation": "Segmented brokered access and short-lived identity-bound credentials scale without distributing persistent keys.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpcp-prof-012",
+      "prompt": "A customer wants to migrate from static privileged passwords to JIT access over several quarters. What is the strongest transition plan?",
+      "options": [
+        "Disable all existing credentials on day one",
+        "Allow unmanaged parallel access indefinitely",
+        "Migrate only the easiest servers and ignore the rest",
+        "Inventory and classify accounts, prioritise risk, pilot native short-lived access, stage migration by platform and verify retirement of static credentials"
+      ],
+      "answer_key": "D",
+      "explanation": "A phased migration reduces operational disruption while maintaining measurable progress toward eliminating standing privilege.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    }
+  ]
+}
