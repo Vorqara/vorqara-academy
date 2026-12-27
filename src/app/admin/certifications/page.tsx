@@ -94,7 +94,7 @@ export default function CertificationReviewPage(){
    <section className="cert-review-main">
     {!selectedProgramme?<div className="empty-state"><h3>Select a certification programme</h3><p>The review workspace will show the question bank, technical review, owner approval and SME validation controls.</p></div>:<>
      <div className="cert-review-heading"><div><div className="section-label">{selectedProgramme.credential_code} · {selectedProgramme.product}</div><h2>{selectedProgramme.title}</h2><p>{selectedProgramme.total_questions} questions · {selectedProgramme.release_approved} fully reviewed · {selectedProgramme.is_published?"Published":"Unpublished"}</p></div>
-      <button className={selectedProgramme.is_published?"quiet-button":"button button-publish"} disabled={busy} onClick={()=>publish(!selectedProgramme.is_published)}>{selectedProgramme.is_published?"Unpublish programme":"Publish programme"}</button>
+      <div className="cert-review-actions"><a className="secondary-button" href={"/api/admin/certifications/export?program_id="+encodeURIComponent(selected)}>Download review pack CSV</a><button className={selectedProgramme.is_published?"quiet-button":"button button-publish"} disabled={busy} onClick={()=>publish(!selectedProgramme.is_published)}>{selectedProgramme.is_published?"Unpublish programme":"Publish programme"}</button></div>
      </div>
      <div className="cert-review-stats">{stats.map(([label,value])=><article key={String(label)}><b>{value}</b><small>{label}</small></article>)}</div>
      <div className="cert-review-bank-gate"><b>Publication standard</b><span>200+ fully approved questions · 30% technical · 30% architecture · 40% scenario · 100 per sitting · 80 minutes · 80% pass · 2-year credential.</span></div>
