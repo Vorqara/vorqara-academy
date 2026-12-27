@@ -16,11 +16,11 @@ The Instructor Learning Studio is the controlled content-contribution workspace 
 1. Applicant applies at `/instructor`.
 2. Academy staff approve the instructor through the existing instructor review workflow.
 3. Approved instructor opens `/instructor/studio`, uploads a resource, and registers its metadata.
-4. New uploads are drafts. The instructor can see their own resource list.
+4. New uploads are drafts. The instructor can see their own resource list and explicitly submit a draft or rejected item for review.
 5. Academy staff review resources at `/admin/instructor-resources`, preview/download using a five-minute signed URL, and approve, reject or return to draft with feedback.
 
 ## Current limitations / next steps
 - Approval makes a resource eligible for Academy content use; it does not yet attach it to a course lesson or publish it to learners.
 - Course authoring integration, lesson-level resource assignment, captions/transcript rendering, video playback, upload progress/resume, and live-session recording ingestion remain follow-on work.
-- The browser uploader currently uses a single signed upload request. For large video files and unreliable connections, replace it with TUS resumable uploads before treating the workflow as production-grade.
+- The browser uploader uses Supabase TUS resumable uploads in 6 MiB chunks with visible progress. A failed transfer currently requires starting a fresh upload; persisted resume/retry after page reload is a follow-on improvement.
 - No real instructor recordings have been uploaded or reviewed in the current environment. Authenticated end-to-end browser QA is still required.
