@@ -6,7 +6,7 @@
     "product": "Vorqara Beacon",
     "level": "associate"
   },
-  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "status": "draft_bank_complete_pending_full_semantic_review_owner_approval_and_independent_sme_validation",
   "blueprint": {
     "required_total": 200,
     "required_domains": {
@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 192,
+    "total": 200,
     "technical": 60,
     "architecture": 60,
-    "scenario": 72,
+    "scenario": 80,
     "answer_key_distribution": {
-      "A": 48,
-      "B": 48,
-      "C": 48,
-      "D": 48
+      "A": 50,
+      "B": 50,
+      "C": 50,
+      "D": 50
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -4055,6 +4055,174 @@
       ],
       "answer_key": "D",
       "explanation": "A response action is complete only when the enforcement point confirms the outcome.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-193",
+      "prompt": "A customer discovers that Beacon marked an incident resolved because an endpoint isolation API accepted the request, but the endpoint never acknowledged isolation. What should be corrected?",
+      "options": [
+        "Separate action request acceptance from confirmed enforcement, retain pending/failed state and require endpoint acknowledgement before reporting isolation as complete",
+        "Keep the resolved status because the API returned 200",
+        "Delete the action history",
+        "Disable endpoint response"
+      ],
+      "answer_key": "A",
+      "explanation": "A successful API submission is not proof that the endpoint enforced the action.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-194",
+      "prompt": "A security analyst finds that a user accessed a sensitive cloud resource using a token issued to an automation workload. What should be investigated?",
+      "options": [
+        "Only the user's job title",
+        "Token issuer and subject, workload identity, token delegation, source device, resource permissions and subsequent activity",
+        "The cloud provider logo",
+        "The resource's display name"
+      ],
+      "answer_key": "B",
+      "explanation": "Workload-issued tokens can be misused or delegated; trace the token's full identity and use.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-195",
+      "prompt": "A customer wants to confirm that a critical alert was not missed during a regional ingestion outage. What evidence is required?",
+      "options": [
+        "A dashboard screenshot",
+        "The number of active analysts",
+        "Source-side event counts, collector sequence and buffer integrity, replay acknowledgements, parser status and detection coverage for the outage window",
+        "The regional office location"
+      ],
+      "answer_key": "C",
+      "explanation": "Coverage assurance requires reconciling source events through ingestion and detection.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-196",
+      "prompt": "A customer asks an analyst to close a case because the suspected attacker account has been disabled. What should the analyst verify first?",
+      "options": [
+        "That the account no longer appears in the directory",
+        "That the case is old",
+        "That the alert count is low",
+        "Active sessions, tokens, API keys, delegated grants, persistence mechanisms and affected resources have been contained and reviewed"
+      ],
+      "answer_key": "D",
+      "explanation": "Disabling the account may not remove existing access or persistence.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-197",
+      "prompt": "A customer discovers that a detection rule excluded all events from a privileged service account and an attacker used that account. What should happen?",
+      "options": [
+        "Remove the broad exclusion, assess activity during the blind period and replace it with narrow expected-behaviour baselines and anomaly detection",
+        "Keep the exclusion because service accounts are noisy",
+        "Delete the account from monitoring",
+        "Disable all service-account alerts"
+      ],
+      "answer_key": "A",
+      "explanation": "Broad exclusions hide high-value identities; restore visibility and assess the historical gap.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-198",
+      "prompt": "A cloud audit source begins sending events with missing actor identity after an API version change. What should Beacon do?",
+      "options": [
+        "Continue treating events as complete",
+        "Flag attribution as incomplete, preserve raw payloads, update the parser and reprocess retained events before relying on actor-based detections",
+        "Delete the source",
+        "Mark all events benign"
+      ],
+      "answer_key": "B",
+      "explanation": "Missing actor fields undermine attribution and should be visible and corrected from raw evidence.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-199",
+      "prompt": "A customer wants to share an incident timeline with a regulator but must protect unrelated employee personal data. What is the correct approach?",
+      "options": [
+        "Send the entire raw log archive",
+        "Delete the incident evidence",
+        "Produce an authorised minimised or redacted export linked to preserved originals with recipient and chain-of-custody audit",
+        "Ask the regulator to ignore personal data"
+      ],
+      "answer_key": "C",
+      "explanation": "Disclosure should be scoped and privacy-aware while preserving evidentiary integrity.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-200",
+      "prompt": "A case includes a suspicious process, a new privileged account and unusual outbound traffic on the same server. What should the analyst do?",
+      "options": [
+        "Treat them as unrelated because they are different alert types",
+        "Close the lower-severity alerts",
+        "Investigate only the process",
+        "Correlate identity, process, account lifecycle and network events into one incident hypothesis, preserve evidence and scope related assets"
+      ],
+      "answer_key": "D",
+      "explanation": "Multiple signals on one host may form a connected attack chain and should be investigated together.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
