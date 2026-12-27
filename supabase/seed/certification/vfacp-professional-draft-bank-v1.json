@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 24,
-    "technical": 24,
+    "total": 36,
+    "technical": 36,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 6,
-      "B": 6,
-      "C": 6,
-      "D": 6
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 9
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -527,6 +527,258 @@
       ],
       "answer_key": "D",
       "explanation": "Untrusted build code should not reach cloud metadata or obtain worker credentials through the network.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-025",
+      "prompt": "A customer wants Forge to detect insecure access-control changes in a microservice API. Which testing approach is most effective?",
+      "options": [
+        "Combine SAST data-flow analysis with API contract and dynamic authorization tests covering roles, tenants, object ownership and negative cases",
+        "Scan only the user interface",
+        "Rely on a dependency inventory",
+        "Check only that endpoints use HTTPS"
+      ],
+      "answer_key": "A",
+      "explanation": "Access-control defects often require tracing server-side enforcement and validating actual API behaviour across identities and tenants.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-026",
+      "prompt": "A developer's fix changes an ORM query to use parameter binding, but the application still builds a dynamic table name from user input. What remains?",
+      "options": [
+        "No risk because the values are parameterised",
+        "Potential injection through SQL identifiers or query structure; validate identifiers against a strict allowlist and review the full query construction",
+        "Only a password issue",
+        "A missing SBOM"
+      ],
+      "answer_key": "B",
+      "explanation": "Parameter binding protects values but not every dynamic SQL identifier or query fragment.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-027",
+      "prompt": "A customer wants Forge to identify vulnerable components in firmware images and embedded binaries. What should the platform support?",
+      "options": [
+        "Only source code scanning",
+        "Only container image scanning",
+        "Binary and firmware component analysis, SBOM extraction where possible, signature/provenance checks and vulnerability mapping with coverage limits stated",
+        "A password policy check"
+      ],
+      "answer_key": "C",
+      "explanation": "Embedded artifacts require binary/component analysis and transparent reporting where package metadata is incomplete.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-028",
+      "prompt": "A security finding is fixed in source, but the build cache may still contain the vulnerable dependency. What should happen?",
+      "options": [
+        "Close the finding immediately",
+        "Delete the source branch",
+        "Change the scan timestamp",
+        "Rebuild from controlled inputs, invalidate stale cache as needed, scan the exact artifact and verify its digest before release"
+      ],
+      "answer_key": "D",
+      "explanation": "A source change is not proof that the resulting artifact is fixed if stale build inputs or caches remain.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-029",
+      "prompt": "A customer uses multiple package registries with overlapping package names. What is the strongest supply-chain control?",
+      "options": [
+        "Namespace and source allowlists, lockfile integrity, trusted registry priority and provenance validation to prevent dependency confusion",
+        "Allow whichever registry responds first",
+        "Disable package signatures",
+        "Use one global package credential"
+      ],
+      "answer_key": "A",
+      "explanation": "Explicit package source and namespace controls prevent unintended substitution from public or untrusted registries.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-030",
+      "prompt": "A team wants to scan API runtime traffic for security weaknesses. What should Forge consider?",
+      "options": [
+        "Replace SAST with runtime scanning",
+        "Use authorised, scoped DAST/API tests in safe environments with test identities, data controls and clear separation from production impact",
+        "Run destructive tests against production by default",
+        "Disable API authentication"
+      ],
+      "answer_key": "B",
+      "explanation": "Runtime testing should be controlled and non-destructive, with explicit scope and safe test data.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-031",
+      "prompt": "A developer adds a regular expression to validate email addresses but uses it to authorise account ownership. What is the security issue?",
+      "options": [
+        "The regular expression may be too long",
+        "The application may load slowly",
+        "Input format validation does not prove identity or ownership; use verified identity and authorization controls",
+        "The API needs a new version"
+      ],
+      "answer_key": "C",
+      "explanation": "Syntactic validation is not authentication or proof of ownership.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-032",
+      "prompt": "A customer wants to know whether a vulnerable package is present in deployed workloads, not just source repositories. What should Forge integrate?",
+      "options": [
+        "Developer training records",
+        "A list of repository names",
+        "A count of open pull requests",
+        "Runtime or deployment asset inventory linked to immutable artifact and component identifiers"
+      ],
+      "answer_key": "D",
+      "explanation": "Deployment inventory ties component risk to actual running workloads rather than source intent alone.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-033",
+      "prompt": "A build pipeline uses a third-party action that can modify release artifacts. What should the security review require?",
+      "options": [
+        "Pinned and verified action provenance, least-privilege token permissions, isolated runners, review of action code and artifact attestation",
+        "A shared global token",
+        "No review because the action is popular",
+        "A longer build timeout"
+      ],
+      "answer_key": "A",
+      "explanation": "Third-party actions are part of the trusted build chain and need integrity and permission controls.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-034",
+      "prompt": "A customer asks to suppress a finding for a dependency used only in a feature branch. What is the safest scope?",
+      "options": [
+        "Global suppression for the package",
+        "A branch- and artifact-scoped disposition with evidence and expiry, retaining visibility in active release branches",
+        "Delete the vulnerability rule",
+        "Suppress all transitive dependencies"
+      ],
+      "answer_key": "B",
+      "explanation": "Suppression should be limited to the actual affected branch and should not hide the same risk elsewhere.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-035",
+      "prompt": "A Forge scan finds a hardcoded JWT signing secret in a test file. What should the developer do?",
+      "options": [
+        "Move it to a private repository",
+        "Encrypt it with base64",
+        "Treat it as exposed, rotate it if real, remove it from code/history where feasible and use a managed test secret",
+        "Rename the test file"
+      ],
+      "answer_key": "C",
+      "explanation": "Test code can leak real signing material; secret lifecycle and removal are still necessary.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-036",
+      "prompt": "A customer wants to measure whether security fixes actually reduce risk over time. Which metric set is useful?",
+      "options": [
+        "Number of developers",
+        "Number of repositories only",
+        "Total scan duration",
+        "Time to remediate by severity, recurrence, exception age, exploitable exposure and verified closure rate"
+      ],
+      "answer_key": "D",
+      "explanation": "Risk trends should measure remediation effectiveness and recurrence, not just scan volume.",
       "domain": "technical",
       "difficulty": "professional",
       "review_status": "draft",
