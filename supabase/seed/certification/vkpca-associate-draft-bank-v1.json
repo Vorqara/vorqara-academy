@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 180,
+    "total": 188,
     "technical": 60,
     "architecture": 60,
-    "scenario": 60,
+    "scenario": 68,
     "answer_key_distribution": {
-      "A": 45,
-      "B": 45,
-      "C": 45,
-      "D": 45
+      "A": 47,
+      "B": 47,
+      "C": 47,
+      "D": 47
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3803,6 +3803,174 @@
       ],
       "answer_key": "D",
       "explanation": "Authorization should account for current resource risk, not rely on stale classification at request time.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-181",
+      "prompt": "An engineer requests access to a privileged account using a ticket that was closed yesterday. What should Keybox require?",
+      "options": [
+        "A current request or formally reopened change with valid justification, scope, approval and time window",
+        "Accept the closed ticket as permanent authorization",
+        "Allow access because the account exists in the vault",
+        "Use another engineer's approval"
+      ],
+      "answer_key": "A",
+      "explanation": "A closed change no longer establishes current authority; access needs a valid active authorization.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-182",
+      "prompt": "A customer reports that a privileged account remains accessible through a local password after Keybox access was revoked. What is the correct remediation?",
+      "options": [
+        "Hide the account from Keybox",
+        "Rotate or disable the target credential, remove any copied trust material and verify that direct access is no longer possible",
+        "Change the user's portal role only",
+        "Wait for the next scheduled vault sync"
+      ],
+      "answer_key": "B",
+      "explanation": "Vault-side revocation does not invalidate credentials already copied; target-side trust must be removed.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-183",
+      "prompt": "A team needs to share a privileged account between two shifts. Which design best supports accountability?",
+      "options": [
+        "One shared password with no checkout records",
+        "A generic account used from a shared workstation",
+        "Named user checkout or brokered sessions with per-user approval, time limits and evidence",
+        "A password printed in the operations room"
+      ],
+      "answer_key": "C",
+      "explanation": "Shared target identities require named attribution at the access broker and strict control of each use.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-184",
+      "prompt": "An administrator sees repeated failed attempts to retrieve a sensitive secret from an account that normally does not access it. What should happen?",
+      "options": [
+        "Ignore it if no retrieval succeeded",
+        "Disable all vault notifications",
+        "Delete the account's audit history",
+        "Investigate the anomalous attempts, verify identity and role, contain suspicious access and preserve evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Repeated unauthorised attempts may indicate compromised identity or privilege probing and require investigation.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-185",
+      "prompt": "A privileged user requests access to production during an approved change freeze. What should the approver do?",
+      "options": [
+        "Apply the change-freeze policy and require a documented exception from the appropriate authority before access",
+        "Approve automatically because the user is an administrator",
+        "Ignore the freeze if the request is urgent",
+        "Grant access but disable session logging"
+      ],
+      "answer_key": "A",
+      "explanation": "A change freeze is a governance control; exceptions require explicit authority and traceable justification.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-186",
+      "prompt": "A target password is rotated, but Keybox cannot confirm whether the target accepted it because the network connection dropped. How should the state be represented?",
+      "options": [
+        "Successful",
+        "Unknown or unverified pending reconciliation; do not claim success until target state is confirmed",
+        "Failed permanently without investigation",
+        "No change needed"
+      ],
+      "answer_key": "B",
+      "explanation": "Ambiguous outcomes must remain unverified until reconciled; reporting success without confirmation is unsafe.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-187",
+      "prompt": "A user requests a secret for an emergency but selects the wrong account in the request. What should the approver do?",
+      "options": [
+        "Approve and let the user choose later",
+        "Approve all accounts in the same folder",
+        "Correct or resubmit the request with the exact account and justification before access is granted",
+        "Share the password in the incident channel"
+      ],
+      "answer_key": "C",
+      "explanation": "The request must identify the actual secret so policy and approval are meaningful.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-188",
+      "prompt": "A privileged account is no longer used, but its credentials are embedded in a legacy automation job. What is the safest approach?",
+      "options": [
+        "Delete the account immediately without checking",
+        "Leave it active forever",
+        "Share the credential with the new team",
+        "Map the dependency, migrate the job to a managed identity or replacement secret, validate operation and then retire the old account"
+      ],
+      "answer_key": "D",
+      "explanation": "Legacy dependencies need controlled migration before retirement so security improvement does not cause outages.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
