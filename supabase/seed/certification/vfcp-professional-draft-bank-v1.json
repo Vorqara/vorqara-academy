@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 192,
+    "total": 200,
     "technical": 60,
     "architecture": 60,
-    "scenario": 72,
+    "scenario": 80,
     "answer_key_distribution": {
-      "A": 49,
-      "B": 48,
-      "C": 48,
-      "D": 47
+      "A": 51,
+      "B": 50,
+      "C": 50,
+      "D": 49
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -4055,6 +4055,174 @@
       ],
       "answer_key": "D",
       "explanation": "A useful post-incident report links evidence and impact to causes, recovery and accountable corrective actions.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000193-f20c-4a01-9a01-000000000193",
+      "prompt": "A customer reports that a policy rollback completed, but some endpoints continue enforcing the previous restrictive configuration. What should the incident owner verify?",
+      "options": [
+        "Rollback target version, endpoint acknowledgement and application state, cached policy behaviour and any blocked or unreachable cohort",
+        "Whether the rollback button changed colour",
+        "Whether the endpoint users restarted their browsers",
+        "Whether the customer has renewed its licence"
+      ],
+      "answer_key": "A",
+      "explanation": "A control-plane rollback is not proof of endpoint rollback. Verify version and enforcement state across the affected cohort.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000194-f20c-4a01-9a01-000000000194",
+      "prompt": "A customer requests that Flock automatically suppress alerts whenever an endpoint is assigned to a maintenance group. What is the safer design?",
+      "options": [
+        "Suppress all events permanently for any endpoint in the group",
+        "Use time-bounded, scoped maintenance windows with authorised ownership, explicit alert suppression rules, retained evidence and automatic expiry",
+        "Allow endpoint users to add themselves to maintenance groups",
+        "Delete events generated during maintenance"
+      ],
+      "answer_key": "B",
+      "explanation": "Maintenance suppression should be narrowly scoped and temporary; evidence should remain available for retrospective review.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000195-f20c-4a01-9a01-000000000195",
+      "prompt": "An MSP's technician account is compromised, and the account had delegated access to multiple customer tenants. What is the most appropriate response scope?",
+      "options": [
+        "Investigate only the MSP's own tenant",
+        "Wait for each customer to independently report suspicious activity",
+        "Contain the identity centrally, revoke sessions and delegated credentials, assess actions across every authorised tenant and notify affected customers under policy",
+        "Delete the technician's audit history"
+      ],
+      "answer_key": "C",
+      "explanation": "A compromised delegated identity can affect every customer in its scope, so containment and impact assessment must cover all delegated tenants.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000196-f20c-4a01-9a01-000000000196",
+      "prompt": "A customer discovers that its incident response team cannot distinguish an isolation request from a confirmed isolation outcome in exported reports. What should the product team correct?",
+      "options": [
+        "Rename the request field to completed",
+        "Remove the isolation event from reports",
+        "Treat API acceptance as proof of endpoint enforcement",
+        "Represent requested, accepted, applied, verified and failed states separately, with timestamps and evidence references"
+      ],
+      "answer_key": "D",
+      "explanation": "Clear action-state semantics prevent operators and auditors from mistaking intent or API acceptance for verified enforcement.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000197-f20c-4a01-9a01-000000000197",
+      "prompt": "A Flock policy evaluation service is unavailable, but endpoints continue to use cached policy. What should operations communicate to the customer?",
+      "options": [
+        "Which policy remains active, its age and expiry, what local controls continue, what central functions are degraded and how reconciliation will occur",
+        "That all security functions are fully operational",
+        "That cached policy is always equivalent to the latest policy",
+        "That the customer should disable all endpoint agents"
+      ],
+      "answer_key": "A",
+      "explanation": "A degraded-mode communication should state the actual continuity boundary, freshness and limitations rather than overstate service health.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000198-f20c-4a01-9a01-000000000198",
+      "prompt": "A customer asks for evidence that an emergency policy exception was removed after expiry. Which evidence is strongest?",
+      "options": [
+        "A calendar reminder sent to the administrator",
+        "The exception lifecycle audit, expiry enforcement result, effective policy evaluation and endpoint acknowledgements confirming restoration",
+        "A screenshot showing the exception is no longer in the editor",
+        "An email saying the exception was probably removed"
+      ],
+      "answer_key": "B",
+      "explanation": "The proof should link lifecycle enforcement to effective policy state and endpoint application, not rely on a reminder or UI alone.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000199-f20c-4a01-9a01-000000000199",
+      "prompt": "A customer finds that a tenant administrator can alter audit-event retention settings and delete records without a second approver. What should the security owner recommend?",
+      "options": [
+        "Accept the risk because tenant administrators are trusted",
+        "Hide the retention settings from the user interface",
+        "Protect audit retention and deletion with separate permissions, immutable or protected storage where required, approval and independent audit",
+        "Allow deletion only during business hours"
+      ],
+      "answer_key": "C",
+      "explanation": "Audit evidence requires stronger controls than ordinary tenant configuration, including separation of duties and protected retention.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000200-f20c-4a01-9a01-000000000200",
+      "prompt": "A customer reports that a detection rule stopped generating alerts after a product upgrade. What is the best investigation path?",
+      "options": [
+        "Assume there were no threats during the period",
+        "Delete the rule and create a new one without comparison",
+        "Increase alert severity until events appear",
+        "Compare rule version and configuration, input schema and source health, processing errors and test fixtures; then restore through controlled validation"
+      ],
+      "answer_key": "D",
+      "explanation": "A detection regression can arise from rule, schema or pipeline changes. Diagnose with versioned evidence and controlled tests.",
       "domain": "scenario",
       "difficulty": "professional",
       "review_status": "draft",
