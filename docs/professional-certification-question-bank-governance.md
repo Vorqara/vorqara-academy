@@ -39,8 +39,9 @@ The current 200-question Flock Associate draft bank snapshot and its review-stat
 - 18 professional certification programmes exist; all are unpublished.
 - Supabase currently contains 151 Flock Associate draft questions; 0 are approved for exam use, and all 151 remain owner-pending and SME-pending.
 - The committed GitHub seed snapshot contains 200 questions (60 technical, 60 architecture, 80 scenario). The additional 49 questions are not yet imported into Supabase.
-- The 200-question seed passed structural validation: 0 duplicate prompts, 0 duplicate IDs, 0 invalid option sets, 0 invalid answer keys, 0 invalid explanations, and all review states remain draft/owner-pending/SME-pending. Internal AI-assisted first-pass review is not external SME validation.
-- The other 17 programmes contain no questions.
+- The Flock Associate 200-question seed passed structural validation: 0 duplicate prompts, 0 duplicate IDs, 0 invalid option sets, 0 invalid answer keys, 0 invalid explanations, and all review states remain draft/owner-pending/SME-pending. The Flock Professional 47-question seed also passed structural checks, with balanced answer-key positions; it remains an incomplete technical-domain draft. Internal AI-assisted first-pass review is not external SME validation.
+- Flock Professional (VFCP) has a 47-question draft seed snapshot so far: 47 technical, 0 architecture and 0 scenario items. It is incomplete and not imported into Supabase.
+- The other 16 programmes have no committed question-bank seed snapshots yet.
 - No certification programme is eligible for publication.
 - The admin console is available at `/admin/certifications` after administrator sign-in.
 
