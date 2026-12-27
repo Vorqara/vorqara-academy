@@ -15,7 +15,7 @@ export default function ProfessionalCertificationExam(){
   const [result,setResult]=useState<any>(null);
   const [error,setError]=useState("");
   async function start(){
-    setBusy(true);setAutoSubmitTriggered(true);setError("");
+    setBusy(true);setAutoSubmitTriggered(false);setError("");
     const response=await fetch("/api/academy/certifications/start",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({programId:id})});
     const data=await response.json().catch(()=>({}));
     if(!response.ok){setError(data.error||"Unable to start examination.");setBusy(false);return;}
@@ -23,7 +23,7 @@ export default function ProfessionalCertificationExam(){
   }
   async function submit(){
     if(!attempt||busy||result)return;
-    setBusy(true);setError("");
+    setBusy(true);setAutoSubmitTriggered(true);setError("");
     const response=await fetch("/api/academy/certifications/submit",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({attemptId:attempt.attempt_id,answers})});
     const data=await response.json().catch(()=>({}));
     if(!response.ok)setError(data.error||"Unable to submit examination.");else setResult(data);
