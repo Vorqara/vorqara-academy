@@ -1,6 +1,6 @@
 # Vorqara Academy — Final Release Readiness
 
-**Checkpoint:** 27 December 2026  
+**Checkpoint:** 27 December 2026 (updated after draft lab seeding)  
 **Target:** Controlled production deployment on 28 December 2026  
 **Repository:** `Vorqara/vorqara-academy`  
 **Branch:** `academy/expanded-ecosystem-rollout`  
@@ -29,6 +29,7 @@ This document is the release gate. A green source build is necessary but is not 
 - Free individual enrolment has a dedicated authenticated workflow.
 - Certification programme records and approved USD prices exist; all programmes remain unpublished.
 - Certification question insertion has been tested after correcting the JSON-to-record column mapping. The Flock Associate bank currently contains 51 unique draft questions. They have not been approved.
+- Six unpublished, synthetic-data lab exercises (Flock, Entry, Keybox, Forge, Beacon and Spark) are seeded in the Academy database. They are draft curriculum content only, not an operational lab execution environment.
 - The feature branch is 19 commits ahead of `main`, with no commits behind it.
 - Draft PR #1 exists. It is intentionally not merged.
 - A previous production build passed, but it was for an earlier commit.
