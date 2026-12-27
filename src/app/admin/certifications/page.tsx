@@ -69,6 +69,18 @@ export default function CertificationReviewPage(){
   try{const parsed=JSON.parse(importJson);if(!Array.isArray(parsed))throw Error("The import file must contain a JSON array.");const r=await fetch("/api/admin/certifications/import",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({program_id:selected,questions:parsed})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice(`${d.result.imported} questions imported as drafts. No review approvals were applied.`);setImportJson("");await refresh()}
   catch(e){setError(e instanceof Error?e.message:"Unable to import question batch.")}finally{setBusy(false)}
  }
+ async function bulkOwnerDecision(status:"approved"|"rejected"){
+  if(!selectedProgramme)return;
+  const pending=questions.filter(q=>q.technical_review_status==="passed"&&q.owner_approval_status==="pending").length;
+  if(!pending){setError("There are no technically reviewed questions awaiting owner decision.");return}
+  const confirmation=status==="approved"?"Approve all "+pending+" technically reviewed questions for "+selectedProgramme.credential_code+"?":"Reject all "+pending+" technically reviewed questions for "+selectedProgramme.credential_code+"?";
+  if(!window.confirm(confirmation))return;
+  const decisionNotes=window.prompt("Record the owner decision rationale (at least 10 characters):");
+  if(!decisionNotes||decisionNotes.trim().length<10)return;
+  setBusy(true);setError("");setNotice("");
+  try{const r=await fetch("/api/admin/certifications/owner-approval",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({program_id:selected,status,notes:decisionNotes})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice("Owner decision recorded for "+d.result.questions_updated+" questions. Independent SME validation remains a separate gate.");await refresh()}
+  catch(e){setError(e instanceof Error?e.message:"Unable to save bulk owner decision.")}finally{setBusy(false)}
+ }
  async function publish(published:boolean){
   if(!selectedProgramme)return;const warning=published?"Publish this certification programme? Only questions with technical review, owner approval and recorded SME validation count toward the 200-question gate.":"Unpublish this certification programme?";
   if(!window.confirm(warning))return;setBusy(true);setError("");setNotice("");
@@ -98,6 +110,7 @@ export default function CertificationReviewPage(){
      </div>
      <div className="cert-review-stats">{stats.map(([label,value])=><article key={String(label)}><b>{value}</b><small>{label}</small></article>)}</div>
      <div className="cert-review-bank-gate"><b>Publication standard</b><span>200+ fully approved questions · 30% technical · 30% architecture · 40% scenario · 100 per sitting · 80 minutes · 80% pass · 2-year credential.</span></div>
+     <div className="cert-owner-bulk"><div><b>Owner approval</b><p>{questions.filter(q=>q.technical_review_status==="passed"&&q.owner_approval_status==="pending").length} technically reviewed questions are awaiting your decision. Bulk approval does not bypass independent SME validation.</p></div><button className="button" disabled={busy||!questions.some(q=>q.technical_review_status==="passed"&&q.owner_approval_status==="pending")} onClick={()=>bulkOwnerDecision("approved")}>Owner approve all technically reviewed questions</button></div>
      <details className="cert-import-panel"><summary>Import a reviewed draft batch (JSON)</summary><p>Use this for generated question batches. Imports are limited to 200 per request, validated for unique prompts, four distinct options, a valid answer key, explanation, domain and difficulty. All imported questions start as drafts with technical, owner and SME review pending.</p><textarea rows={8} value={importJson} onChange={e=>setImportJson(e.target.value)} placeholder={'[{"prompt":"...","options":["A","B","C","D"],"answer_key":"A","explanation":"...","domain":"technical","difficulty":"associate"}]'}/><button className="button" disabled={busy||!importJson.trim()} onClick={importQuestions}>Validate and import draft questions</button></details>
      <div className="cert-review-tools"><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search question text"/><select value={filter} onChange={e=>setFilter(e.target.value)}><option value="all">All questions</option><option value="draft">Draft</option><option value="approved">Fully approved</option><option value="rejected">Rejected</option><option value="passed">Technical review passed</option><option value="needs_revision">Needs revision</option><option value="pending">Pending review</option></select></div>
      <div className="cert-question-workspace">
