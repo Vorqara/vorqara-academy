@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 128,
+    "total": 136,
     "technical": 60,
     "architecture": 60,
-    "scenario": 8,
+    "scenario": 16,
     "answer_key_distribution": {
-      "A": 32,
-      "B": 32,
-      "C": 32,
-      "D": 32
+      "A": 34,
+      "B": 34,
+      "C": 34,
+      "D": 34
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2711,6 +2711,174 @@
       ],
       "answer_key": "D",
       "explanation": "Continuity should be deliberately limited and auditable rather than becoming an authentication bypass.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-129",
+      "prompt": "A phishing-resistant authentication rollout causes a significant increase in account recovery requests. What should the identity architect investigate?",
+      "options": [
+        "Authenticator enrolment, device binding, recovery proofing, fallback policy and help-desk assurance, then strengthen the weakest recovery paths without weakening primary authentication",
+        "Disable phishing-resistant authentication globally",
+        "Allow password-only recovery for all users",
+        "Treat every recovery request as malicious"
+      ],
+      "answer_key": "A",
+      "explanation": "Strong authentication can be undermined by weak recovery; assess the full lifecycle and apply equivalent assurance to recovery.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-130",
+      "prompt": "A merger introduces two identity authorities that both issue the same employee identifier to different people. What is the correct architecture response?",
+      "options": [
+        "Assume the identifiers refer to the same person",
+        "Introduce an enterprise identity correlation key, preserve source-qualified identifiers and resolve collisions through verified ownership and provenance",
+        "Delete the newer identity",
+        "Use email address as the only permanent identifier"
+      ],
+      "answer_key": "B",
+      "explanation": "Source-qualified identifiers and a separate correlation key prevent collisions and preserve identity provenance.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-131",
+      "prompt": "A conditional access policy blocks a critical service account because it has no interactive device posture. What is the best design?",
+      "options": [
+        "Exclude all service accounts from conditional access",
+        "Grant the service account global administrator rights",
+        "Use workload identity controls appropriate to non-human principals, such as workload attestation, scoped credentials, network/context restrictions and monitored exceptions",
+        "Allow service accounts to use employee passwords"
+      ],
+      "answer_key": "C",
+      "explanation": "Non-human identities need workload-specific trust signals and controls rather than blind exclusion or human-only requirements.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-132",
+      "prompt": "An attacker gains control of a delegated administrator in one subsidiary and attempts to elevate privileges in the parent organisation. What architecture should prevent this?",
+      "options": [
+        "A shared administrator password across the hierarchy",
+        "A single role inherited by every subsidiary",
+        "A common directory without tenant boundaries",
+        "Explicit administrative scope boundaries, non-transitive delegation by default, privileged role separation and tested cross-boundary denial"
+      ],
+      "answer_key": "D",
+      "explanation": "Delegation must not implicitly cross organisational boundaries; parent and subsidiary authority should be explicitly scoped.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-133",
+      "prompt": "An enterprise wants to implement just-in-time privileged access across cloud consoles, databases and identity administration. What is the key design challenge?",
+      "options": [
+        "Consistent identity binding, resource-specific entitlement, approval, short-lived credential/session issuance and reliable revocation across heterogeneous targets",
+        "Using one permanent privileged role for all platforms",
+        "Disabling target-side audit logs",
+        "Allowing users to choose their own privilege duration"
+      ],
+      "answer_key": "A",
+      "explanation": "JIT must maintain consistent governance across different target protocols and ensure issued authority expires and is revoked.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-134",
+      "prompt": "A directory connector loses connectivity for several hours and queues lifecycle events. What should happen when connectivity returns?",
+      "options": [
+        "Apply events in arbitrary order and ignore duplicates",
+        "Replay with ordering, idempotency and conflict handling, reconcile authoritative state and audit delayed changes",
+        "Discard all queued events",
+        "Create new identities for every event"
+      ],
+      "answer_key": "B",
+      "explanation": "Lifecycle replay must handle ordering and duplication safely and reconcile against the current authoritative state.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-135",
+      "prompt": "A high-risk user is assigned an emergency administrator role during an incident. What should happen after the incident ends?",
+      "options": [
+        "Leave the role active for future emergencies",
+        "Rename the role to standard administrator",
+        "Expire the elevation, revoke active sessions/tokens and verify removal of downstream privileges, then review the emergency use",
+        "Delete the audit record"
+      ],
+      "answer_key": "C",
+      "explanation": "Emergency privilege must be time-bounded and its downstream effects verified after the incident.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-136",
+      "prompt": "An enterprise identity graph links employees, contractors, service principals and devices. What is the main governance risk if relationships are inferred without provenance?",
+      "options": [
+        "The graph will contain too few nodes",
+        "The dashboard may render slowly",
+        "Users may have to log in twice",
+        "Incorrect inferred relationships can create false trust or privilege paths; provenance, confidence and explicit verification are required"
+      ],
+      "answer_key": "D",
+      "explanation": "Identity relationships influence authorization and risk analysis, so uncertain inferences must not silently become trusted facts.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
