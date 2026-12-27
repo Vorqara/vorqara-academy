@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 12,
-    "technical": 12,
+    "total": 24,
+    "technical": 24,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 3,
-      "B": 3,
-      "C": 3,
-      "D": 3
+      "A": 6,
+      "B": 6,
+      "C": 6,
+      "D": 6
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -275,6 +275,258 @@
       ],
       "answer_key": "D",
       "explanation": "Disabling an identity may not terminate existing application sessions; revocation and session expiry behaviour must be verified.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-013",
+      "prompt": "A user authenticates successfully but receives an access-denied decision for a business application. Which distinction should the administrator understand?",
+      "options": [
+        "Authentication confirms the user's identity; authorization determines whether the user may perform the requested action",
+        "Authentication and authorization are always the same check",
+        "A successful login guarantees access to every application",
+        "An access-denied decision proves the password is incorrect"
+      ],
+      "answer_key": "A",
+      "explanation": "Successful authentication establishes identity, but application access is separately governed by authorization and policy.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-014",
+      "prompt": "An organisation uses groups to assign application access. A user is removed from a group but retains access in the target application. What should be checked?",
+      "options": [
+        "Whether the user's profile photo was updated",
+        "Provisioning/deprovisioning status, connector errors, sync timing and whether the target application has a separate local grant",
+        "Whether the user has a company laptop",
+        "Whether the group name contains a department code"
+      ],
+      "answer_key": "B",
+      "explanation": "Removing a group membership must propagate to the target application; connector state and independent grants can explain lingering access.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-015",
+      "prompt": "A user is locked out after too many failed sign-in attempts. What is the safest support action?",
+      "options": [
+        "Ask the user to send their password for testing",
+        "Disable lockout controls permanently",
+        "Verify the user's identity and follow the documented unlock or recovery process while checking for suspicious sign-in activity",
+        "Create an administrator account for the user"
+      ],
+      "answer_key": "C",
+      "explanation": "Unlocking should follow identity verification and should not ignore a possible password attack.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-016",
+      "prompt": "A business application requires SAML single sign-on. Which information is normally exchanged to establish trust?",
+      "options": [
+        "The user's personal password in plain text",
+        "A screenshot of the identity provider configuration",
+        "A shared spreadsheet of employee accounts",
+        "Federation metadata such as entity identifiers, endpoints, certificates and configured claims"
+      ],
+      "answer_key": "D",
+      "explanation": "SAML federation relies on exchanged metadata and signed assertions, not on sharing user passwords.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-017",
+      "prompt": "An administrator needs to provide a user access to a new application. What should happen before assigning the entitlement?",
+      "options": [
+        "Confirm business need, appropriate role and approval under the organisation's access policy",
+        "Grant administrator access temporarily and review it next year",
+        "Use the permissions of the user's closest colleague",
+        "Allow the user to choose the entitlement without review"
+      ],
+      "answer_key": "A",
+      "explanation": "Access should be tied to a validated business need and the least-privilege role with required approval.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-018",
+      "prompt": "A user's account is protected by MFA, but the user approves an unexpected push notification. What risk does this illustrate?",
+      "options": [
+        "MFA eliminates all account compromise risks",
+        "MFA fatigue or push-approval abuse; users need clear reporting guidance and stronger number-matching or phishing-resistant options where supported",
+        "The identity provider has stopped encrypting passwords",
+        "The application has automatically disabled authorization"
+      ],
+      "answer_key": "B",
+      "explanation": "MFA can be socially engineered; controls and user guidance should reduce blind approval of unexpected prompts.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-019",
+      "prompt": "An organisation wants to reduce the number of standing administrator accounts. Which practice helps?",
+      "options": [
+        "Create one shared administrator identity for the whole IT team",
+        "Give every employee permanent admin rights",
+        "Use named privileged identities with just-in-time elevation, limited duration and approval where supported",
+        "Store admin passwords in a shared team document"
+      ],
+      "answer_key": "C",
+      "explanation": "Named, time-bound elevation reduces standing privilege and preserves individual accountability.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-020",
+      "prompt": "An employee changes their legal name but remains in the same role. What should the identity administrator do?",
+      "options": [
+        "Create a new identity and discard all history",
+        "Change the username without checking downstream application dependencies",
+        "Remove all application access until the next quarterly review",
+        "Update authoritative identity attributes and ensure connected applications receive the supported change without breaking stable identity linkage"
+      ],
+      "answer_key": "D",
+      "explanation": "Attribute changes should propagate while stable identifiers preserve account continuity and audit history.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-021",
+      "prompt": "A user reports that an application tile is missing from the access portal. What is the most relevant first check?",
+      "options": [
+        "Whether the user has the required assigned entitlement and whether the application is available to that user's organisation or group",
+        "Whether the user has cleared browser history",
+        "Whether another employee can see a different wallpaper",
+        "Whether the application has a public marketing website"
+      ],
+      "answer_key": "A",
+      "explanation": "Portal visibility commonly depends on assigned entitlements and application availability scope.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-022",
+      "prompt": "A company wants to prevent former employees from retaining access through personal API tokens. What should its leaver process include?",
+      "options": [
+        "Disable only interactive login",
+        "Revoke or rotate issued API tokens, application credentials and delegated grants, and verify deprovisioning",
+        "Ask former employees to delete tokens themselves",
+        "Leave tokens active until their natural expiry regardless of risk"
+      ],
+      "answer_key": "B",
+      "explanation": "Non-interactive credentials can outlive account disablement and must be included in the leaver lifecycle.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-023",
+      "prompt": "A manager requests access for a new team member but cannot identify which business applications are needed. What is the best next step?",
+      "options": [
+        "Grant broad access to avoid delays",
+        "Copy all permissions from the manager",
+        "Clarify job responsibilities and use an approved role or access profile before assigning entitlements",
+        "Create an unrestricted temporary account"
+      ],
+      "answer_key": "C",
+      "explanation": "Role-based access should reflect actual job duties; uncertainty is a reason to clarify, not to overgrant.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-024",
+      "prompt": "An application owner discovers that a terminated employee's account still exists in the application after deprovisioning. What should be recorded?",
+      "options": [
+        "Only the employee's last login date",
+        "A note that the connector is probably slow",
+        "A new password for the former employee",
+        "The target account, deprovisioning attempt and result, connector error or exception, remediation owner and verified closure"
+      ],
+      "answer_key": "D",
+      "explanation": "A complete remediation record makes the lingering account visible, attributable and verifiably resolved.",
       "domain": "technical",
       "difficulty": "associate",
       "review_status": "draft",
