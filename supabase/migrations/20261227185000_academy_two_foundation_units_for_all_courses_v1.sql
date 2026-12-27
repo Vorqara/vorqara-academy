@@ -48,7 +48,8 @@ Write a short risk statement for a realistic organisation using %s. Include the 
         when 'sales' then 'Translate technical risk into business impact. Ask about the affected service, regulatory or contractual obligations, current controls, ownership, urgency and measurable success. Avoid fear-based selling or unsupported promises.'
         when 'sales_technical' then 'Translate requirements into a solution design. Identify assets, trust boundaries, identity dependencies, network paths, data flows, integrations, availability needs and operational owners. Validate every proposed capability against the approved release scope.'
         else 'Translate the risk into an implementation and operations plan. Identify prerequisites, permissions, configuration baselines, monitoring evidence, change control, rollback, incident ownership and the audit trail.'
-       end,p.name)
+       end,p.name),
+       v.lesson_order,18,false
 from inserted i
 join public.courses c on c.id=i.course_id
 join public.products p on p.id=c.product_id
@@ -99,7 +100,8 @@ Create a high-level deployment diagram for a fictional customer. Mark trust boun
         when 'sales' then 'Use infrastructure literacy to ask better discovery questions. Establish the customer environment, remote workforce, sites, identity sources, critical services, data-residency requirements and preferred operating model without prescribing unsupported architecture.'
         when 'sales_technical' then 'Build a defensible high-level design. Capture topology, identity and directory dependencies, ports/protocols to validate, data flows, integration points, deployment constraints, resilience requirements and a proof-of-concept acceptance plan.'
         else 'Prepare an implementation checklist covering network reachability, DNS, certificates, time, identity, service accounts, host hardening, logging, backup, monitoring, change windows and rollback. Validate all prerequisites in a non-production environment first.'
-       end)
+       end),
+       v.lesson_order,22,false
 from inserted i
 join public.courses c on c.id=i.course_id
 join public.products p on p.id=c.product_id
