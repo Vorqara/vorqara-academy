@@ -31,7 +31,7 @@ export default function Home() {
       <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle navigation">☰</button>
       <nav className={mobileOpen ? "main-nav open" : "main-nav"}>
         <a href="/catalog">Explore learning</a><a href="#products">Product paths</a><a href="/partners">Partners & MSPs</a>
-        <a className="button button-small" href="mailto:academy@vorqara.com?subject=Vorqara%20Academy%20enquiry">Talk to Academy</a>
+        <a href="/login">Sign in</a><a className="button button-small" href="/register">Join Academy</a>
       </nav>
     </header>
 
