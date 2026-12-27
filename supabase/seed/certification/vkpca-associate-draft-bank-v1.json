@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 156,
+    "total": 164,
     "technical": 60,
     "architecture": 60,
-    "scenario": 36,
+    "scenario": 44,
     "answer_key_distribution": {
-      "A": 39,
-      "B": 39,
-      "C": 39,
-      "D": 39
+      "A": 41,
+      "B": 41,
+      "C": 41,
+      "D": 41
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3299,6 +3299,174 @@
       ],
       "answer_key": "D",
       "explanation": "Connector privileges should be narrowly scoped to the actual required operation and target.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-157",
+      "prompt": "A privileged user reports that a session was approved for a staging server but the gateway connected to production. What is the immediate action?",
+      "options": [
+        "Terminate or block the session, preserve evidence and correct the target binding before any further access",
+        "Continue because the credentials are valid",
+        "Change the recording label to staging",
+        "Allow access if the user has production permissions elsewhere"
+      ],
+      "answer_key": "A",
+      "explanation": "A target mismatch is a critical authorization failure and must be contained before access continues.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-158",
+      "prompt": "A password rotation process repeatedly fails for one target because the account is locked. What should the service owner do?",
+      "options": [
+        "Disable lockout permanently",
+        "Investigate lockout cause and target state, restore access through the approved recovery process and adjust retries to avoid recurrence",
+        "Mark the password rotated",
+        "Create a second shared administrator account"
+      ],
+      "answer_key": "B",
+      "explanation": "The team must resolve the target lockout and prevent retry behaviour from causing repeated disruption.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-159",
+      "prompt": "A vendor engineer's contract ends, but the business sponsor asks to retain access for possible future work. What is the best response?",
+      "options": [
+        "Keep the access active without an end date",
+        "Transfer the vendor's credentials to the sponsor",
+        "Revoke current access and require a new sponsored, time-bound request if future work is approved",
+        "Hide the vendor from the user directory"
+      ],
+      "answer_key": "C",
+      "explanation": "Access should end with the contract; future work requires a new approval and defined scope.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-160",
+      "prompt": "A privileged account's password is suspected to be exposed in a support transcript. The transcript cannot be immediately deleted due to retention rules. What should be done?",
+      "options": [
+        "Leave the password unchanged because the transcript is retained",
+        "Send the transcript to more staff for review",
+        "Disable audit logging on the support system",
+        "Restrict transcript access, rotate or revoke the secret, preserve incident evidence and record the remediation"
+      ],
+      "answer_key": "D",
+      "explanation": "Retention obligations do not make an exposed secret safe; restrict access and invalidate the credential.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-161",
+      "prompt": "A database team asks Keybox to provide a single password for all production databases to simplify administration. What should the architect recommend?",
+      "options": [
+        "Use unique, managed credentials per target or security boundary and automate lifecycle operations where supported",
+        "Use one global password with a longer expiry",
+        "Store the password in a shared wiki",
+        "Disable rotation to prevent confusion"
+      ],
+      "answer_key": "A",
+      "explanation": "Unique credentials reduce lateral movement and make compromise and rotation more containable.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-162",
+      "prompt": "A user can retrieve a privileged secret after their access review marked the entitlement for removal. What should the administrator investigate?",
+      "options": [
+        "Whether the user's profile is complete",
+        "Whether the review decision propagated to effective permissions and active sessions, then revoke and verify access",
+        "Whether the user has a company phone",
+        "Whether the vault has a new release"
+      ],
+      "answer_key": "B",
+      "explanation": "A review decision is not effective until it propagates to the enforcement layer and any active authority is terminated.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-163",
+      "prompt": "A session recording is present, but its timestamp differs significantly from the target server logs. What should the investigator validate?",
+      "options": [
+        "Only the recording file size",
+        "Whether the user was in the office",
+        "Clock synchronisation, time zones, event sequencing and the integrity of the session-to-target correlation",
+        "Whether the server has enough disk space"
+      ],
+      "answer_key": "C",
+      "explanation": "Time discrepancies can undermine evidence correlation; validate time sources and sequencing before drawing conclusions.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-164",
+      "prompt": "A service owner wants to disable credential rotation because it causes occasional outages. What is the best response?",
+      "options": [
+        "Disable rotation for all privileged accounts",
+        "Share the credential with application owners",
+        "Allow passwords never to expire",
+        "Investigate dependency and rollout failures, improve validation and exception governance, and retain proportionate lifecycle controls"
+      ],
+      "answer_key": "D",
+      "explanation": "Outages indicate the rotation workflow needs improvement; broad removal of lifecycle controls increases long-term risk.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
