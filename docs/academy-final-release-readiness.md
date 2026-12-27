@@ -143,3 +143,14 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - GitHub Actions Academy CI completed successfully for the latest PR merge candidate after fixing a TypeScript nullability error in paid Academy Live event validation. The optimized Next.js production build and TypeScript checks passed, and the build generated the expected Academy routes, including the new professional certification examination page and APIs.
 - The Vercel status check remains failed because the account's daily deployment request limit was reached. This is a deployment-rate-limit issue, not a source compilation failure. No new production deployment was attempted, and the PR remains draft/open.
 - The feature branch is more than 120 commits ahead of main and zero commits behind. The branch is still not merged. Production remains on the earlier deployment until the release gates are closed and the deployment limit resets.
+
+## Update — 28 December 2026 (certification question governance)
+
+- Added the administrator certification question review console at `/admin/certifications`, linked from the Academy control centre.
+- Added admin-only programme/question listing, per-question review records, question editing, validated 1–200 question JSON batch import, and controlled programme publication.
+- Each question now tracks technical review, owner approval and independent SME validation separately. A question becomes exam-eligible only after all three are approved; internal AI review is not treated as external SME validation.
+- Editing a question resets all approvals. Imported questions are drafts, require unique prompts, four distinct options, valid answer key, rationale, domain and difficulty matching the certification level.
+- Programme publication requires at least 200 fully approved questions and the 30% technical / 30% architecture / 40% scenario blueprint, in addition to the 100-question, 80-minute, 80% pass and two-year validity standard.
+- All 18 programmes remain unpublished. Flock Associate has 51 draft questions; no questions have review approvals. The other 17 banks are empty.
+- Database migrations applied to the Academy Supabase project. New admin RPCs deny anonymous execution and check the Academy staff administrator role internally.
+- Source build for these newest commits is awaiting CI; Vercel remains blocked by its deployment request limit. No production deployment was made.
