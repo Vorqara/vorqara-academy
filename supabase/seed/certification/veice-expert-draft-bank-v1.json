@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 152,
+    "total": 160,
     "technical": 60,
     "architecture": 60,
-    "scenario": 32,
+    "scenario": 40,
     "answer_key_distribution": {
-      "A": 38,
-      "B": 38,
-      "C": 38,
-      "D": 38
+      "A": 40,
+      "B": 40,
+      "C": 40,
+      "D": 40
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3215,6 +3215,174 @@
       ],
       "answer_key": "D",
       "explanation": "Containment should reduce the compromised trust surface while preserving only explicitly approved critical operations.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-153",
+      "prompt": "An organisation's identity correlation service incorrectly links two people with similar names, causing one person to inherit the other's privileged access. What should the incident lead do?",
+      "options": [
+        "Revoke the erroneous link and inherited access, preserve identity provenance, assess all downstream entitlements and correct matching rules with verified identifiers",
+        "Ask both people to change their passwords",
+        "Delete one person's mailbox",
+        "Assume the access is valid because the names match"
+      ],
+      "answer_key": "A",
+      "explanation": "Incorrect identity linkage is an authorization incident; contain inherited access and repair the correlation process.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-154",
+      "prompt": "A workforce identity is disabled, but a third-party SaaS application continues to accept a valid refresh token for several days. What control should be improved?",
+      "options": [
+        "Only the user's password complexity",
+        "Token revocation and downstream session lifecycle integration, including shorter lifetimes or introspection where supported",
+        "The user's display name",
+        "The frequency of profile photo updates"
+      ],
+      "answer_key": "B",
+      "explanation": "Identity disablement must affect downstream tokens and sessions; token lifecycle is part of deprovisioning.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-155",
+      "prompt": "A business unit requests a policy exception that allows administrators to bypass phishing-resistant MFA for a critical application. What is the strongest governance response?",
+      "options": [
+        "Approve the exception permanently because the application is critical",
+        "Disable MFA for all administrators",
+        "Assess the risk, require an accountable owner and expiry, apply compensating controls and monitor usage while pursuing a stronger supported path",
+        "Allow each administrator to decide individually"
+      ],
+      "answer_key": "C",
+      "explanation": "Exceptions need risk acceptance, compensating controls, expiry and oversight; criticality alone does not justify permanent bypass.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-156",
+      "prompt": "A compromised identity governance platform has altered role definitions and access packages. What should the recovery team validate before restoring normal provisioning?",
+      "options": [
+        "Only that the governance portal loads",
+        "That every role has a description",
+        "That the compromised administrator can sign in again",
+        "Integrity of role definitions, entitlement mappings, approval workflows, source data and queued provisioning actions against a trusted baseline"
+      ],
+      "answer_key": "D",
+      "explanation": "Restoring the service is insufficient until the policy and queued actions that determine access are validated.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-157",
+      "prompt": "An enterprise plans to consolidate identity providers after an acquisition. What is the most important migration safeguard?",
+      "options": [
+        "Maintain stable identity correlation, test authentication and lifecycle mappings, preserve audit history and stage cutover with rollback",
+        "Delete source identities before testing the target",
+        "Use email as the only unique key",
+        "Migrate only active user display names"
+      ],
+      "answer_key": "A",
+      "explanation": "Identity consolidation must preserve continuity and evidence while avoiding duplicate or misassigned privileges.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-158",
+      "prompt": "A service principal is granted broad directory permissions to simplify integration with several applications. What should the architect recommend?",
+      "options": [
+        "Keep broad permissions because it is a machine identity",
+        "Split workloads or applications into separate principals with least-privilege scopes, managed credentials and independent audit",
+        "Use one permanent secret shared across environments",
+        "Disable service principal monitoring"
+      ],
+      "answer_key": "B",
+      "explanation": "Workload identity permissions should be scoped to each purpose to limit compromise blast radius.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-159",
+      "prompt": "A user has been removed from a privileged group, but an application role remains assigned directly to the user. What should the access review show?",
+      "options": [
+        "Only the group removal event",
+        "That the user has no access because the group is empty",
+        "The remaining direct entitlement and its owner/source, with remediation needed to fully revoke access",
+        "A successful deprovisioning status regardless of target state"
+      ],
+      "answer_key": "C",
+      "explanation": "Effective access includes direct grants as well as group-derived access, so the remaining entitlement must be visible.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-160",
+      "prompt": "A federation partner rotates its signing certificate without notifying the enterprise, causing authentication failures. What is the best long-term control?",
+      "options": [
+        "Disable certificate validation",
+        "Trust any certificate issued by a public CA",
+        "Share the enterprise's private signing key with the partner",
+        "Establish a governed federation metadata and key rollover process with notification, validation, bounded overlap and monitoring"
+      ],
+      "answer_key": "D",
+      "explanation": "Federation trust requires managed key lifecycle coordination and monitoring to avoid outages and unsafe trust acceptance.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
