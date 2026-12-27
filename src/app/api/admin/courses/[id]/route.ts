@@ -36,8 +36,8 @@ export async function POST(request: NextRequest, { params }: { params: Promise<{
   if (!(await isStaff())) return NextResponse.json({ error: "Academy administrator access required." }, { status: 403 });
   const { id } = await params;
   const { action } = await request.json();
-  if (action !== "publish" && action !== "unpublish") return NextResponse.json({ error: "Unsupported action." }, { status: 400 });
-  const fn = action === "publish" ? "academy_admin_publish_course" : "academy_admin_unpublish_course";
+  if (action !== "publish" && action !== "unpublish" && action !== "publish_exam") return NextResponse.json({ error: "Unsupported action." }, { status: 400 });
+  const fn = action === "publish_exam" ? "academy_admin_publish_exam_for_course" : action === "publish" ? "academy_admin_publish_course" : "academy_admin_unpublish_course";
   const response = await supabaseFetch("rpc/" + fn, { method: "POST", body: JSON.stringify({ p_course_id: id }) });
   if (!response?.ok) {
     const error = await response?.json().catch(() => ({}));
