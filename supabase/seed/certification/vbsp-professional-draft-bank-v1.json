@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 144,
+    "total": 156,
     "technical": 60,
     "architecture": 60,
-    "scenario": 24,
+    "scenario": 36,
     "answer_key_distribution": {
-      "A": 36,
-      "B": 36,
-      "C": 36,
-      "D": 36
+      "A": 39,
+      "B": 39,
+      "C": 39,
+      "D": 39
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3047,6 +3047,258 @@
       ],
       "answer_key": "D",
       "explanation": "External review can use a verified timeline without transferring all raw evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-145",
+      "prompt": "A customer reports that a cloud workload token was used from a different region and then assumed a privileged role not seen in the workload's normal profile. What is the strongest triage?",
+      "options": [
+        "Correlate workload attestation, token issuer/subject/audience, source region, role trust policy, API calls and resource access; contain if unauthorised",
+        "Only block the source IP",
+        "Close the alert if the token signature is valid",
+        "Change the workload name"
+      ],
+      "answer_key": "A",
+      "explanation": "Valid token signatures do not establish that the workload use and role assumption were legitimate.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-146",
+      "prompt": "A detection rule generated no alerts during a known attack simulation after a schema update. What should Beacon engineering do?",
+      "options": [
+        "Assume the attack simulation failed",
+        "Compare raw and normalised events, validate schema/parser changes and rule dependencies, replay test fixtures and assess historical detection coverage",
+        "Disable the schema update",
+        "Delete the rule"
+      ],
+      "answer_key": "B",
+      "explanation": "A schema change can silently invalidate detection logic; test the full pipeline.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-147",
+      "prompt": "A customer wants to determine whether a compromised identity was used to create persistence in multiple cloud accounts. What should be correlated?",
+      "options": [
+        "Only sign-in events",
+        "Only access key creation",
+        "Identity federation and token lineage, role assignments, service principals, API activity and cross-account trust changes",
+        "The account display names"
+      ],
+      "answer_key": "C",
+      "explanation": "Persistence can span federated roles and service identities across accounts.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-148",
+      "prompt": "A response playbook isolates an endpoint based on an alert, but the endpoint is a critical production database server. What should have prevented the action?",
+      "options": [
+        "A longer alert title",
+        "A shared administrator account",
+        "A warning message",
+        "Asset criticality and action policy evaluation with required approval or alternate containment before enforcement"
+      ],
+      "answer_key": "D",
+      "explanation": "Response actions should account for business impact and approved action thresholds.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-149",
+      "prompt": "A customer discovers that a threat feed was compromised and issued false indicators used in active response. What should the incident commander do?",
+      "options": [
+        "Quarantine the feed, validate trusted provenance, identify affected alerts and response actions, reassess cases and authorise recovery where evidence supports it",
+        "Delete all cases",
+        "Keep the indicators because they were signed",
+        "Disable every intelligence source"
+      ],
+      "answer_key": "A",
+      "explanation": "A compromised feed can cause harmful actions; containment and retrospective assessment are required.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-150",
+      "prompt": "A customer reports that an attacker disabled logging on a cloud account, then created a new access key. What evidence should be prioritised?",
+      "options": [
+        "Only the new key's name",
+        "Independent control-plane audit, actor/session context, logging configuration changes, key creation and subsequent API/resource activity",
+        "The user's job title",
+        "The cloud provider's logo"
+      ],
+      "answer_key": "B",
+      "explanation": "Disabling logs can be defence evasion; independent records are essential to reconstruct the sequence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-151",
+      "prompt": "A customer wants to prove that a detection rule did not process stale buffered events as current activity. What should Beacon retain?",
+      "options": [
+        "Only alert creation time",
+        "Only the source hostname",
+        "Original event time, arrival time, source clock quality, buffer/replay metadata and correlation decision",
+        "A dashboard screenshot"
+      ],
+      "answer_key": "C",
+      "explanation": "Time provenance distinguishes when activity occurred from when it was processed.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-152",
+      "prompt": "A case is closed after an endpoint is isolated, but the endpoint never acknowledged the action. What should be corrected?",
+      "options": [
+        "The case title",
+        "The endpoint's display name",
+        "The analyst's role",
+        "Response state modelling so request acceptance is distinct from confirmed enforcement, with closure blocked or exception-gated until verified"
+      ],
+      "answer_key": "D",
+      "explanation": "A submitted action is not proof of successful containment.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-153",
+      "prompt": "A customer wants to assess whether a suspicious process was launched by a compromised software deployment identity. What should be correlated?",
+      "options": [
+        "Deployment workload identity, CI job and change record, runner provenance, process lineage and target host activity",
+        "Only the executable hash",
+        "Only the user who owns the service",
+        "The host's warranty"
+      ],
+      "answer_key": "A",
+      "explanation": "Build and deployment identity may be the source of process execution and should be traced.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-154",
+      "prompt": "A customer reports that a high-confidence alert was generated from a low-confidence intelligence match. What should be reviewed?",
+      "options": [
+        "The alert colour",
+        "Rule scoring and enrichment confidence propagation, source provenance and whether policy improperly elevated the alert",
+        "The analyst's office location",
+        "The case age"
+      ],
+      "answer_key": "B",
+      "explanation": "Confidence should flow transparently from source evidence into detection and severity.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-155",
+      "prompt": "A SOC discovers that a service account used for log collection also has permissions to modify cloud security settings. What should be done?",
+      "options": [
+        "Leave permissions because collection works",
+        "Create another shared account",
+        "Separate read-only collection identity from administrative control identities, revoke excess permissions and assess prior use",
+        "Disable cloud logging"
+      ],
+      "answer_key": "C",
+      "explanation": "Collector identities should not possess unrelated administrative authority.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-156",
+      "prompt": "A customer wants to validate that a cross-region incident timeline is complete despite regional ingestion delays. What should Beacon reconcile?",
+      "options": [
+        "Only the case summary",
+        "The number of analysts",
+        "A dashboard screenshot",
+        "Source checkpoints and event sequences, ingestion/replay acknowledgements, clock offsets, parser status and regional evidence gaps"
+      ],
+      "answer_key": "D",
+      "explanation": "Timeline completeness requires reconciling source and processing evidence across regions.",
       "domain": "scenario",
       "difficulty": "professional",
       "review_status": "draft",
