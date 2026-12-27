@@ -17,11 +17,15 @@ if (!Array.isArray(questions)) {
   process.exit(2);
 }
 const prompts = new Set();
+const ids = new Set();
 const domains = { technical: 0, architecture: 0, scenario: 0 };
 const answers = { A: 0, B: 0, C: 0, D: 0 };
 const statuses = { technical_passed: 0, owner_pending: 0, sme_pending: 0, fully_approved: 0 };
 questions.forEach((q, i) => {
   const label = `Question ${i + 1}`;
+  if (typeof q.id !== "string" || !q.id.trim()) errors.push(`${label}: stable id missing`);
+  else if (ids.has(q.id)) errors.push(`${label}: duplicate id ${q.id}`);
+  else ids.add(q.id);
   if (typeof q.prompt !== "string" || q.prompt.trim().length < 15) errors.push(`${label}: prompt missing or too short`);
   const normalised = (q.prompt || "").trim().toLowerCase().replace(/\s+/g, " ");
   if (prompts.has(normalised)) errors.push(`${label}: duplicate prompt`);
@@ -35,6 +39,9 @@ questions.forEach((q, i) => {
   else domains[q.domain]++;
   if (q.difficulty !== expectedLevel) errors.push(`${label}: difficulty must be ${expectedLevel}`);
   if (q.technical_review_status === "passed") statuses.technical_passed++;
+  if (q.review_status !== "draft") errors.push(`${label}: imported draft bank must remain review_status=draft`);
+  if (q.owner_approval_status !== "pending") errors.push(`${label}: owner approval must remain pending until explicit owner decision`);
+  if (q.sme_validation_status !== "pending") errors.push(`${label}: SME validation must remain pending until independent validation`);
   if (q.owner_approval_status === "pending") statuses.owner_pending++;
   if (q.sme_validation_status === "pending") statuses.sme_pending++;
   if (q.review_status === "approved" && q.technical_review_status === "passed" && q.owner_approval_status === "approved" && q.sme_validation_status === "approved") statuses.fully_approved++;
