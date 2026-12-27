@@ -20,18 +20,18 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 32,
-    "technical": 32,
+    "total": 47,
+    "technical": 47,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 8,
-      "B": 8,
-      "C": 8,
-      "D": 8
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 11
     }
   },
-  "review_statement": "Partial professional bank. These 15 questions are draft items only. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
+  "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
   "questions": [
     {
       "id": "00000001-f20c-4a01-9a01-000000000001",
@@ -695,6 +695,321 @@
       ],
       "answer_key": "D",
       "explanation": "Read-only access must be enforced server-side for every operation, not merely presented as a limited dashboard.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000033-f20c-4a01-9a01-000000000033",
+      "prompt": "A Flock deployment spans several network zones. Endpoints in one zone intermittently fail to check in, while others remain healthy. Which diagnostic sequence is most useful?",
+      "options": [
+        "Correlate endpoint last-seen times, DNS resolution, TLS connectivity, proxy/firewall paths and service-side request logs by zone",
+        "Reinstall every endpoint agent immediately",
+        "Increase heartbeat frequency across the entire fleet before gathering evidence",
+        "Disable TLS verification to determine whether connectivity improves"
+      ],
+      "answer_key": "A",
+      "explanation": "Segmented evidence across network and service layers helps isolate the failing dependency without weakening security or disrupting healthy endpoints.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000034-f20c-4a01-9a01-000000000034",
+      "prompt": "A customer plans to rotate endpoint enrolment credentials after a suspected exposure. Which approach best preserves service continuity and security?",
+      "options": [
+        "Use a controlled rotation, securely distribute scoped replacement credentials, monitor adoption and revoke exposed credentials promptly",
+        "Publish the replacement credential in a shared document and revoke the old one later",
+        "Keep the exposed credential active until every endpoint has been reimaged",
+        "Replace credentials without recording which devices enrolled successfully"
+      ],
+      "answer_key": "B",
+      "explanation": "A controlled rotation balances containment with fleet continuity; adoption and revocation must be monitored and auditable.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000035-f20c-4a01-9a01-000000000035",
+      "prompt": "A policy change is intended for 8,000 endpoints. Which rollout control gives the strongest early warning of unintended impact?",
+      "options": [
+        "Use only a change ticket as evidence of success",
+        "Canary cohorts with health/error thresholds, staged expansion gates and a defined rollback trigger",
+        "Deploy to all endpoints during the same maintenance window",
+        "Ask a sample of users whether their computers feel slower"
+      ],
+      "answer_key": "C",
+      "explanation": "Canary rollout with measurable gates detects regressions before broad exposure and ties expansion to observable health.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000036-f20c-4a01-9a01-000000000036",
+      "prompt": "An endpoint repeatedly reports a policy version that differs from the management plane’s assigned version. What should an engineer examine first?",
+      "options": [
+        "Whether the dashboard theme is cached",
+        "The organisation’s annual budget",
+        "Policy assignment scope, version identifiers, delivery acknowledgements and agent application logs",
+        "The endpoint user’s job title"
+      ],
+      "answer_key": "D",
+      "explanation": "These records distinguish incorrect assignment, failed delivery, stale acknowledgement and local application errors.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000037-f20c-4a01-9a01-000000000037",
+      "prompt": "A Windows endpoint reports an agent service failure after an operating-system update. What is the best troubleshooting approach?",
+      "options": [
+        "Check supported OS compatibility, service status, agent logs, update history and recovery procedure before changing configuration",
+        "Disable endpoint protection permanently",
+        "Delete the endpoint from the tenant to clear the alert",
+        "Run an unapproved remote shell command to restart unrelated services"
+      ],
+      "answer_key": "A",
+      "explanation": "A structured, supported diagnostic path preserves evidence and avoids arbitrary remote execution or premature destructive actions.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000038-f20c-4a01-9a01-000000000038",
+      "prompt": "A Linux fleet uses multiple distributions and kernel versions. How should an enterprise Flock deployment handle platform coverage?",
+      "options": [
+        "Define a tested support matrix, validate agent dependencies and kernel compatibility, and report unsupported combinations explicitly",
+        "Assume all Linux distributions expose identical interfaces",
+        "Install the Windows agent package with a different filename",
+        "Treat successful package installation as proof of full feature parity"
+      ],
+      "answer_key": "B",
+      "explanation": "A maintained support matrix and compatibility testing prevent unsupported systems from being represented as fully protected.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000039-f20c-4a01-9a01-000000000039",
+      "prompt": "A macOS endpoint is enrolled but reports fewer posture attributes than a Windows endpoint. What should the administrator conclude?",
+      "options": [
+        "The endpoint should be marked fully compliant by default",
+        "Interpret posture using platform-specific supported signals and disclose unavailable attributes rather than assuming parity",
+        "The macOS endpoint is compromised",
+        "Disable all cross-platform reporting"
+      ],
+      "answer_key": "C",
+      "explanation": "Posture must be evaluated against each platform’s supported telemetry and controls; missing attributes are not proof of either health or compromise.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000040-f20c-4a01-9a01-000000000040",
+      "prompt": "An enterprise wants to send endpoint alerts into its existing SIEM. What should the integration design specify?",
+      "options": [
+        "A permanent shared administrator password",
+        "An unrestricted export of all endpoint data",
+        "Event schema, authentication, least-privilege scopes, delivery/retry behaviour, deduplication, timestamps and data minimisation",
+        "Only the display name of the SIEM"
+      ],
+      "answer_key": "D",
+      "explanation": "A secure integration needs a documented contract for identity, data, reliability and privacy, not merely a destination URL.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000041-f20c-4a01-9a01-000000000041",
+      "prompt": "A customer requests a policy exception for a business-critical application. Which record set is necessary for defensible exception governance?",
+      "options": [
+        "Business justification, affected scope, owner, risk acceptance, compensating controls, expiry and review history",
+        "A chat message saying the application is important",
+        "A permanent global allow rule",
+        "The application vendor’s marketing brochure"
+      ],
+      "answer_key": "A",
+      "explanation": "A bounded, attributable exception with compensating controls and expiry can be reviewed and withdrawn when its justification ends.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000042-f20c-4a01-9a01-000000000042",
+      "prompt": "The service receives duplicate heartbeat messages after a temporary network interruption. What is the most reliable processing design?",
+      "options": [
+        "Use stable device identity and idempotent event processing, with ordering/freshness rules for state updates",
+        "Create a new device record for every heartbeat",
+        "Discard all heartbeats received within one minute",
+        "Allow the client timestamp alone to overwrite authoritative state"
+      ],
+      "answer_key": "B",
+      "explanation": "Idempotency and freshness checks prevent retries from creating duplicate records or rolling state backward.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000043-f20c-4a01-9a01-000000000043",
+      "prompt": "A device isolation action is requested during a business-critical production window. Which factor should guide the decision?",
+      "options": [
+        "Whether the device owner is online in chat",
+        "Severity and confidence of evidence, business impact, approval policy, containment alternatives and reversibility",
+        "The number of icons on the dashboard",
+        "Whether the operator has previously isolated a device"
+      ],
+      "answer_key": "C",
+      "explanation": "A proportionate response weighs threat evidence and operational consequences within the customer’s approval policy, then records the rationale.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000044-f20c-4a01-9a01-000000000044",
+      "prompt": "A Flock agent loses connectivity while a customer’s policy requires regular check-ins. What should the architecture define?",
+      "options": [
+        "An automatic deletion rule after one missed heartbeat",
+        "A hidden fallback that disables local controls",
+        "A documented stale/offline state, bounded retry strategy, last-known-state display and safe handling of policy freshness",
+        "An assumption that the endpoint remains compliant indefinitely"
+      ],
+      "answer_key": "D",
+      "explanation": "Offline behaviour must make uncertainty visible and define safe retry and stale-state semantics rather than silently asserting compliance.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000045-f20c-4a01-9a01-000000000045",
+      "prompt": "A security team asks to collect full command-line arguments for every process on every endpoint. What is the most responsible design review?",
+      "options": [
+        "Assess necessity, sensitivity, access controls, retention and legal basis; collect only fields justified by a documented detection use case",
+        "Enable collection globally because more data is always better",
+        "Send raw process data to all partner tenants",
+        "Store the data indefinitely to support unknown future use cases"
+      ],
+      "answer_key": "A",
+      "explanation": "Process arguments can contain sensitive information; collection must be purpose-limited, access-controlled and governed by retention.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000046-f20c-4a01-9a01-000000000046",
+      "prompt": "A fleet migration moves endpoints from one management tenant to another. Which control most reduces the risk of cross-tenant exposure?",
+      "options": [
+        "Perform an authorised transfer with identity re-binding, old-tenant revocation, ownership verification and auditable reconciliation",
+        "Reuse existing device tokens across both tenants",
+        "Change only the tenant label shown in the interface",
+        "Allow both tenants to retain active control without an explicit migration design"
+      ],
+      "answer_key": "B",
+      "explanation": "Migration must establish new tenant ownership and terminate old trust, with reconciliation to prevent duplicate or cross-tenant authority.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000047-f20c-4a01-9a01-000000000047",
+      "prompt": "A new agent release passes unit tests but has not been tested on representative customer operating systems. What should release governance require?",
+      "options": [
+        "Approval based only on the package file size",
+        "Compatibility and upgrade testing on the supported OS matrix, staged deployment, monitoring and rollback readiness",
+        "Immediate production rollout because unit tests passed",
+        "Disable the ability to roll back so all endpoints converge"
+      ],
+      "answer_key": "C",
+      "explanation": "Unit tests do not establish platform compatibility or safe upgrades; release gates should include representative integration testing and controlled rollout.",
       "domain": "technical",
       "difficulty": "professional",
       "review_status": "draft",
