@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 36,
-    "technical": 36,
+    "total": 48,
+    "technical": 48,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 9,
-      "B": 9,
-      "C": 9,
-      "D": 9
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -779,6 +779,258 @@
       ],
       "answer_key": "D",
       "explanation": "Source-control correlation helps identify when and where a security issue entered the codebase.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-037",
+      "prompt": "A developer adds a redirect endpoint that accepts any destination URL from the request. Which issue should be assessed?",
+      "options": [
+        "Unvalidated redirects that may support phishing or abuse of trusted application domains",
+        "Weak database backup retention",
+        "Unmanaged privileged sessions",
+        "Expired endpoint certificates"
+      ],
+      "answer_key": "A",
+      "explanation": "Unvalidated redirect destinations can make a trusted domain a vehicle for phishing or other redirect abuse.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-038",
+      "prompt": "A project wants to verify that no credentials are committed to source control. Which Forge feature is appropriate?",
+      "options": [
+        "Identity federation",
+        "Secret scanning across repository content and relevant history",
+        "Endpoint policy management",
+        "Privileged account rotation"
+      ],
+      "answer_key": "B",
+      "explanation": "Secret scanning detects exposed credentials and helps teams revoke and remove them.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-039",
+      "prompt": "An API uses a user ID from the request body to decide which records to return. What security control is required?",
+      "options": [
+        "Trust the user ID because it is a UUID",
+        "Hide the ID in the browser",
+        "Derive identity from the authenticated session and enforce server-side authorization for each requested resource",
+        "Allow every authenticated user to query all records"
+      ],
+      "answer_key": "C",
+      "explanation": "The server must bind access to the authenticated principal and validate object-level permissions.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-040",
+      "prompt": "A developer introduces a dependency with an unclear maintainer and no recent releases. What supply-chain review is appropriate?",
+      "options": [
+        "Assume it is safe because it is open source",
+        "Install it globally on the build server",
+        "Disable dependency scanning",
+        "Review provenance, maintainer activity, release integrity, dependency tree and alternative supported packages"
+      ],
+      "answer_key": "D",
+      "explanation": "Dependency trust includes maintenance and provenance, not just licence or source availability.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-041",
+      "prompt": "A team deploys an application with debug mode enabled in production. What risk should Forge identify?",
+      "options": [
+        "Excessive diagnostic exposure that may reveal internal details, secrets or stack traces",
+        "The absence of a software bill of materials",
+        "Weak SSH key rotation",
+        "The use of a supported dependency"
+      ],
+      "answer_key": "A",
+      "explanation": "Debug settings can expose sensitive implementation details and should be disabled or tightly controlled in production.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-042",
+      "prompt": "A security team wants to enforce that every production release has a current SBOM. What should be added?",
+      "options": [
+        "A reminder in the team chat",
+        "A build or release pipeline step that generates and validates the SBOM and retains it with artifact provenance",
+        "A manual spreadsheet of package names",
+        "A new endpoint security policy"
+      ],
+      "answer_key": "B",
+      "explanation": "Automated SBOM generation ties component inventory to the exact artifact being released.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-043",
+      "prompt": "A scanner identifies an exposed management endpoint in an infrastructure definition. What should the engineer check?",
+      "options": [
+        "The application's font size",
+        "Whether the repository is public",
+        "Network exposure, authentication, allowed sources and whether the endpoint is required, then correct the IaC policy",
+        "Whether the endpoint has a friendly name"
+      ],
+      "answer_key": "C",
+      "explanation": "Management interfaces should be restricted and strongly authenticated; IaC findings need deployment context.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-044",
+      "prompt": "A developer uses an outdated TLS configuration in a service. Which Forge check is relevant?",
+      "options": [
+        "Identity access review",
+        "Endpoint malware scan",
+        "Password vault audit",
+        "Secure configuration analysis of TLS versions, cipher suites and certificate validation"
+      ],
+      "answer_key": "D",
+      "explanation": "Secure configuration checks can identify weak transport settings that expose data or trust.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-045",
+      "prompt": "A dependency scanner reports a transitive vulnerable package. Why should the team investigate it?",
+      "options": [
+        "Transitive dependencies are included in the application even when developers did not add them directly and may still expose vulnerable code",
+        "Only direct dependencies can execute",
+        "Transitive packages are always harmless",
+        "The package is not part of the release"
+      ],
+      "answer_key": "A",
+      "explanation": "Transitive components can be shipped and executed, so they belong in the dependency risk assessment.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-046",
+      "prompt": "A developer wants to suppress a finding because it appears only in a test environment. What evidence is needed?",
+      "options": [
+        "The developer's verbal assurance",
+        "Build and deployment evidence that the affected component is excluded from production, plus an owner-approved, scoped suppression with expiry",
+        "A screenshot of the code editor",
+        "A change to the finding title"
+      ],
+      "answer_key": "B",
+      "explanation": "A contextual suppression should be evidence-backed and limited to the environment where the issue is not relevant.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-047",
+      "prompt": "An application uses user-controlled HTML and renders it without context-aware encoding. Which vulnerability is most likely?",
+      "options": [
+        "Server-side request forgery",
+        "Insecure direct object reference",
+        "Cross-site scripting",
+        "Broken password recovery"
+      ],
+      "answer_key": "C",
+      "explanation": "Rendering untrusted HTML without appropriate sanitisation or encoding can enable script execution in users' browsers.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-048",
+      "prompt": "A team wants to validate that a security fix does not reintroduce a previously resolved flaw. What should Forge support?",
+      "options": [
+        "A new marketing landing page",
+        "An annual manual review only",
+        "Disabling the original detection rule",
+        "Regression security tests and repeatable scanning on subsequent pull requests and builds"
+      ],
+      "answer_key": "D",
+      "explanation": "Regression checks help ensure security defects do not return during later development.",
       "domain": "technical",
       "difficulty": "associate",
       "review_status": "draft",
