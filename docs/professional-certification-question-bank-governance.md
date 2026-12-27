@@ -49,3 +49,8 @@ The current 200-question Flock Associate draft bank snapshot and its review-stat
 ## Local bank validation utility
 
 Run `npm run validate:certification -- <path-to-bank.json> <associate|professional|expert>` to check a bank before import. The utility checks the 200-question target, exact 60/60/80 domain composition, duplicate prompts, four distinct options, answer keys, explanations, level alignment and review-state counts. It is a structural quality gate, not a substitute for technical review, owner approval or independent SME validation.
+
+
+## Vorqara Entry Associate (VEICA) draft bank — 27 December 2026
+
+The Entry Associate seed snapshot now contains 200 draft questions: 60 technical, 60 architecture and 80 scenario-based. Structural checks found unique IDs and prompts, four distinct options per question, valid answer-key labels, explanations meeting the minimum length and the expected Associate difficulty/review-state fields. Answer-key positions are balanced at A50/B50/C50/D50. The bank is a draft artefact only: it has not been imported into Supabase, no owner approvals or independent qualified SME validations have been recorded, and it is not eligible for examination publication. A full semantic review of every answer-key mapping and question quality remains a required gate.
