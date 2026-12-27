@@ -7,7 +7,7 @@ on:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     env:
       NEXT_PUBLIC_SUPABASE_URL: https://example.supabase.co
       NEXT_PUBLIC_SUPABASE_ANON_KEY: sb_publishable_ci_placeholder
@@ -17,4 +17,18 @@ jobs:
         with:
           node-version: 24
       - run: npm install --no-audit --no-fund
+      - name: Validate every certification draft bank
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          banks=(supabase/seed/certification/*-draft-bank-v1.json)
+          if (( ${#banks[@]} == 0 )); then
+            echo "No certification banks found" >&2
+            exit 1
+          fi
+          for bank in "${banks[@]}"; do
+            level="$(node -e 'const b=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8")); process.stdout.write(b.programme.level)' "$bank")"
+            npm run validate:certification -- "$bank" "$level"
+          done
       - run: npm run build
