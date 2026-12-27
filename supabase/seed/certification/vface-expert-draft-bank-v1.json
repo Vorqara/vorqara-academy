@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 72,
+    "total": 84,
     "technical": 60,
-    "architecture": 12,
+    "architecture": 24,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 18,
-      "B": 18,
-      "C": 18,
-      "D": 18
+      "A": 21,
+      "B": 21,
+      "C": 21,
+      "D": 21
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1535,6 +1535,258 @@
       ],
       "answer_key": "D",
       "explanation": "Separating identities and secrets limits lateral movement from one integration into the release trust root.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-073",
+      "prompt": "A customer wants to prevent a compromised Forge SaaS control plane from altering customer-managed scanner workers. What trust boundary is strongest?",
+      "options": [
+        "Customer-side verification of signed task and policy manifests, worker-local authorization and customer-controlled egress, with independent worker identity",
+        "Trust every task received over TLS",
+        "A shared global worker secret",
+        "Permanent vendor administrator access"
+      ],
+      "answer_key": "A",
+      "explanation": "Customer-managed workers should independently validate what they execute and retain control over network and runtime authority.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-074",
+      "prompt": "A Forge platform must support a customer-specific policy overlay without allowing it to weaken protected global requirements. What is the strongest model?",
+      "options": [
+        "Allow each tenant to replace the entire policy",
+        "Versioned policy inheritance with protected baseline constraints, signed overlays, conflict resolution and audit of effective policy",
+        "A separate unrelated rule engine",
+        "A free-text exception field"
+      ],
+      "answer_key": "B",
+      "explanation": "Policy composition must preserve protected requirements while making overlays and exceptions explicit.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-075",
+      "prompt": "A customer requires that scan evidence be stored locally but central release attestations be verifiable by auditors. What should the architecture provide?",
+      "options": [
+        "Upload raw evidence globally",
+        "Allow auditors to log into the customer network",
+        "Customer-local evidence custody with signed evidence references, integrity metadata and a central attestation containing only approved metadata",
+        "A screenshot of the local dashboard"
+      ],
+      "answer_key": "C",
+      "explanation": "Auditors can verify the chain without requiring raw evidence to leave customer custody.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-076",
+      "prompt": "A Forge deployment has multiple scanner engines and a policy gate that requires all of them. How should engine outages be handled?",
+      "options": [
+        "Mark missing engines as clean",
+        "Allow any one engine to satisfy all policy",
+        "Hide the missing engine",
+        "Explicit per-engine coverage state, safe incomplete semantics and a governed outage exception or release block"
+      ],
+      "answer_key": "D",
+      "explanation": "Required coverage cannot be inferred from partial success; missing engines must affect the decision.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-077",
+      "prompt": "A customer wants to prove that a finding was fixed in all supported artifacts after a shared library upgrade. What should Forge model?",
+      "options": [
+        "Dependency and artifact lineage from shared component to each service release, with per-artifact scan and deployment verification",
+        "One repository-level resolved flag",
+        "A global package version field",
+        "A manual checklist"
+      ],
+      "answer_key": "A",
+      "explanation": "Shared library remediation must be verified in each artifact that consumes it.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-078",
+      "prompt": "A customer requires that the scanner cannot write to source repositories or change code during analysis. What should the architecture enforce?",
+      "options": [
+        "A warning in the worker README",
+        "Read-only repository credentials, isolated scan runtime and no write API scope, validated through permission tests",
+        "A shared developer token",
+        "A post-scan review"
+      ],
+      "answer_key": "B",
+      "explanation": "Scanning should not need source mutation authority; least privilege prevents an analysis component from altering code.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-079",
+      "prompt": "A customer wants to use multiple intelligence feeds but avoid one compromised provider poisoning release decisions. What should Forge implement?",
+      "options": [
+        "Trust the newest feed automatically",
+        "Choose the provider with most entries",
+        "Source provenance and confidence, feed isolation, conflict handling, staged updates and policy thresholds for high-impact intelligence",
+        "Disable all external feeds"
+      ],
+      "answer_key": "C",
+      "explanation": "Multiple sources need trust weighting and conflict governance so one compromised feed cannot dictate decisions.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-080",
+      "prompt": "A customer wants to recover Forge after a control-plane compromise while preserving local scan evidence. What is required?",
+      "options": [
+        "Restore the database and resume",
+        "Delete local evidence",
+        "Trust the old signing keys",
+        "Rebuild control-plane trust roots, validate policy and worker identities, reconcile signed local evidence and invalidate artifacts or attestations from compromised authority"
+      ],
+      "answer_key": "D",
+      "explanation": "Recovery must re-establish trust in the control plane without discarding independently held evidence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-081",
+      "prompt": "A customer wants to enforce that an artifact cannot be deployed if it was built with an unapproved compiler version. What should the release attestation include?",
+      "options": [
+        "Build toolchain identity and version, provenance, source and input digests, scanner evidence and policy approval",
+        "Only the image tag",
+        "The developer's job title",
+        "A repository URL"
+      ],
+      "answer_key": "A",
+      "explanation": "Toolchain provenance is part of artifact trust and should be bound to the release decision.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-082",
+      "prompt": "A customer requires a strict separation between source-code analysis and deployment signing. What architecture is strongest?",
+      "options": [
+        "One worker with both source read and signing keys",
+        "Separate scan and signing workloads, identities and secrets, with a trusted attestation handoff and independent policy approval",
+        "A shared global API token",
+        "A signing key stored in source control"
+      ],
+      "answer_key": "B",
+      "explanation": "Separate workloads prevent source analysis compromise from automatically gaining artifact signing authority.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-083",
+      "prompt": "A customer wants to ensure that external ticketing systems cannot close a Forge finding without verification. What should be enforced?",
+      "options": [
+        "Trust any ticket status update",
+        "Allow ticket owners to close findings directly",
+        "Require verified scan/test evidence and authorized disposition before syncing a closure state into Forge",
+        "Disable ticket integration"
+      ],
+      "answer_key": "C",
+      "explanation": "External workflow status is not proof of remediation; Forge should require technical verification.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-084",
+      "prompt": "A customer wants a formal exit from Forge while preserving signed attestations and audit evidence. What should be included?",
+      "options": [
+        "A list of project names",
+        "A screenshot of the dashboard",
+        "A manual copy of findings",
+        "Portable evidence and attestation export, key verification material, policy/tool version history, artifact mappings and verified vendor access revocation"
+      ],
+      "answer_key": "D",
+      "explanation": "Exit planning must preserve the ability to verify historical release decisions after service termination.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
