@@ -102,3 +102,20 @@ grant execute on function public.academy_instructor_create_resource(text,text,te
 grant execute on function public.academy_instructor_list_resources() to authenticated;
 grant execute on function public.academy_admin_list_instructor_resources() to authenticated;
 grant execute on function public.academy_admin_review_instructor_resource(uuid,text,text) to authenticated;
+
+create or replace function public.academy_instructor_submit_resource(p_resource_id uuid)
+returns jsonb language plpgsql security definer set search_path=''
+as $$
+declare v_row public.academy_instructor_resources;
+begin
+ if auth.uid() is null then raise exception 'Sign in required'; end if;
+ update public.academy_instructor_resources set status='submitted',updated_at=now()
+ where id=p_resource_id and uploader_id=auth.uid() and status in ('draft','rejected')
+ returning * into v_row;
+ if v_row.id is null then raise exception 'Resource not found or cannot be submitted in its current state'; end if;
+ insert into public.audit_events(actor_id,action,resource_type,resource_id,metadata)
+ values(auth.uid(),'academy.instructor_resource.submitted','instructor_resource',v_row.id::text,jsonb_build_object('status','submitted'));
+ return jsonb_build_object('id',v_row.id,'status',v_row.status);
+end $$;
+revoke all on function public.academy_instructor_submit_resource(uuid) from public,anon;
+grant execute on function public.academy_instructor_submit_resource(uuid) to authenticated;
