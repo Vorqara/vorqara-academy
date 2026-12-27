@@ -30,6 +30,10 @@ A programme can be published only when:
 - The approved bank meets the blueprint: at least 30% technical/implementation, 30% architecture/design and 40% scenario analysis/troubleshooting.
 - Every approved question has four options, a valid answer key and a sufficiently detailed explanation.
 
+## Source control
+
+The current 151-question Flock Associate draft bank and its review-state metadata are committed at `supabase/seed/certification/vfca-associate-draft-bank-v1.json`. The seed artifact is a versioned source-of-truth snapshot; it does not publish the programme or make questions available to candidates.
+
 ## Current state
 
 - 18 professional certification programmes exist; all are unpublished.
