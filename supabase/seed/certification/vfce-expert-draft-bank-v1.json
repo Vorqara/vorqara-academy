@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 84,
+    "total": 96,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 21,
-      "B": 21,
-      "C": 21,
-      "D": 21
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24
     }
   },
   "review_statement": "Incomplete internal draft. Not approved, not imported and not available for live examinations. Owner approval and independent qualified SME validation remain pending.",
@@ -1787,6 +1787,258 @@
       ],
       "answer_key": "D",
       "explanation": "Support diagnostics should not silently transfer key custody or broaden access to customer evidence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-085",
+      "prompt": "Flock's architecture must support a customer that requires its security operations data plane to run in a sovereign cloud with no cross-border support access. Which control boundary is essential?",
+      "options": [
+        "Sovereign deployment boundary covering data, identity, keys, support access, operations and update flows with verifiable residency controls",
+        "A regional dashboard skin",
+        "A global database with a residency label",
+        "A contract stating that support staff will avoid the region"
+      ],
+      "answer_key": "A",
+      "explanation": "Sovereignty must be enforced across operational and technical boundaries, not only declared contractually.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-087",
+      "prompt": "An enterprise needs to integrate Flock with a central identity governance platform while keeping endpoint operations available if that platform is down. Which design is best?",
+      "options": [
+        "Make every endpoint authorization depend synchronously on the external governance platform",
+        "Use decoupled identity lifecycle provisioning, cached bounded authorization state and defined fail-safe/reconciliation behaviour",
+        "Allow unauthenticated access during identity provider outages",
+        "Store all identity credentials in endpoint configuration"
+      ],
+      "answer_key": "B",
+      "explanation": "Decoupling provisioning from every operational request preserves availability while bounded state and reconciliation retain governance.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-089",
+      "prompt": "A global enterprise wants one Flock service but separate encryption and administrative authority for subsidiaries. What model should be evaluated?",
+      "options": [
+        "A single global administrator with a shared encryption key",
+        "Separate browser workspaces only",
+        "Hierarchical tenant or sub-tenant boundaries with scoped roles, key separation, delegated administration and governed aggregate reporting",
+        "A single tenant with free-text subsidiary names"
+      ],
+      "answer_key": "C",
+      "explanation": "Subsidiary boundaries must be reflected in authorization and cryptographic design, not only presentation.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-091",
+      "prompt": "Flock's platform must support independent scaling of endpoint ingestion, policy distribution and reporting. Which architecture pattern is most suitable?",
+      "options": [
+        "One monolithic synchronous service for every workload",
+        "A single database trigger that performs all processing",
+        "A shared worker pool with no workload isolation",
+        "Bounded domain services and queues with independent capacity, contracts, backpressure and end-to-end observability"
+      ],
+      "answer_key": "D",
+      "explanation": "Workload separation allows capacity and failure isolation while contracts and observability preserve operational coherence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-093",
+      "prompt": "A customer requires an auditable path for emergency changes to a global security baseline. What should the architecture enforce?",
+      "options": [
+        "A break-glass workflow with named actors, time-bound authority, impact scope, approval/exception rules, immutable evidence and mandatory post-event review",
+        "Allow any administrator to edit the baseline during incidents",
+        "Rely on an emergency email without system records",
+        "Disable baseline audit during the emergency"
+      ],
+      "answer_key": "A",
+      "explanation": "Emergency authority must be exceptional but still attributable, bounded and reviewable.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-095",
+      "prompt": "A multi-region Flock platform needs consistent tenant-level quotas and billing measurements. Which design is most reliable?",
+      "options": [
+        "Let each region calculate independent totals and reconcile quarterly",
+        "Use a governed metering model with stable event identity, idempotent aggregation, tenant scope and auditable reconciliation",
+        "Estimate usage from dashboard page views",
+        "Allow customers to submit their own endpoint counts without validation"
+      ],
+      "answer_key": "B",
+      "explanation": "Metering needs consistent event semantics and idempotent aggregation to avoid regional duplication or billing drift.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-097",
+      "prompt": "A customer requires that a control-plane compromise cannot automatically expose all endpoint credentials. Which architecture principle is most important?",
+      "options": [
+        "Store credentials in application logs for recovery",
+        "Use one global encryption key for all endpoint secrets",
+        "Separate secret custody and cryptographic operations, use scoped short-lived credentials and minimise plaintext exposure in control-plane services",
+        "Allow every internal service to read all secrets"
+      ],
+      "answer_key": "C",
+      "explanation": "Compartmentalised secret custody and short-lived scoped credentials reduce the blast radius of a control-plane compromise.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-099",
+      "prompt": "An enterprise asks for a controlled way to transfer Flock management from one MSP to another without losing evidence or tenant control. Which architecture should support it?",
+      "options": [
+        "Share the old MSP's administrator account with the new provider",
+        "Copy the old MSP's entire database to the new provider",
+        "Delete the tenant and re-enrol every endpoint without mapping",
+        "Customer-authorised delegation transfer with identity re-binding, credential rotation, scoped evidence continuity and audited revocation of prior MSP access"
+      ],
+      "answer_key": "D",
+      "explanation": "Provider transitions require customer control, continuity of identity/evidence and verified revocation of the former delegate.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-101",
+      "prompt": "A Flock service uses third-party observability tools. What architecture decision best protects customer security data?",
+      "options": [
+        "Classify and minimise telemetry, redact sensitive fields, separate customer evidence from service diagnostics and enforce vendor/subprocessor access controls",
+        "Send all raw endpoint events to every observability vendor",
+        "Allow engineers to query production telemetry by default",
+        "Disable monitoring to avoid data transfer"
+      ],
+      "answer_key": "A",
+      "explanation": "Observability should collect only what is necessary and keep customer evidence under appropriate access and purpose controls.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-103",
+      "prompt": "A customer requires deterministic recovery after a partial database migration. What migration architecture is strongest?",
+      "options": [
+        "Run schema changes directly in production with no checkpoints",
+        "Use versioned, backward-compatible migrations, preflight validation, transactional or resumable steps, checkpoints and tested rollback/forward recovery",
+        "Delete the database and restore a week-old backup",
+        "Allow application code to infer schema versions dynamically"
+      ],
+      "answer_key": "B",
+      "explanation": "Safe migrations need explicit versions, compatibility and recoverability across partial completion.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-105",
+      "prompt": "A product architecture review identifies a single global signing service as a high-value target. Which design best reduces systemic risk?",
+      "options": [
+        "Expose the signing API publicly without authentication",
+        "Share signing keys with every endpoint",
+        "Use isolated signing boundaries, hardware-backed key custody, strict authorization, approval controls, monitoring and key-compromise recovery",
+        "Disable signing for offline deployments"
+      ],
+      "answer_key": "C",
+      "explanation": "Signing is a critical trust root and requires strong isolation, custody, authorization and recovery planning.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-107",
+      "prompt": "Flock's architecture must provide evidence that a customer-specific deployment has not drifted from its approved baseline. What capability is needed?",
+      "options": [
+        "A quarterly verbal confirmation",
+        "A static PDF of the original design",
+        "A manually maintained spreadsheet of server versions",
+        "Configuration and version attestation with drift detection, approved exception tracking and auditable remediation status"
+      ],
+      "answer_key": "D",
+      "explanation": "Continuous attestation connects the approved design to deployed reality and makes drift visible and actionable.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
