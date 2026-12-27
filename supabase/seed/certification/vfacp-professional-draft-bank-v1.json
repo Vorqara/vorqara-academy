@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 36,
-    "technical": 36,
+    "total": 48,
+    "technical": 48,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 9,
-      "B": 9,
-      "C": 9,
-      "D": 9
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -779,6 +779,258 @@
       ],
       "answer_key": "D",
       "explanation": "Risk trends should measure remediation effectiveness and recurrence, not just scan volume.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-037",
+      "prompt": "A customer uses a custom build tool that downloads dependencies dynamically during compilation. What should Forge analyse?",
+      "options": [
+        "Build-time network and dependency provenance, downloaded component versions, integrity verification and whether the resulting artifact is reproducible",
+        "Only the repository README",
+        "Only the source file count",
+        "The developer's identity provider"
+      ],
+      "answer_key": "A",
+      "explanation": "Dynamic build dependencies extend the supply chain beyond the lockfile and must be captured and verified.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-038",
+      "prompt": "A SAST finding is marked false positive by one analyst, but a second team reports the same pattern as exploitable. What should Forge support?",
+      "options": [
+        "Global suppression based on the first analyst's decision",
+        "Evidence-backed disposition with reviewer identity, rationale, scope and history, and the ability to reopen when new evidence appears",
+        "Delete the finding permanently",
+        "Hide all matching rule results"
+      ],
+      "answer_key": "B",
+      "explanation": "False-positive decisions should remain traceable and revisable when new technical evidence changes the assessment.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-039",
+      "prompt": "A developer changes a server-side authorization middleware but only runs unit tests for successful requests. What coverage is missing?",
+      "options": [
+        "A code formatting check",
+        "A dependency scan",
+        "Negative and adversarial tests for unauthenticated, wrong-role, cross-tenant, expired-token and object-level access paths",
+        "A UI snapshot"
+      ],
+      "answer_key": "C",
+      "explanation": "Authorization fixes need negative tests that demonstrate forbidden access is rejected across relevant trust boundaries.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-040",
+      "prompt": "A customer wants to verify that a signed container image was built from reviewed source and passed Forge policy. What evidence is needed?",
+      "options": [
+        "The image tag",
+        "The developer's email",
+        "A list of package names",
+        "Signed provenance linking source revision, build identity, artifact digest, scan results, policy version and release approval"
+      ],
+      "answer_key": "D",
+      "explanation": "A signature alone does not establish the build source or security review; provenance must link the entire chain.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-041",
+      "prompt": "A security team wants to scan a proprietary repository using a SaaS control plane but local workers. What should the architecture ensure?",
+      "options": [
+        "Local workers fetch source with scoped credentials, execute in isolation and send only approved minimised findings and provenance to the control plane",
+        "The control plane stores a full source mirror",
+        "All workers share one repository token",
+        "Developers upload source archives to public storage"
+      ],
+      "answer_key": "A",
+      "explanation": "Local execution preserves source custody while controlled metadata exchange supports central governance.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-042",
+      "prompt": "A customer needs to enforce different risk thresholds for internet-facing services and internal tools. What is the best policy model?",
+      "options": [
+        "One fixed threshold for every project",
+        "Policy-as-code using asset classification and exposure context, with protected minimum baselines and auditable exceptions",
+        "Let developers set severity",
+        "Disable release gates for internal tools"
+      ],
+      "answer_key": "B",
+      "explanation": "Risk-based policy can account for exposure while maintaining minimum standards and traceable exceptions.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-043",
+      "prompt": "A dependency scanner cannot identify a component in a compiled binary. What should Forge report?",
+      "options": [
+        "Assume the binary is clean",
+        "Invent a package name",
+        "A coverage limitation with evidence and recommended complementary analysis, rather than a false assurance of no components",
+        "Close all dependency findings"
+      ],
+      "answer_key": "C",
+      "explanation": "Unidentified components represent uncertainty and should be reported transparently.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-044",
+      "prompt": "A customer wants to block deployment if an SBOM is missing or does not match the artifact digest. What should be implemented?",
+      "options": [
+        "A reminder email",
+        "A manual spreadsheet",
+        "A dashboard icon",
+        "A release gate requiring a validated SBOM bound to the immutable artifact digest and trusted build provenance"
+      ],
+      "answer_key": "D",
+      "explanation": "SBOM completeness and artifact binding are part of release assurance and should be enforced before deployment.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-045",
+      "prompt": "A team updates a vulnerable dependency but the new version introduces another known vulnerability. What should Forge do?",
+      "options": [
+        "Re-evaluate the resulting dependency tree and artifact, show both remediation and newly introduced risk and block or exception-gate according to policy",
+        "Close the original finding and ignore the new one",
+        "Assume newer versions are always safer",
+        "Disable SCA"
+      ],
+      "answer_key": "A",
+      "explanation": "Remediation must be evaluated against the new complete dependency graph, not only the original CVE.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-046",
+      "prompt": "A developer fixes an XSS issue by sanitising input but renders it in several different HTML contexts. What should be verified?",
+      "options": [
+        "That the sanitiser is called somewhere",
+        "Context-appropriate output encoding or safe rendering for each sink, with tests for HTML, attribute, URL and script contexts",
+        "That the page uses HTTPS",
+        "That the user is authenticated"
+      ],
+      "answer_key": "B",
+      "explanation": "XSS defence depends on the output context; one generic input sanitiser may not protect every sink.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-047",
+      "prompt": "A customer wants to identify whether a vulnerability is present in a running container even after the source repository is archived. What data is required?",
+      "options": [
+        "Only the repository name",
+        "The developer's last commit",
+        "Runtime asset and image digest inventory linked to SBOM/component versions and vulnerability intelligence",
+        "A list of open pull requests"
+      ],
+      "answer_key": "C",
+      "explanation": "Deployed artifact inventory is necessary to assess running workloads independently of repository lifecycle.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-048",
+      "prompt": "A Forge scan worker has access to a customer's package registry token and is compromised. What is the correct containment?",
+      "options": [
+        "Only restart the worker",
+        "Change the worker hostname",
+        "Delete the scan job",
+        "Revoke the token, isolate and rebuild the worker, assess registry access and package tampering, and rotate any exposed credentials"
+      ],
+      "answer_key": "D",
+      "explanation": "Worker compromise can expose registry access and supply-chain integrity; credential revocation and impact assessment are required.",
       "domain": "technical",
       "difficulty": "professional",
       "review_status": "draft",
