@@ -46,3 +46,14 @@ The assessment records exemption eligibility, but automatic prerequisite bypass 
 An authenticated learner can retrieve up to 50 completed readiness attempts through `GET /api/academy/foundations/assessment`. The history RPC returns only the learner's own path title, score, outcome and timestamps. It does not expose question IDs, submitted answers, answer keys or explanations. The Foundations page displays this account-bound history and refreshes it after a successful submission.
 
 The history function is SECURITY DEFINER only to read the protected attempts table; it requires `auth.uid()`, fixes its search path, filters strictly to the caller, returns a limited safe projection, and has EXECUTE revoked from `PUBLIC` and `anon`.
+
+## Course-specific foundation mapping
+
+Published product courses are now mapped to two relevant foundation pathways:
+- Sales: Cybersecurity Foundations, followed by Enterprise Technology & Business Foundations.
+- Sales Technical: Cybersecurity Foundations, followed by Networking & Infrastructure Foundations.
+- Technical: Cybersecurity Foundations, followed by Networking & Infrastructure Foundations.
+
+The mapping is stored in `academy_course_foundation_requirements`. Learners can retrieve their own latest assessment outcome for each mapped pathway through the authenticated `academy_course_foundation_readiness` RPC and `GET /api/academy/courses/foundation-readiness?course_id=...`. The response distinguishes `not_assessed`, `recommended`, `foundation_required`, and `exemption_eligible`.
+
+This is currently a readiness/advisory layer, not an enforced prerequisite gate. The foundation modules are currently represented as pathway content outlines, not fully authored, tracked course lessons. We have deliberately not blocked product-course enrolment or falsely treated an assessment score as completed foundation learning. The next progression phase must add the actual foundation lesson delivery and completion records, then enforce prerequisites at enrolment and lesson access.
