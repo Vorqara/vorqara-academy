@@ -27,7 +27,7 @@ export default function Home() {
   const [mobileOpen, setMobileOpen] = useState(false);
   return <main>
     <header className="site-header">
-      <a className="wordmark" href="/"><span className="brand-symbol">V</span><span>VORQARA <small>ACADEMY</small></span></a>
+      <a className="wordmark" href="/" aria-label="Vorqara Academy home"><img src="/brand/vorqara-logo-horizontal-dark.svg" alt="Vorqara" width="188" height="44"/><span className="academy-word">ACADEMY</span></a>
       <button className="mobile-menu" onClick={() => setMobileOpen(!mobileOpen)} aria-label="Toggle navigation">☰</button>
       <nav className={mobileOpen ? "main-nav open" : "main-nav"}>
         <a href="/catalog">Explore learning</a><a href="#products">Product paths</a><a href="/partners">Partners & MSPs</a>
