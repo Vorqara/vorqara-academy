@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 144,
+    "total": 156,
     "technical": 60,
     "architecture": 60,
-    "scenario": 24,
+    "scenario": 36,
     "answer_key_distribution": {
-      "A": 36,
-      "B": 36,
-      "C": 36,
-      "D": 36
+      "A": 39,
+      "B": 39,
+      "C": 39,
+      "D": 39
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3047,6 +3047,258 @@
       ],
       "answer_key": "D",
       "explanation": "Time-bound action assurance requires trusted timestamps across approval and enforcement.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-145",
+      "prompt": "A customer discovers that a compromised SOAR service identity issued endpoint isolation actions to the wrong tenant because asset IDs collided. What is the correct response?",
+      "options": [
+        "Stop the action broker, revoke credentials, identify all cross-tenant actions, verify endpoint state and redesign tenant-bound stable asset identity with negative authorization tests",
+        "Delete the affected cases",
+        "Change endpoint display names",
+        "Assume the actions were harmless"
+      ],
+      "answer_key": "A",
+      "explanation": "Asset identity collision across tenants is a severe authorization failure requiring containment and systemic correction.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-146",
+      "prompt": "A regional Beacon cluster replays buffered events after a long outage, but event sequence numbers regress and duplicate case transitions appear. What should happen?",
+      "options": [
+        "Accept the replay and clean up later",
+        "Fence the region, validate source sequence and integrity, reconcile against central acknowledgements and replay idempotently after state repair",
+        "Delete the buffer",
+        "Disable event IDs"
+      ],
+      "answer_key": "B",
+      "explanation": "Sequence regression can indicate stale state or tampering and must be resolved before accepting new evidence.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-147",
+      "prompt": "A customer wants to investigate whether a compromised workload identity caused data exfiltration through a legitimate analytics service. What should Beacon correlate?",
+      "options": [
+        "Only the analytics service name",
+        "Only network reputation",
+        "Workload identity and token provenance, job context, API calls, queried datasets, export destinations and data volume",
+        "The service owner's department"
+      ],
+      "answer_key": "C",
+      "explanation": "Legitimate services can be abused; identity, query and transfer context reveal misuse.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-148",
+      "prompt": "A customer reports that a response playbook disabled a critical identity during a production outage because an alert was generated from stale intelligence. What should be fixed?",
+      "options": [
+        "Disable all identity response",
+        "Delete the alert",
+        "Change the playbook name",
+        "Freshness and provenance checks at decision time, target impact policy, human approval thresholds and auditable emergency rollback"
+      ],
+      "answer_key": "D",
+      "explanation": "High-impact response must validate current evidence and business impact before execution.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-149",
+      "prompt": "A customer discovers that raw event evidence was deleted by an administrator after an incident was escalated. What should Beacon's architecture provide?",
+      "options": [
+        "Independent append-only evidence custody, role-separated retention disposition, legal hold and tamper-evident audit of deletion attempts",
+        "A warning banner",
+        "A longer analyst password",
+        "A shared backup account"
+      ],
+      "answer_key": "A",
+      "explanation": "Evidence retention and deletion should be separate from routine administration and independently auditable.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-150",
+      "prompt": "A customer wants to prove that a cross-region incident was investigated using the correct parser and rule versions even after multiple upgrades. What is required?",
+      "options": [
+        "The current parser only",
+        "Versioned source transformations, rule and enrichment context linked to event IDs, case history and explicit reassessment records",
+        "A dashboard screenshot",
+        "A list of analyst names"
+      ],
+      "answer_key": "B",
+      "explanation": "Historical incident meaning requires preservation of the exact processing context.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-151",
+      "prompt": "A customer discovers that an external intelligence feed update was replayed from an older signed bundle, reintroducing revoked indicators. What should Beacon enforce?",
+      "options": [
+        "Signature verification only",
+        "A longer cache",
+        "Monotonic feed versions, anti-rollback and revocation state, expiry checks and controlled recovery authorization",
+        "Manual deletion of indicators"
+      ],
+      "answer_key": "C",
+      "explanation": "Signed stale data can still be harmful; anti-rollback controls are required.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-152",
+      "prompt": "A customer wants to ensure that a compromised global analyst account cannot trigger response actions across all regions. What should be designed?",
+      "options": [
+        "A shared global response token",
+        "A single administrator role",
+        "A UI-only region filter",
+        "Region-scoped action authority, customer approval, short-lived grants and independently enforced target policy"
+      ],
+      "answer_key": "D",
+      "explanation": "Global visibility should not confer universal response authority.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-153",
+      "prompt": "A customer requires that a Beacon AI assistant's summary can be independently verified without exposing raw evidence to the model provider. What should be retained?",
+      "options": [
+        "Evidence references, retrieval authorization, redaction state, prompt/context version, model/provider identity and output provenance",
+        "Only the summary text",
+        "A screenshot of the chat",
+        "A shared model cache"
+      ],
+      "answer_key": "A",
+      "explanation": "Output provenance and evidence references enable review while preserving data minimisation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-154",
+      "prompt": "A customer discovers that a regional collector used a shared credential to submit events for several tenants. What should happen?",
+      "options": [
+        "Change the collector name",
+        "Revoke the shared credential, assess cross-tenant evidence integrity and exposure, establish tenant-bound workload identities and replay verified source events",
+        "Delete all regional logs",
+        "Disable all collectors"
+      ],
+      "answer_key": "B",
+      "explanation": "Shared collector credentials create cross-tenant impersonation and evidence integrity risks.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-155",
+      "prompt": "A customer wants to validate that all endpoints affected by a response action were actually isolated. What should Beacon reconcile?",
+      "options": [
+        "The action request count",
+        "The alert severity",
+        "Target identity, enforcement acknowledgements, network state across interfaces, endpoint telemetry and independent network controls",
+        "A dashboard screenshot"
+      ],
+      "answer_key": "C",
+      "explanation": "Containment must be confirmed at the target and network layers.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-156",
+      "prompt": "A customer wants to restore Beacon after compromise of its central rule-signing service while preserving independent regional evidence. What is the correct plan?",
+      "options": [
+        "Restore the signing database and resume",
+        "Delete all regional buffers",
+        "Trust cached policies",
+        "Establish a new trusted signing root, revoke affected artifacts, validate regional rule state and evidence integrity, replay raw telemetry and reassess historical decisions"
+      ],
+      "answer_key": "D",
+      "explanation": "Trust recovery must include signing authority, regional cached rules and historical detection coverage.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
