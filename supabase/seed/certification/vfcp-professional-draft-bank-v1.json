@@ -25,10 +25,10 @@
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 20,
+      "A": 12,
       "B": 12,
       "C": 12,
-      "D": 3
+      "D": 11
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -58,12 +58,12 @@
       "id": "00000002-f20c-4a01-9a01-000000000002",
       "prompt": "A fleet contains Windows, Linux and macOS endpoints. Which approach best avoids treating platform-specific posture signals as interchangeable?",
       "options": [
-        "Define a common control objective with platform-specific evidence mappings and explicit unsupported or unknown states",
         "Assume every platform exposes identical security settings",
+        "Define a common control objective with platform-specific evidence mappings and explicit unsupported or unknown states",
         "Mark a control compliant when its platform signal is unavailable",
         "Use the Windows registry as the authoritative posture source for all devices"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "A common policy objective can be measured through different platform-specific evidence. Unsupported and unknown states must remain explicit rather than being coerced into compliance.",
       "domain": "technical",
       "difficulty": "professional",
@@ -80,11 +80,11 @@
       "prompt": "A customer rotates an organisation’s enrolment credential after suspected exposure. What should the rollout plan include?",
       "options": [
         "Replace the credential only in the dashboard display name",
-        "Issue a new scoped credential, securely distribute it, expire the old credential and monitor enrolment failures",
         "Keep the old credential active indefinitely to avoid disruption",
+        "Issue a new scoped credential, securely distribute it, expire the old credential and monitor enrolment failures",
         "Reuse the same credential across all customer organisations"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "Credential rotation must invalidate exposed material, scope replacement credentials and monitor the transition to avoid both compromise and avoidable fleet disruption.",
       "domain": "technical",
       "difficulty": "professional",
@@ -102,10 +102,10 @@
       "options": [
         "Allow the endpoint to select any version from local storage",
         "Delete the endpoint identity if it missed the change window",
-        "Authenticate the endpoint, retrieve the currently authorised policy and apply it with version and integrity checks",
-        "Apply whichever policy was cached most recently without checking authority"
+        "Apply whichever policy was cached most recently without checking authority",
+        "Authenticate the endpoint, retrieve the currently authorised policy and apply it with version and integrity checks"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "Offline endpoints may have stale policy. On reconnection, establish identity and apply the current authorised, integrity-checked version with observable status.",
       "domain": "technical",
       "difficulty": "professional",
@@ -142,12 +142,12 @@
       "id": "00000006-f20c-4a01-9a01-000000000006",
       "prompt": "An endpoint repeatedly fails to apply policy after successful authentication. Which diagnostic sequence is most useful?",
       "options": [
-        "Check policy assignment, version, retrieval response, validation result and agent application logs in sequence",
         "Reinstall the operating system before collecting evidence",
+        "Check policy assignment, version, retrieval response, validation result and agent application logs in sequence",
         "Disable certificate validation to see whether the policy downloads",
         "Mark the endpoint compliant because it authenticated"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Separate assignment, transport, integrity validation and local application to isolate the failing stage without weakening trust controls.",
       "domain": "technical",
       "difficulty": "professional",
@@ -164,11 +164,11 @@
       "prompt": "A customer wants isolation to be available to incident responders but not to ordinary help-desk operators. What is the strongest control design?",
       "options": [
         "Allow isolation through a shared service account",
-        "Use role-scoped permission, required approval where configured, reason capture and an auditable action result",
         "Expose isolation to all users and rely on training",
+        "Use role-scoped permission, required approval where configured, reason capture and an auditable action result",
         "Let the endpoint user decide whether the action is authorised"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "Disruptive containment should be limited by role and policy, with approval and audit evidence appropriate to the customer’s risk model.",
       "domain": "technical",
       "difficulty": "professional",
@@ -186,10 +186,10 @@
       "options": [
         "Change the organisation-wide compliance policy to ignore all posture fields",
         "Remove Linux support from the customer contract immediately",
-        "Compare agent build, platform support matrix, permissions and collection errors for the affected Linux versions",
-        "Assume the Linux devices are compromised"
+        "Assume the Linux devices are compromised",
+        "Compare agent build, platform support matrix, permissions and collection errors for the affected Linux versions"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "The symptom is platform-specific; compare supported versions and collection prerequisites before making fleet-wide policy changes or inferring compromise.",
       "domain": "technical",
       "difficulty": "professional",
@@ -226,12 +226,12 @@
       "id": "00000010-f20c-4a01-9a01-000000000010",
       "prompt": "An endpoint’s heartbeat is current, but its inventory timestamp is several days old. What conclusion is justified?",
       "options": [
-        "Communication is current, but inventory freshness is stale and should be investigated separately",
         "The endpoint is definitely healthy in every respect",
+        "Communication is current, but inventory freshness is stale and should be investigated separately",
         "The endpoint has never enrolled",
         "The endpoint is confirmed compromised"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Different signals describe different properties. A current heartbeat proves recent communication, not that every inventory component is current.",
       "domain": "technical",
       "difficulty": "professional",
@@ -248,11 +248,11 @@
       "prompt": "A security team needs to correlate endpoint detections with its existing incident platform. Which integration design is most robust?",
       "options": [
         "Embed a permanent shared API secret in every endpoint installer",
-        "Define authenticated, scoped event delivery with schema/version management, retries, idempotency and delivery audit",
         "Send unauthenticated webhook messages to a public endpoint",
+        "Define authenticated, scoped event delivery with schema/version management, retries, idempotency and delivery audit",
         "Allow the receiving system to query every tenant without scope checks"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "Reliable integrations need authentication, narrow authorisation, stable schemas and safe retry semantics while preserving tenant boundaries.",
       "domain": "technical",
       "difficulty": "professional",
@@ -270,10 +270,10 @@
       "options": [
         "Combine both purposes in one unrestricted administrator role",
         "Retain all data indefinitely so future purposes are possible",
-        "Separate the purposes, assess legal and policy authority, minimise collection and define distinct access and retention controls",
-        "Enable all available collection fields by default"
+        "Enable all available collection fields by default",
+        "Separate the purposes, assess legal and policy authority, minimise collection and define distinct access and retention controls"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "Security telemetry should not silently become general employee surveillance. Purpose limitation, minimisation, access segregation and retention governance are required.",
       "domain": "technical",
       "difficulty": "professional",
@@ -310,12 +310,12 @@
       "id": "00000014-f20c-4a01-9a01-000000000014",
       "prompt": "A policy rollout dashboard reports 98% success, but the remaining 2% contains the organisation’s most critical servers. What is the best operational interpretation?",
       "options": [
-        "Treat the exceptions by asset criticality, investigate each failure and avoid declaring completion until required coverage criteria are met",
         "The rollout is complete because the percentage is high",
+        "Treat the exceptions by asset criticality, investigate each failure and avoid declaring completion until required coverage criteria are met",
         "Ignore the remaining devices until the next quarter",
         "Lower the success threshold without customer approval"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Aggregate percentages can hide high-impact exceptions. Completion criteria should account for asset criticality and unresolved failures.",
       "domain": "technical",
       "difficulty": "professional",
@@ -332,11 +332,11 @@
       "prompt": "A customer-managed Flock deployment needs a secure update process. Which architecture is most appropriate?",
       "options": [
         "Trust the filename as proof of package authenticity",
-        "Use signed packages, authenticated distribution, integrity verification, staged rollout and a recovery path",
         "Allow endpoints to download unsigned binaries from any mirror",
+        "Use signed packages, authenticated distribution, integrity verification, staged rollout and a recovery path",
         "Require administrators to disable endpoint protection during every update"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "A secure update chain authenticates the publisher and package, limits distribution trust, stages changes and provides a recovery mechanism.",
       "domain": "technical",
       "difficulty": "professional",
@@ -354,10 +354,10 @@
       "options": [
         "The endpoint has been isolated by the network automatically",
         "The incident is closed",
-        "The request is queued or pending delivery; endpoint-side enforcement remains unconfirmed until acknowledged",
-        "Isolation succeeded because the API accepted the request"
+        "Isolation succeeded because the API accepted the request",
+        "The request is queued or pending delivery; endpoint-side enforcement remains unconfirmed until acknowledged"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "Command acceptance by the control plane is not proof of endpoint execution. Status must distinguish requested, delivered, applied and verified states.",
       "domain": "technical",
       "difficulty": "professional",
@@ -394,12 +394,12 @@
       "id": "00000018-f20c-4a01-9a01-000000000018",
       "prompt": "A customer’s endpoint fleet includes devices behind restrictive outbound firewalls. What is the best integration planning step?",
       "options": [
-        "Document required destinations and protocols, validate the minimum network rules with the customer and test connectivity",
         "Assume all outbound ports are open",
+        "Document required destinations and protocols, validate the minimum network rules with the customer and test connectivity",
         "Ask the customer to disable its firewall permanently",
         "Route all endpoint traffic through an unauthenticated public proxy"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Network requirements should be explicit and minimal. Validate only the required destinations and protocols within the customer’s controls.",
       "domain": "technical",
       "difficulty": "professional",
@@ -416,11 +416,11 @@
       "prompt": "A device record shows a duplicate hostname across two different endpoints. How should an analyst identify the correct asset?",
       "options": [
         "Delete one record because duplicate hostnames are prohibited",
-        "Use the enrolled device identity and corroborating attributes such as organisation, platform and timestamps",
         "Use hostname alone as the unique identifier",
+        "Use the enrolled device identity and corroborating attributes such as organisation, platform and timestamps",
         "Merge both records automatically"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "Hostnames are not guaranteed unique. Resolve identity using the stable enrolled identifier and corroborating evidence before changing records.",
       "domain": "technical",
       "difficulty": "professional",
@@ -438,10 +438,10 @@
       "options": [
         "Skip pre-deployment checks because the window is approved",
         "Disable monitoring during the maintenance window",
-        "Use a defined change window, staged rings, health gates, exception handling and rollback criteria",
-        "Upgrade every device immediately regardless of business criticality"
+        "Upgrade every device immediately regardless of business criticality",
+        "Use a defined change window, staged rings, health gates, exception handling and rollback criteria"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "A maintenance window is only one control. Staging, health gates and explicit rollback conditions limit impact if the upgrade regresses.",
       "domain": "technical",
       "difficulty": "professional",
@@ -478,12 +478,12 @@
       "id": "00000022-f20c-4a01-9a01-000000000022",
       "prompt": "A customer’s SIEM receives duplicate Flock alert events after a retry. Which integration property prevents duplicate downstream case creation?",
       "options": [
-        "Idempotency using a stable event identifier and receiver-side deduplication",
         "A longer alert title",
+        "Idempotency using a stable event identifier and receiver-side deduplication",
         "Disabling retries entirely",
         "Sending each retry with a new event identifier"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Retries are necessary for reliability, but stable event IDs and idempotent handling prevent repeated delivery from creating duplicate cases.",
       "domain": "technical",
       "difficulty": "professional",
@@ -500,11 +500,11 @@
       "prompt": "An endpoint isolation action is applied successfully, but the user reports that a critical business application is unavailable. What should the responder do?",
       "options": [
         "Ignore the business impact because security actions cannot be reversed",
-        "Follow the approved containment review and authorised release process, documenting the risk and verification",
         "Remove isolation without checking the incident or approval policy",
+        "Follow the approved containment review and authorised release process, documenting the risk and verification",
         "Ask the user to disable the agent"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "Containment changes require controlled review. Any release should be authorised, risk-assessed and auditable, with the endpoint’s state verified.",
       "domain": "technical",
       "difficulty": "professional",
@@ -522,10 +522,10 @@
       "options": [
         "A screenshot of the policy editor",
         "The global monthly alert count",
-        "Segment-specific DNS, routing, proxy, TLS and agent communication results compared with a healthy segment",
-        "The number of employees in the region"
+        "The number of employees in the region",
+        "Segment-specific DNS, routing, proxy, TLS and agent communication results compared with a healthy segment"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "A regional network path issue should be investigated with comparable connectivity evidence across affected and healthy segments.",
       "domain": "technical",
       "difficulty": "professional",
@@ -562,12 +562,12 @@
       "id": "00000026-f20c-4a01-9a01-000000000026",
       "prompt": "An endpoint agent repeatedly restarts after a policy change. What should the support engineer collect before recommending reinstall?",
       "options": [
-        "Relevant agent diagnostics, policy version, operating-system build, recent change history and service events",
         "The user’s personal documents",
+        "Relevant agent diagnostics, policy version, operating-system build, recent change history and service events",
         "The employee’s private browsing history",
         "A copy of every file on the endpoint"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Targeted diagnostic evidence can isolate the fault while avoiding unnecessary collection of personal information.",
       "domain": "technical",
       "difficulty": "professional",
@@ -584,11 +584,11 @@
       "prompt": "A customer asks for a compliance report across all regions, but some endpoints have not checked in during the reporting period. How should the report handle them?",
       "options": [
         "Remove stale endpoints from the report without disclosure",
-        "Show coverage and freshness, distinguish unknown/stale assets, and document the reporting denominator",
         "Count all stale endpoints as compliant",
+        "Show coverage and freshness, distinguish unknown/stale assets, and document the reporting denominator",
         "Treat all stale endpoints as failed without context"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "A trustworthy report exposes coverage gaps and freshness, rather than hiding missing data or making unsupported compliance claims.",
       "domain": "technical",
       "difficulty": "professional",
@@ -606,10 +606,10 @@
       "options": [
         "Use a shared permanent credential embedded in browser code",
         "Allow the ITSM platform to request any tenant’s assets",
-        "Define a minimal field mapping, scoped authentication, controlled sync direction and auditable error handling",
-        "Send every available endpoint field regardless of purpose"
+        "Send every available endpoint field regardless of purpose",
+        "Define a minimal field mapping, scoped authentication, controlled sync direction and auditable error handling"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "Integrations should expose only necessary fields and enforce scoped access, with clear sync behaviour and observable failures.",
       "domain": "technical",
       "difficulty": "professional",
@@ -646,12 +646,12 @@
       "id": "00000030-f20c-4a01-9a01-000000000030",
       "prompt": "A device is repeatedly reassigned between policy groups due to conflicting dynamic rules. What is the most effective corrective action?",
       "options": [
-        "Review rule precedence and group criteria, simplify conflicting assignments and test representative devices",
         "Add more overlapping rules until one wins",
+        "Review rule precedence and group criteria, simplify conflicting assignments and test representative devices",
         "Disable all policy enforcement",
         "Manually edit each endpoint’s local configuration"
       ],
-      "answer_key": "A",
+      "answer_key": "B",
       "explanation": "Resolve the source of conflicting assignment logic and verify the simplified policy model against representative devices.",
       "domain": "technical",
       "difficulty": "professional",
@@ -668,11 +668,11 @@
       "prompt": "An endpoint’s reported disk-encryption posture differs from the operating system’s native management report. What should the analyst do?",
       "options": [
         "Mark the endpoint compliant to close the ticket",
-        "Compare signal definitions, collection time, platform support and source provenance before reconciling",
         "Always trust the Flock dashboard without question",
+        "Compare signal definitions, collection time, platform support and source provenance before reconciling",
         "Delete the native management report"
       ],
-      "answer_key": "B",
+      "answer_key": "C",
       "explanation": "Posture discrepancies can arise from differing definitions or timestamps. Reconcile evidence and provenance before assigning compliance.",
       "domain": "technical",
       "difficulty": "professional",
@@ -690,10 +690,10 @@
       "options": [
         "Create a shared administrator account with no expiry",
         "Expose only a filtered dashboard but allow unrestricted APIs",
-        "Provide a read-only, tenant-scoped role and verify that mutation APIs enforce the same restriction",
-        "Give the partner tenant-owner privileges and ask them not to use them"
+        "Give the partner tenant-owner privileges and ask them not to use them",
+        "Provide a read-only, tenant-scoped role and verify that mutation APIs enforce the same restriction"
       ],
-      "answer_key": "C",
+      "answer_key": "D",
       "explanation": "Read-only access must be enforced server-side for every operation, not merely presented as a limited dashboard.",
       "domain": "technical",
       "difficulty": "professional",
