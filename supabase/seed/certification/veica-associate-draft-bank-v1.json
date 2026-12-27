@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 96,
-    "technical": 36,
+    "total": 108,
+    "technical": 48,
     "architecture": 24,
     "scenario": 36,
     "answer_key_distribution": {
-      "A": 24,
-      "B": 24,
-      "C": 24,
-      "D": 24
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 27
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2039,6 +2039,258 @@
       ],
       "answer_key": "D",
       "explanation": "Duplicate provisioning can create access and audit confusion; contain the flow and correct identity matching before resuming.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-097",
+      "prompt": "Which authentication protocol is commonly used to provide delegated authorisation and is also a foundation for OpenID Connect?",
+      "options": [
+        "OAuth 2.0",
+        "FTP",
+        "SMTP",
+        "SNMP"
+      ],
+      "answer_key": "A",
+      "explanation": "OpenID Connect builds an authentication layer on OAuth 2.0, which provides delegated authorization flows.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-098",
+      "prompt": "What is the purpose of an identity provider's signing certificate in a federation relationship?",
+      "options": [
+        "To encrypt the user's laptop drive",
+        "To allow the relying application to verify the signature and integrity of federation assertions or tokens",
+        "To assign the user's job title",
+        "To replace the application's access-control rules"
+      ],
+      "answer_key": "B",
+      "explanation": "The relying party uses the trusted signing key or certificate to validate the authenticity and integrity of federation messages.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-099",
+      "prompt": "A user is assigned a role that includes access to an application. What should the administrator verify before concluding that access is complete?",
+      "options": [
+        "That the role name is spelled correctly",
+        "That the user has a company phone",
+        "That the entitlement was successfully provisioned and the target application recognises the user's account and permissions",
+        "That the user's browser stores the password"
+      ],
+      "answer_key": "C",
+      "explanation": "An assignment in the identity platform is not proof that the target application has applied the access.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-100",
+      "prompt": "Which activity best supports secure password recovery?",
+      "options": [
+        "Sending a temporary password to a public group chat",
+        "Asking the user to share their current password",
+        "Using the same recovery question for every employee",
+        "Verifying the user's identity and issuing a secure, time-limited reset or recovery flow"
+      ],
+      "answer_key": "D",
+      "explanation": "Password recovery should establish identity and use a protected reset mechanism rather than disclose passwords.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-101",
+      "prompt": "What is the key benefit of centralised identity lifecycle management?",
+      "options": [
+        "Consistent joiner, mover and leaver handling across connected applications with traceable ownership and access changes",
+        "It removes the need to manage application accounts",
+        "It guarantees that no user will ever forget a password",
+        "It allows all employees to use one shared login"
+      ],
+      "answer_key": "A",
+      "explanation": "Central lifecycle management reduces inconsistent manual account handling and improves visibility and control.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-102",
+      "prompt": "Which statement about disabling a user account is correct?",
+      "options": [
+        "It always deletes all records and audit evidence",
+        "It prevents new authentication through that account, but existing sessions, tokens and application-side accounts may need separate revocation",
+        "It automatically removes every local account from every application",
+        "It guarantees that all data owned by the user is deleted"
+      ],
+      "answer_key": "B",
+      "explanation": "Account disablement is one control; session/token revocation and target-system deprovisioning must be considered separately.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-103",
+      "prompt": "Why should an identity platform maintain an audit trail for administrative changes?",
+      "options": [
+        "To provide a list of employee birthdays",
+        "To make the portal load faster",
+        "To establish who changed identity or access settings, what changed and when, supporting investigation and accountability",
+        "To replace access approvals"
+      ],
+      "answer_key": "C",
+      "explanation": "Audit records support traceability and investigation but do not replace approval and authorization controls.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-104",
+      "prompt": "What is a common risk of assigning access based only on a user's department name?",
+      "options": [
+        "Department names are always unique",
+        "It prevents users from changing jobs",
+        "It guarantees least privilege",
+        "People in the same department may have different duties, so department-only rules can overgrant access"
+      ],
+      "answer_key": "D",
+      "explanation": "Department is often too broad to determine precise job access; roles and specific entitlements are safer.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-105",
+      "prompt": "Which option best describes passwordless authentication?",
+      "options": [
+        "A sign-in method that does not require the user to enter a memorised password, often using a cryptographic authenticator or device-bound factor",
+        "A system where all users share one password",
+        "A sign-in method that disables all authentication",
+        "A process where passwords are stored in browser bookmarks"
+      ],
+      "answer_key": "A",
+      "explanation": "Passwordless methods use alternative authenticators such as cryptographic keys or device-bound credentials rather than a memorised password.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-106",
+      "prompt": "A user changes their primary email address. Why should the identity administrator avoid using email as the only identity key?",
+      "options": [
+        "Email addresses cannot be used for notifications",
+        "Email can change or be reassigned, so a stable identifier should preserve identity continuity across systems",
+        "Email addresses are always private",
+        "Changing email automatically removes all application permissions"
+      ],
+      "answer_key": "B",
+      "explanation": "Email is a mutable attribute and should not be the sole durable identity key.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-107",
+      "prompt": "What should be done when an access review identifies an entitlement that is no longer needed?",
+      "options": [
+        "Keep it because the user may need it later",
+        "Hide it from the user's portal",
+        "Revoke the entitlement through the governed process and verify deprovisioning in the target application",
+        "Delete the review record"
+      ],
+      "answer_key": "C",
+      "explanation": "Review decisions should result in tracked remediation and verification, not merely a note or hidden tile.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-108",
+      "prompt": "Which control helps reduce the risk of an administrator approving their own elevated access request?",
+      "options": [
+        "A longer password",
+        "A different browser",
+        "A monthly account rename",
+        "Separation of duties that prevents the requester from acting as the approver"
+      ],
+      "answer_key": "D",
+      "explanation": "Distinct requester and approver roles reduce self-approval conflicts for sensitive access.",
       "domain": "technical",
       "difficulty": "associate",
       "review_status": "draft",
