@@ -10,7 +10,8 @@ export default function ProfessionalCertificationExam(){
   const [attempt,setAttempt]=useState<Attempt|null>(null);
   const [answers,setAnswers]=useState<Record<string,string>>({});
   const [seconds,setSeconds]=useState(0);
-  const [busy,setBusy]=useState(false);\n  const [autoSubmitTriggered,setAutoSubmitTriggered]=useState(false);
+  const [busy,setBusy]=useState(false);
+  const [autoSubmitTriggered,setAutoSubmitTriggered]=useState(false);
   const [result,setResult]=useState<any>(null);
   const [error,setError]=useState("");
   async function start(){
