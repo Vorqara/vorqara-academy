@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 36,
-    "technical": 36,
+    "total": 48,
+    "technical": 48,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 9,
-      "B": 9,
-      "C": 9,
-      "D": 9
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -779,6 +779,258 @@
       ],
       "answer_key": "D",
       "explanation": "External advisories should distinguish verified intelligence from uncorroborated claims.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-037",
+      "prompt": "Spark drafts a threat-hunting query that uses a field not present in the customer's event schema. What should the analyst do?",
+      "options": [
+        "Validate the schema and query against actual event samples, correct field mappings and test results before use",
+        "Run it in production without checking",
+        "Assume Spark knows the schema",
+        "Delete the event source"
+      ],
+      "answer_key": "A",
+      "explanation": "Queries must match the actual data model and be tested before use.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-038",
+      "prompt": "An analyst asks Spark to summarise a case that includes restricted evidence they cannot normally access. What should Spark do?",
+      "options": [
+        "Summarise everything because it is an AI feature",
+        "Respect the analyst's existing evidence permissions and omit or deny restricted material",
+        "Use another analyst's session",
+        "Copy the evidence into a prompt"
+      ],
+      "answer_key": "B",
+      "explanation": "AI must not expand the user's access to restricted evidence.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-039",
+      "prompt": "Spark recommends disabling a security control to reduce alert noise. What should the analyst do?",
+      "options": [
+        "Apply the recommendation automatically",
+        "Disable the control for all tenants",
+        "Assess the risk and approved policy, tune the detection narrowly and obtain required approval rather than weakening controls blindly",
+        "Close all alerts"
+      ],
+      "answer_key": "C",
+      "explanation": "AI recommendations require policy and risk review, especially when they weaken security controls.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-040",
+      "prompt": "A generated report includes a statistic but does not identify its source or time range. What should the analyst require?",
+      "options": [
+        "Accept the statistic",
+        "Use it without a date",
+        "Remove all numbers",
+        "A traceable source, calculation method, scope and time range, or omit the unsupported statistic"
+      ],
+      "answer_key": "D",
+      "explanation": "Quantitative claims need reproducible sources and defined scope.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-041",
+      "prompt": "An analyst asks Spark to summarise a vulnerability advisory that has been superseded by a newer version. What should Spark do?",
+      "options": [
+        "Identify the advisory version and publication date, prefer the current authoritative update and note material changes",
+        "Use the older advisory only",
+        "Combine versions without disclosure",
+        "Invent a current date"
+      ],
+      "answer_key": "A",
+      "explanation": "Advisory version and freshness affect the accuracy of remediation guidance.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-042",
+      "prompt": "Spark suggests a command that would delete temporary files across a server fleet. What should happen?",
+      "options": [
+        "Execute immediately",
+        "Review scope and impact, test in a safe environment and use approved change controls and human authorization",
+        "Give Spark remote shell access",
+        "Disable audit logging"
+      ],
+      "answer_key": "B",
+      "explanation": "Generated commands can have broad effects and require operational validation.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-043",
+      "prompt": "A customer asks Spark to compare a security finding with a product's approved feature baseline. What should the assistant use?",
+      "options": [
+        "Unverified internet comments",
+        "The model's general memory only",
+        "The current approved baseline and supplied product evidence, with unsupported capability claims clearly identified",
+        "A marketing slogan"
+      ],
+      "answer_key": "C",
+      "explanation": "Product capability comparisons should rely on approved scope and verifiable evidence.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-044",
+      "prompt": "Spark returns a confident explanation that conflicts with raw telemetry. What should the analyst trust?",
+      "options": [
+        "The generated explanation",
+        "The model's confidence score",
+        "The longer answer",
+        "The verified raw telemetry and authoritative evidence; correct or discard the generated explanation"
+      ],
+      "answer_key": "D",
+      "explanation": "AI confidence does not override contradictory source evidence.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-045",
+      "prompt": "An analyst wants Spark to draft a customer remediation plan. What should be included?",
+      "options": [
+        "Prioritised actions, owners, dependencies, validation steps and assumptions for human review",
+        "A guarantee that the plan will fix everything",
+        "An unreviewed command list",
+        "A change to customer policy"
+      ],
+      "answer_key": "A",
+      "explanation": "A useful plan is actionable but remains a draft requiring customer and technical review.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-046",
+      "prompt": "Spark receives a request to summarise alerts from a different customer tenant. What should happen?",
+      "options": [
+        "Search all tenants",
+        "Enforce tenant authorization and refuse access outside the user's permitted scope",
+        "Use a global API key",
+        "Copy data from another dashboard"
+      ],
+      "answer_key": "B",
+      "explanation": "Tenant boundaries apply equally to AI retrieval.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-047",
+      "prompt": "A generated incident summary omits that a key evidence source was unavailable. What should the analyst do?",
+      "options": [
+        "Publish it unchanged",
+        "Assume the omission is unimportant",
+        "Correct the summary to disclose evidence gaps and uncertainty before using it for decisions",
+        "Delete the case"
+      ],
+      "answer_key": "C",
+      "explanation": "Evidence gaps materially affect confidence and must be disclosed.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-048",
+      "prompt": "A customer wants Spark to create a draft incident communication during an active investigation. What is the right control?",
+      "options": [
+        "Send it automatically",
+        "Let Spark decide what to disclose",
+        "Disable customer communications",
+        "Require authorised human review of accuracy, scope, confidentiality and approval before distribution"
+      ],
+      "answer_key": "D",
+      "explanation": "Incident communications are consequential and need accountable human approval.",
       "domain": "technical",
       "difficulty": "associate",
       "review_status": "draft",
