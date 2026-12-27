@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 108,
+    "total": 120,
     "technical": 60,
-    "architecture": 48,
+    "architecture": 60,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 27,
-      "B": 27,
-      "C": 27,
-      "D": 27
+      "A": 30,
+      "B": 30,
+      "C": 30,
+      "D": 30
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2291,6 +2291,258 @@
       ],
       "answer_key": "D",
       "explanation": "Connector isolation allows containment of one integration without unnecessarily disrupting unrelated privileged access.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-109",
+      "prompt": "A customer requires a Keybox architecture that can scale horizontally while preserving consistent access decisions. Which approach is best?",
+      "options": [
+        "Stateless policy-enforcement services backed by a strongly governed authorization source, with session state handled through durable scoped services",
+        "Independent policy copies with no versioning",
+        "A single desktop application used by all administrators",
+        "Allow gateways to invent local authorization decisions"
+      ],
+      "answer_key": "A",
+      "explanation": "Horizontally scalable enforcement can remain consistent when policy authority and state transitions are well governed.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-110",
+      "prompt": "A customer wants to use Keybox in an air-gapped environment. What is a key architectural requirement?",
+      "options": [
+        "Require permanent internet access for all authentication",
+        "Provide signed offline deployment/update artifacts, controlled entitlement validation, local audit protection and a secure customer-managed update process",
+        "Disable all credential expiry",
+        "Allow unsigned packages to simplify installation"
+      ],
+      "answer_key": "B",
+      "explanation": "Air-gapped operation needs an explicit lifecycle for updates, entitlements and audit without weakening artifact integrity.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-111",
+      "prompt": "Keybox must support a customer-specific policy engine extension. What should be considered before allowing it?",
+      "options": [
+        "Allow arbitrary code to run with vault administrator permissions",
+        "Trust every extension submitted by a customer",
+        "Define a constrained extension interface, sandboxing, identity scope, resource limits, versioning and audit of policy decisions",
+        "Share extension runtime credentials with all tenants"
+      ],
+      "answer_key": "C",
+      "explanation": "Extensibility must not become an unrestricted execution path or bypass the platform's authorization boundaries.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-112",
+      "prompt": "An enterprise wants a zero-trust design for privileged access. Which architecture most closely aligns?",
+      "options": [
+        "Trust all users inside the corporate network",
+        "Grant access based on IP address alone",
+        "Use one VPN account for all administrators",
+        "Continuously evaluate identity, device, request, target and session context, enforce least privilege and record decisions"
+      ],
+      "answer_key": "D",
+      "explanation": "Zero-trust privileged access evaluates explicit identity and context rather than relying on network location.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-113",
+      "prompt": "A Keybox deployment stores secret metadata in a search index for fast discovery. What is the safest design?",
+      "options": [
+        "Index only approved non-secret metadata, apply tenant and role filters server-side and prevent secret values from entering logs or search documents",
+        "Index plaintext passwords for exact search",
+        "Allow the search cluster to bypass vault authorization",
+        "Expose the search index directly to users"
+      ],
+      "answer_key": "A",
+      "explanation": "Search should not duplicate secret material and must preserve the same authorization boundaries as the vault.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-114",
+      "prompt": "A customer asks for a design that allows independent rotation of Keybox's data-encryption keys without re-encrypting every secret immediately. Which pattern may support this?",
+      "options": [
+        "One permanent plaintext master key",
+        "Envelope encryption with governed key-encryption keys, versioned data keys and a controlled rewrapping lifecycle",
+        "Store all data keys in application logs",
+        "Disable key version tracking"
+      ],
+      "answer_key": "B",
+      "explanation": "Envelope encryption can separate data encryption from key-encryption key rotation, provided lifecycle and recovery are rigorously governed.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-115",
+      "prompt": "A vault database is replicated to a reporting environment. What is the most important architectural safeguard?",
+      "options": [
+        "Give report users direct access to all secret tables",
+        "Replicate plaintext secrets so reports are complete",
+        "Exclude secret values and sensitive cryptographic material, minimise replicated fields and enforce read-only scoped reporting access",
+        "Allow reporting administrators to change vault policies"
+      ],
+      "answer_key": "C",
+      "explanation": "Reporting should receive only necessary metadata and must not become an alternate path to secret custody.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-116",
+      "prompt": "A customer requires a verified chain of custody for privileged session recordings used in investigations. What should the architecture support?",
+      "options": [
+        "Allow anyone to download and edit recordings",
+        "Store recordings without timestamps",
+        "Use filenames as the only integrity control",
+        "Controlled capture, integrity hashes or signatures, immutable event linkage, access logging and documented export/verification procedures"
+      ],
+      "answer_key": "D",
+      "explanation": "Chain of custody requires integrity, provenance and controlled access throughout evidence handling.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-117",
+      "prompt": "Keybox needs to support a migration from a legacy password vault. Which capability reduces migration risk?",
+      "options": [
+        "A staged import with secret classification, ownership mapping, validation, duplicate detection, secure transfer and post-migration rotation planning",
+        "A bulk plaintext CSV emailed to administrators",
+        "A direct database overwrite",
+        "A migration that skips audit records"
+      ],
+      "answer_key": "A",
+      "explanation": "A controlled migration protects secret confidentiality and preserves ownership and lifecycle context.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-118",
+      "prompt": "An enterprise requires that Keybox cannot silently increase a user's privilege during a policy update. What should be implemented?",
+      "options": [
+        "Allow policy changes to take effect without review",
+        "Versioned policy changes with impact preview, approval gates, regression tests and audit of effective permission changes",
+        "Let each gateway choose a permission set",
+        "Hide permission changes from the audit interface"
+      ],
+      "answer_key": "B",
+      "explanation": "Policy governance should make privilege expansion visible, reviewable and testable before deployment.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-119",
+      "prompt": "A customer asks for Keybox to remain operational if an external identity provider is temporarily unavailable. What is the safest design?",
+      "options": [
+        "Accept any username and password during outage",
+        "Cache all administrator passwords indefinitely",
+        "Use bounded, risk-based continuity for previously authenticated identities with short-lived trusted state, explicit restrictions and reconciliation",
+        "Disable all audit requirements"
+      ],
+      "answer_key": "C",
+      "explanation": "Continuity should be bounded and preserve security posture, not turn an identity outage into an authentication bypass.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-120",
+      "prompt": "A customer requires that Keybox's licensing service not receive privileged secrets or session recordings. What architecture best satisfies this?",
+      "options": [
+        "Send all secrets to licensing for validation",
+        "Use a shared licensing and secret-storage database",
+        "Require licensing service to decrypt every recording",
+        "Separate entitlement metadata and signed licence validation from secret custody and session evidence data planes"
+      ],
+      "answer_key": "D",
+      "explanation": "Licensing needs entitlement state, not customer secret material or privileged session content.",
       "domain": "architecture",
       "difficulty": "associate",
       "review_status": "draft",
