@@ -41,7 +41,7 @@ The Academy supports seven learning divisions:
 
 Each of the six products has Sales, Sales Technical and Technical learning tracks. The existing 18 published courses are the current baseline, not the limit of the future catalogue.
 
-## 4. Foundation learning and readiness
+## 4. Optional foundation learning and readiness recommendations
 
 Introduce three shared foundation pathways:
 
@@ -66,9 +66,9 @@ Introduce three shared foundation pathways:
 - Product deployment models, licensing and service operations.
 - Communicating technical value to business and technical stakeholders.
 
-The first two units of each product course should establish the relevant foundations before progressing into product-specific material. Foundations must be contextual, not a generic barrier applied identically to every learner.
+Foundation pathways are optional supporting learning, not prerequisites. Where useful, product courses may recommend two relevant foundation units as pre-course preparation or supplementary study. Learners may start any Sales, Sales Technical or Technical course immediately without completing a foundation pathway or passing a readiness assessment. Foundations must be contextual and role-appropriate, not a barrier to enrolment, lesson access, assessment or certification.
 
-Use readiness/prerequisite assessments. Experienced learners may demonstrate prior competence and bypass repeated foundation material. Sales, sales-technical and technical learners should receive role-appropriate foundations.
+Use readiness assessments only to help learners understand their current knowledge and receive tailored recommendations. Experienced learners can skip foundation material entirely; beginners can use the recommended pathways before or alongside product training. Assessment outcomes must never block course progression or certification eligibility.
 
 ## 5. Curriculum design and course naming
 
@@ -343,7 +343,7 @@ Do not trust client-provided subscription claims. Use authenticated server-to-se
 
 1. Confirm product feature truth-source and course blueprint for all six products.
 2. Expand curriculum and role-specific modules.
-3. Build foundation/readiness and badge workflows.
+3. Build optional foundation learning, advisory readiness recommendations and badge workflows; do not enforce foundation prerequisites.
 4. Build practical-lab catalogue and secure lab lifecycle.
 5. Build separate certification programmes, question bank, seat/attempt model and secure exam flow.
 6. Build partner/MSP subscription entitlements (Vorqara One integration contract required).
