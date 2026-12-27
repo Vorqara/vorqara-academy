@@ -23,11 +23,11 @@ Each pathway now has a separate 10-question assessment bank. Questions are selec
 
 ## Outcome bands
 
-- **80–100%:** `exemption_eligible` — learner demonstrates readiness to bypass the related foundation pathway.
-- **60–79%:** `recommended` — learner has a baseline but should review the pathway.
-- **Below 60%:** `foundation_required` — complete the foundation learning before progressing.
+- **80–100%:** `exemption_eligible` — learner demonstrates strong existing knowledge; foundation review is optional.
+- **60–79%:** `recommended` — learner may benefit from reviewing the pathway.
+- **Below 60%:** `foundation_required` — recommend the foundation pathway as additional preparation; it is not a requirement.
 
-The result is stored against the authenticated learner. A readiness result is not a course-completion badge or professional certification.
+The result is stored against the authenticated learner. It is advisory only and is used to recommend optional learning. It does not restrict enrolment, lesson access, course assessments, examination eligibility or certification checkout. A readiness result is not a course-completion badge or professional certification.
 
 ## Security
 
@@ -56,4 +56,4 @@ Published product courses are now mapped to two relevant foundation pathways:
 
 The mapping is stored in `academy_course_foundation_requirements`. Learners can retrieve their own latest assessment outcome for each mapped pathway through the authenticated `academy_course_foundation_readiness` RPC and `GET /api/academy/courses/foundation-readiness?course_id=...`. The response distinguishes `not_assessed`, `recommended`, `foundation_required`, and `exemption_eligible`.
 
-This is currently a readiness/advisory layer, not an enforced prerequisite gate. The foundation modules are currently represented as pathway content outlines, not fully authored, tracked course lessons. We have deliberately not blocked product-course enrolment or falsely treated an assessment score as completed foundation learning. The next progression phase must add the actual foundation lesson delivery and completion records, then enforce prerequisites at enrolment and lesson access.
+This is an optional readiness/advisory layer and must remain non-blocking. Foundation modules are currently represented as pathway content outlines, not fully authored, tracked course lessons. Product-course enrolment, lesson access, course assessments, professional certification eligibility and checkout must remain available regardless of foundation completion or assessment score. Future foundation lesson delivery may add optional progress tracking and recommendation improvements, but must not introduce prerequisite enforcement.
