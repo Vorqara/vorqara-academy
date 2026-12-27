@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 60,
+    "total": 72,
     "technical": 60,
-    "architecture": 0,
+    "architecture": 12,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 15,
-      "B": 15,
-      "C": 15,
-      "D": 15
+      "A": 18,
+      "B": 18,
+      "C": 18,
+      "D": 18
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1292,6 +1292,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-061",
+      "prompt": "A small enterprise wants Beacon to collect events from endpoints, identity systems and firewalls. Which deployment architecture is most appropriate?",
+      "options": [
+        "A central ingestion service with authenticated source connectors, normalisation pipeline, tenant-scoped storage and role-controlled investigation access",
+        "A shared spreadsheet where every source uploads logs",
+        "A public endpoint with no source authentication",
+        "Separate unrelated dashboards with no correlation"
+      ],
+      "answer_key": "A",
+      "explanation": "A common ingestion architecture supports correlation while keeping source identity and tenant access controlled.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-062",
+      "prompt": "A customer wants to keep raw security logs in its own data centre but use Beacon for central alert management. What model should be considered?",
+      "options": [
+        "Upload all raw logs to a shared public bucket",
+        "Customer-managed or regional collectors and storage with secure, minimised alert/metadata exchange and controlled evidence retrieval",
+        "Disable log collection",
+        "Give the vendor permanent access to the customer's SIEM"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer-controlled storage can coexist with central alert workflows if evidence boundaries are explicit.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-063",
+      "prompt": "Beacon must process high-volume telemetry without delaying critical alerts. What architecture pattern helps?",
+      "options": [
+        "One synchronous process for all events",
+        "A single unbounded queue",
+        "Separate ingestion, parsing, enrichment and detection workloads with priority queues, backpressure and capacity isolation",
+        "Drop low-priority logs silently"
+      ],
+      "answer_key": "C",
+      "explanation": "Workload separation and backpressure protect critical detection latency under load.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-064",
+      "prompt": "A customer requires that a noisy tenant cannot consume all shared ingestion capacity. What should Beacon implement?",
+      "options": [
+        "Unlimited ingestion",
+        "A warning banner",
+        "One global queue without quotas",
+        "Tenant-aware quotas, fair scheduling, per-source limits and monitored priority overrides"
+      ],
+      "answer_key": "D",
+      "explanation": "Capacity controls prevent noisy-neighbour effects and preserve service quality across tenants.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-065",
+      "prompt": "A customer wants to correlate events across regions while keeping raw logs resident locally. What is the best architecture?",
+      "options": [
+        "Regional raw-event processing with governed, minimised metadata exchange and cross-region correlation identifiers",
+        "Replicate all raw logs globally",
+        "Allow analysts unrestricted direct queries into every regional database",
+        "Disable cross-region correlation"
+      ],
+      "answer_key": "A",
+      "explanation": "Correlation can use minimised event metadata and stable identifiers without centralising raw content.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-066",
+      "prompt": "Beacon needs to ingest logs from customer firewalls and cloud APIs. Which integration identity design is strongest?",
+      "options": [
+        "One global administrator account",
+        "Per-source scoped identities with read-only permissions, rotation, mutual authentication and auditable access",
+        "A shared password in the collector image",
+        "Public unauthenticated ingestion"
+      ],
+      "answer_key": "B",
+      "explanation": "Least-privilege source identities reduce the impact of collector or integration compromise.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-067",
+      "prompt": "A customer wants to preserve raw events while normalising them into a common schema. What should Beacon store?",
+      "options": [
+        "Only the normalised event",
+        "Only a text summary",
+        "Immutable raw source record plus versioned normalised representation, parser version and provenance",
+        "A screenshot of the event"
+      ],
+      "answer_key": "C",
+      "explanation": "Keeping raw and transformed forms supports audit, parser correction and reproducible investigation.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-068",
+      "prompt": "A Beacon service must continue collecting events during a temporary central outage. What is required?",
+      "options": [
+        "Discard all incoming events",
+        "Store events in an unprotected local file",
+        "Stop all source logging",
+        "Protected local buffering with sequence and integrity controls, bounded capacity and reliable replay/reconciliation"
+      ],
+      "answer_key": "D",
+      "explanation": "Local buffering preserves telemetry continuity while integrity and sequence checks prevent silent loss or duplication.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-069",
+      "prompt": "A customer wants to build detection rules that work across multiple log formats. What architecture is suitable?",
+      "options": [
+        "A canonical event model with source-specific fields and versioned parsers that retain raw provenance",
+        "A separate detection engine for every log source",
+        "One unstructured text field",
+        "Manual rule translation for every source"
+      ],
+      "answer_key": "A",
+      "explanation": "Normalised event semantics enable reusable detections while preserving source-specific evidence.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-070",
+      "prompt": "A customer needs to restrict analysts to investigations for their own business unit. What should be enforced?",
+      "options": [
+        "A frontend filter only",
+        "Backend row- and object-level authorization by tenant and organisational scope across alerts, cases, evidence and exports",
+        "A different dashboard colour",
+        "A shared analyst account"
+      ],
+      "answer_key": "B",
+      "explanation": "Investigation data can be sensitive and must be scoped at the service and data layers.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-071",
+      "prompt": "A detection pipeline includes threat-intelligence enrichment. What should happen if the enrichment service is unavailable?",
+      "options": [
+        "Block all event ingestion",
+        "Mark every event malicious",
+        "Continue core detection with cached or absent enrichment clearly marked, bounded retries and observable degradation",
+        "Drop events without recording"
+      ],
+      "answer_key": "C",
+      "explanation": "Optional enrichment should not block critical ingestion or conceal degraded detection context.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-072",
+      "prompt": "A customer wants to scale Beacon across multiple regions. What should be designed for failover?",
+      "options": [
+        "A single database in one region",
+        "Manual event copying",
+        "A dashboard backup",
+        "Replicated ingestion and detection capacity, durable event state, regional routing, tested recovery objectives and duplicate-safe replay"
+      ],
+      "answer_key": "D",
+      "explanation": "Regional resilience requires end-to-end data and processing recovery, not just redundant dashboards.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
