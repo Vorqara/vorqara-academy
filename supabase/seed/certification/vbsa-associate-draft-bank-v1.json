@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 96,
+    "total": 108,
     "technical": 60,
-    "architecture": 36,
+    "architecture": 48,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 24,
-      "B": 24,
-      "C": 24,
-      "D": 24
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 27
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2039,6 +2039,258 @@
       ],
       "answer_key": "D",
       "explanation": "Regional containment should isolate the affected fleet while preserving evidence and unaffected operations.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-097",
+      "prompt": "A customer wants Beacon to support a future integration with Vorqara Flock for endpoint isolation recommendations. What architecture should be used?",
+      "options": [
+        "Authenticated, tenant-bound event and response contracts with asset identity mapping, policy-controlled action and explicit approval for consequential endpoint changes",
+        "A shared administrator API token",
+        "An unauthenticated webhook",
+        "Allow Beacon to execute arbitrary endpoint commands"
+      ],
+      "answer_key": "A",
+      "explanation": "Cross-product integration should use scoped signals and governed response actions rather than unrestricted command execution.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-098",
+      "prompt": "A customer requires that a tenant's raw logs remain encrypted with customer-controlled keys while Beacon performs local detection. What should be designed?",
+      "options": [
+        "One global vendor encryption key",
+        "Customer-controlled key provider integration and local detection execution with scoped cryptographic operations, key rotation and recovery",
+        "Plaintext storage with database roles",
+        "A shared key in the collector"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer key custody must extend to the actual storage and processing boundary.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-099",
+      "prompt": "A Beacon service needs to separate detection from response automation so a faulty rule cannot trigger destructive action. What is appropriate?",
+      "options": [
+        "Allow detection rules to execute arbitrary commands",
+        "Use one shared service account",
+        "Detection produces evidence and recommendations; a separate policy-controlled response service validates scope, approval and action permissions",
+        "Disable all response automation"
+      ],
+      "answer_key": "C",
+      "explanation": "Separating detection from execution prevents a detection defect from directly causing high-impact actions.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-100",
+      "prompt": "A customer wants to use a private threat-intelligence feed but ensure it cannot overwrite trusted global indicators. What should be implemented?",
+      "options": [
+        "A single shared feed table",
+        "Allow private feeds to update global rules",
+        "Trust every feed automatically",
+        "Source-scoped intelligence namespaces, provenance, conflict resolution and explicit policy for how private indicators influence detections"
+      ],
+      "answer_key": "D",
+      "explanation": "Custom intelligence should be isolated and governed so it cannot silently change global detection state.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-101",
+      "prompt": "A customer requires that analysts cannot view cases from another subsidiary even though both subsidiaries share a tenant. What is necessary?",
+      "options": [
+        "Organisational sub-scope authorization enforced across alerts, cases, evidence, search and exports",
+        "A frontend dropdown",
+        "Different dashboard colours",
+        "A shared analyst account"
+      ],
+      "answer_key": "A",
+      "explanation": "Sub-tenant boundaries must be enforced at every data access path, not just the UI.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-102",
+      "prompt": "A customer wants to correlate security events across identity, endpoint, firewall and cloud sources. What is the key architecture capability?",
+      "options": [
+        "A common display name",
+        "Canonical event model with stable identity and asset mapping, event time normalisation and source provenance",
+        "One raw text field",
+        "A manual daily report"
+      ],
+      "answer_key": "B",
+      "explanation": "Cross-source correlation depends on consistent semantics and stable entity relationships.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-103",
+      "prompt": "A customer wants Beacon to support an air-gapped environment. What should be provided?",
+      "options": [
+        "A permanent internet connection",
+        "Unsigned threat feeds by email",
+        "Signed offline parser and intelligence updates, local event processing and controlled export of approved evidence",
+        "A vendor VPN"
+      ],
+      "answer_key": "C",
+      "explanation": "Air-gapped operation needs trusted offline updates and customer-controlled evidence movement.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-104",
+      "prompt": "A Beacon platform needs to preserve evidence if a regional storage service fails. What should be designed?",
+      "options": [
+        "A larger dashboard",
+        "A manual screenshot process",
+        "Delete events during outage",
+        "Durable replicated storage, local buffering, integrity checks and tested recovery with explicit RPO/RTO"
+      ],
+      "answer_key": "D",
+      "explanation": "Evidence durability requires a storage and recovery design beyond the user interface.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-105",
+      "prompt": "A customer wants to limit a SOAR integration to isolating a specific class of endpoints after approval. What should be enforced?",
+      "options": [
+        "Action-specific service identity, target class and tenant scope, approved playbook, human approval and auditable execution result",
+        "A global endpoint administrator key",
+        "A shared password",
+        "Unrestricted API access"
+      ],
+      "answer_key": "A",
+      "explanation": "SOAR permissions should be narrowly bound to the action and target scope.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-106",
+      "prompt": "A customer wants to retain alert metadata for years but raw telemetry for a shorter period. What is appropriate?",
+      "options": [
+        "One global retention period",
+        "Separate data-class retention, legal-hold and deletion policies with auditable lifecycle execution",
+        "Permanent raw log retention",
+        "Manual deletion by analysts"
+      ],
+      "answer_key": "B",
+      "explanation": "Metadata and raw telemetry have different retention and privacy needs.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-107",
+      "prompt": "A customer wants to test a detection rule against historical events before deployment. What should Beacon provide?",
+      "options": [
+        "A direct production edit",
+        "A manual email",
+        "Rule simulation or replay against representative retained events with versioned results and staged rollout",
+        "A dashboard screenshot"
+      ],
+      "answer_key": "C",
+      "explanation": "Historical simulation helps assess detection quality and operational impact before broad release.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-108",
+      "prompt": "A customer wants to prove that an alert was not modified after ingestion. What is required?",
+      "options": [
+        "A timestamp in the UI",
+        "A text note",
+        "A shared admin password",
+        "Integrity-protected raw event storage, immutable source references and audited versioned analyst annotations"
+      ],
+      "answer_key": "D",
+      "explanation": "Original evidence should remain tamper-evident while analysts add separate interpretations.",
       "domain": "architecture",
       "difficulty": "associate",
       "review_status": "draft",
