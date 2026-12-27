@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 59,
+    "total": 71,
     "technical": 47,
     "architecture": 12,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 15,
-      "B": 15,
-      "C": 15,
-      "D": 14
+      "A": 18,
+      "B": 18,
+      "C": 18,
+      "D": 17
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -1263,6 +1263,258 @@
       "answer_key": "D",
       "explanation": "A migration must preserve data integrity and trust boundaries, coordinate agent connectivity, and explicitly retire the old environment.",
       "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000060-f20c-4a01-9a01-000000000060",
+      "prompt": "A bank deploys Flock across three subsidiaries. During a routine access review, an analyst discovers that a regional administrator can view another subsidiary’s endpoint details. What is the best immediate response?",
+      "options": [
+        "Treat it as a potential tenant-isolation incident: restrict the exposed access, preserve audit evidence, assess scope and correct server-side authorisation before restoring access",
+        "Ask the administrator to avoid clicking the other subsidiary’s records",
+        "Hide the affected records in the user interface and close the finding",
+        "Move all subsidiaries into one shared administrator group to simplify oversight"
+      ],
+      "answer_key": "A",
+      "explanation": "Cross-tenant visibility is a security boundary failure. Contain access, preserve evidence and remediate the underlying authorisation enforcement.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000061-f20c-4a01-9a01-000000000061",
+      "prompt": "A manufacturer’s customer-managed Flock service loses its connection to central licensing for several hours. Endpoints are still enforcing their last valid policy. What should the service owner do?",
+      "options": [
+        "Follow the documented bounded offline-entitlement policy, monitor expiry and communicate the degraded state without weakening endpoint trust",
+        "Extend all licence entitlements indefinitely to avoid customer concern",
+        "Disable endpoint enforcement until licensing reconnects",
+        "Allow endpoint agents to create their own replacement entitlements"
+      ],
+      "answer_key": "B",
+      "explanation": "The architecture should support bounded continuity while preventing indefinite offline entitlement and making the degraded state observable.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000062-f20c-4a01-9a01-000000000062",
+      "prompt": "A staged agent release causes a measurable increase in service crashes in one operating-system cohort, while other cohorts remain healthy. What should the release manager do?",
+      "options": [
+        "Disable crash reporting so the rollout dashboard returns to green",
+        "Stop promotion for the affected cohort, assess impact, use the approved rollback or mitigation and resume only after a validated fix",
+        "Continue deployment because most endpoints are healthy",
+        "Push the release to all remaining endpoints to make the fleet consistent"
+      ],
+      "answer_key": "C",
+      "explanation": "Cohort-specific regression requires a controlled halt and remediation; fleet-wide expansion would increase blast radius.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000063-f20c-4a01-9a01-000000000063",
+      "prompt": "A regulated customer asks Vorqara support to investigate an endpoint incident, but the customer’s policy prohibits raw endpoint telemetry from leaving its environment. What is the best response?",
+      "options": [
+        "Grant permanent tenant-owner access to support engineers",
+        "Ask the customer to disable its data-residency controls",
+        "Use customer-approved, minimised and redacted diagnostic evidence, with explicit time-bound access and audit where required",
+        "Copy the complete telemetry database to the support team’s shared drive"
+      ],
+      "answer_key": "D",
+      "explanation": "Support should operate within the customer’s data boundary and obtain explicit approval for any narrowly scoped access.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000064-f20c-4a01-9a01-000000000064",
+      "prompt": "A critical server group is excluded from a newly published policy because of a scope expression error. The dashboard reports a 99% successful rollout. What should the operations lead conclude?",
+      "options": [
+        "The rollout is not complete for the intended scope; reconcile target membership and verify critical assets before declaring success",
+        "The rollout is successful because the percentage exceeds 95%",
+        "The excluded servers should be marked compliant based on the global policy",
+        "Delete the excluded group from inventory"
+      ],
+      "answer_key": "A",
+      "explanation": "Aggregate success percentages can conceal critical omissions. Validate intended scope and critical-asset coverage before closing the change.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000065-f20c-4a01-9a01-000000000065",
+      "prompt": "A customer reports that an endpoint is still shown as isolated after its network connection was restored. The endpoint’s acknowledgement has not reached the management plane. What is the safest status?",
+      "options": [
+        "Show the action state as unconfirmed or stale until an authenticated endpoint acknowledgement verifies the current state",
+        "Mark isolation removed because connectivity returned",
+        "Assume the endpoint ignored the isolation command and is compromised",
+        "Automatically issue repeated isolation and release commands"
+      ],
+      "answer_key": "B",
+      "explanation": "Network recovery alone does not prove the control state. Distinguish requested, applied and confirmed states using authenticated evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000066-f20c-4a01-9a01-000000000066",
+      "prompt": "A partner MSP manages Flock for several customers. An MSP technician accidentally exports an inventory report with records from two customer tenants. What should the MSP do first?",
+      "options": [
+        "Send the file to all affected customers without investigating",
+        "Contain further access and distribution, preserve evidence, notify the appropriate customer/security contacts under the incident process and investigate the tenant-scoping failure",
+        "Delete the export and avoid reporting the incident",
+        "Disable audit logging until the issue is resolved"
+      ],
+      "answer_key": "C",
+      "explanation": "A possible cross-customer disclosure requires containment, evidence preservation and timely incident handling, followed by root-cause remediation.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000067-f20c-4a01-9a01-000000000067",
+      "prompt": "An enterprise’s SIEM creates duplicate incident tickets when Flock retries event delivery after a network interruption. What should the integration owner change?",
+      "options": [
+        "Give the SIEM administrator full Flock tenant privileges",
+        "Change event names on every retry",
+        "Use stable event identifiers and idempotent downstream processing, with delivery acknowledgements and retry monitoring",
+        "Disable all retries and accept permanent event loss"
+      ],
+      "answer_key": "D",
+      "explanation": "Idempotent processing prevents retries from generating duplicate cases while preserving reliable delivery and observability.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000068-f20c-4a01-9a01-000000000068",
+      "prompt": "A customer asks to retain all process telemetry forever after an incident because it may be useful in a future investigation. What is the best governance response?",
+      "options": [
+        "Set a documented retention period based on the incident purpose, legal obligations and customer policy, then review extensions through an authorised process",
+        "Retain everything permanently because security data is always valuable",
+        "Copy the telemetry to unmanaged storage before scheduled deletion",
+        "Allow every administrator to download and retain local copies"
+      ],
+      "answer_key": "A",
+      "explanation": "Retention should be justified, bounded and access-controlled; exceptional extensions need documented authority and review.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000069-f20c-4a01-9a01-000000000069",
+      "prompt": "During a tenant migration, a batch of endpoints appears in both the old and new environments and both consoles can issue actions. What should the migration lead do?",
+      "options": [
+        "Pause the affected migration cohort, verify ownership and identity re-binding, revoke old authority in a controlled sequence and reconcile audit records",
+        "Leave both management paths active until the next annual review",
+        "Delete the duplicate records from whichever console is less convenient",
+        "Allow both environments to issue commands so neither loses visibility"
+      ],
+      "answer_key": "B",
+      "explanation": "Dual active control can create conflicting authority. Resolve ownership and trust deliberately, preserving evidence and preventing simultaneous unauthorised actions.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000070-f20c-4a01-9a01-000000000070",
+      "prompt": "A customer’s security team requests immediate isolation of a production endpoint, but the customer’s configured policy requires approval from an incident commander. The incident commander is reachable. What should the analyst do?",
+      "options": [
+        "Give the analyst permanent approval authority",
+        "Obtain the required approval, record the decision and execute the supported isolation action, then verify its result",
+        "Ignore the approval rule because the alert is high severity",
+        "Ask the endpoint user to approve the action on behalf of the incident commander"
+      ],
+      "answer_key": "C",
+      "explanation": "Follow the customer’s approval policy, record the authorisation and verify the control outcome after execution.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Professional scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000071-f20c-4a01-9a01-000000000071",
+      "prompt": "A regional administrator reports that policy changes are visible in the console but not reaching endpoints in one site. Other sites are unaffected. Which investigation is most appropriate?",
+      "options": [
+        "Disable policy version checks globally",
+        "Give the regional administrator global superuser access",
+        "Compare site-specific network paths, service reachability, policy delivery acknowledgements and agent logs while preserving tenant and role boundaries",
+        "Recreate every endpoint record in the organisation"
+      ],
+      "answer_key": "D",
+      "explanation": "A site-scoped fault should be investigated through the affected network and delivery path, not by weakening access or changing unrelated tenants.",
+      "domain": "scenario",
       "difficulty": "professional",
       "review_status": "draft",
       "technical_review_status": "passed",
