@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 108,
+    "total": 120,
     "technical": 60,
-    "architecture": 48,
+    "architecture": 60,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 27,
-      "B": 27,
-      "C": 27,
-      "D": 27
+      "A": 30,
+      "B": 30,
+      "C": 30,
+      "D": 30
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2291,6 +2291,258 @@
       ],
       "answer_key": "D",
       "explanation": "Continuous governance combines risk-based reviews with lifecycle events and ongoing detection of access drift.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-109",
+      "prompt": "A regulated enterprise wants central identity analytics but prohibits raw identity records from leaving its region. What is the most suitable architecture?",
+      "options": [
+        "Regional processing with approved minimised aggregates and governed cross-region metrics, keeping raw identity records within the required boundary",
+        "Replicate all identity tables globally and hide fields in dashboards",
+        "Allow global analysts to query regional databases directly",
+        "Disable identity analytics"
+      ],
+      "answer_key": "A",
+      "explanation": "Regional processing and minimised aggregation can support global oversight while respecting raw-data residency.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-110",
+      "prompt": "A customer requires the identity platform to support customer-managed encryption keys. Which additional lifecycle capabilities are necessary?",
+      "options": [
+        "Only a field to enter the key name",
+        "Key custody and authorization, rotation, revocation, recovery, audit and tested service behaviour when key operations are unavailable",
+        "A shared key copied into every connector",
+        "A manual note that the customer owns the key"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer-managed keys require operational and cryptographic lifecycle controls, not merely key configuration.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-111",
+      "prompt": "An enterprise wants to ensure that no single administrator can both alter identity policy and erase evidence of the change. What architecture should be implemented?",
+      "options": [
+        "One global administrator account",
+        "Separate UI pages for policy and audit",
+        "Separation of administrative and audit authorities, protected evidence storage and independently attributable change approval",
+        "A weekly email of policy changes"
+      ],
+      "answer_key": "C",
+      "explanation": "Independent authority and protected audit records reduce the ability to alter both control and evidence.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-112",
+      "prompt": "A customer needs to migrate a large number of application integrations to a new connector framework. What is the safest rollout design?",
+      "options": [
+        "Replace all connectors in one maintenance window without comparison",
+        "Delete existing integration credentials before testing",
+        "Allow the new framework to provision duplicate accounts",
+        "Run parallel validation, compare lifecycle outcomes, use application cohorts, maintain rollback and retire old connectors only after verified parity"
+      ],
+      "answer_key": "D",
+      "explanation": "Parallel validation and staged cutover reduce the risk of provisioning gaps or duplicate accounts.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-113",
+      "prompt": "An organisation wants to support separate policy for privileged and standard user sessions. What should the identity architecture provide?",
+      "options": [
+        "Policy context that distinguishes identity assurance, role sensitivity, session risk and resource/action sensitivity",
+        "A single session policy that never expires",
+        "A separate shared account for privileged users",
+        "A policy based only on the user's department"
+      ],
+      "answer_key": "A",
+      "explanation": "Session assurance should reflect the sensitivity of the identity, resource and action.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-114",
+      "prompt": "A customer needs to prove that a terminated user no longer has access through any connected system. What should the architecture produce?",
+      "options": [
+        "A central account-disabled flag only",
+        "An end-to-end revocation report covering source event, target deprovisioning, group/direct grants, active sessions/tokens and unresolved exceptions",
+        "A list of applications in the portal",
+        "An email from the user's manager"
+      ],
+      "answer_key": "B",
+      "explanation": "A defensible proof must cover all access paths and show verified outcomes or explicit exceptions.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-115",
+      "prompt": "A company wants to integrate a third-party identity governance platform with Entry. What is the safest integration model?",
+      "options": [
+        "Give the third party unrestricted database access",
+        "Allow it to change roles through browser automation with a shared password",
+        "Use authenticated, scoped APIs and versioned data contracts, preserve Entry authorization, audit external actions and define conflict/reconciliation rules",
+        "Allow the third party to bypass all approval workflows"
+      ],
+      "answer_key": "C",
+      "explanation": "A governed API integration preserves authorization boundaries and creates traceable ownership of external changes.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-116",
+      "prompt": "A customer wants to support high availability without allowing conflicting identity writes during a network partition. What should the platform use?",
+      "options": [
+        "Allow all regions to write independently and merge later",
+        "Use local timestamps to select the latest identity",
+        "Disable identity updates permanently",
+        "A clear write authority or consensus-backed coordination with fencing and reconciliation for failover"
+      ],
+      "answer_key": "D",
+      "explanation": "Identity writes need authoritative consistency semantics to avoid divergent identity and entitlement state.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-117",
+      "prompt": "An enterprise needs to separate customer-managed identity data from vendor service telemetry. Which architecture best supports this?",
+      "options": [
+        "Separate data planes and access roles, minimise operational telemetry and define explicit purpose, retention and customer control for each data class",
+        "Store all information in one unrestricted analytics database",
+        "Give all product engineers access to all customer identity records",
+        "Disable service monitoring"
+      ],
+      "answer_key": "A",
+      "explanation": "Data separation and purpose limitation prevent operational telemetry from becoming a broad customer data access path.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-118",
+      "prompt": "A customer requires that access review decisions are linked to the exact entitlement state reviewed. What should Entry retain?",
+      "options": [
+        "Only the reviewer name",
+        "A snapshot or versioned reference to effective entitlements, review scope, policy context, decision, reviewer authority and remediation result",
+        "Only a timestamp when the review page opened",
+        "A copy of the user's profile photo"
+      ],
+      "answer_key": "B",
+      "explanation": "A review must be reproducible against the entitlement state and scope that the reviewer actually evaluated.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-119",
+      "prompt": "An enterprise wants to recover one compromised integration without rotating every application credential. What architecture helps?",
+      "options": [
+        "One shared credential for all integrations",
+        "A single global service account",
+        "Per-integration credential isolation, scoped secrets and independent rotation/revocation with dependency mapping",
+        "Store all connector credentials in the same configuration file"
+      ],
+      "answer_key": "C",
+      "explanation": "Isolated integration credentials enable targeted containment and reduce systemic credential blast radius.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-120",
+      "prompt": "A customer wants a formal identity platform exit plan to avoid lock-in. What should the architecture support?",
+      "options": [
+        "Export only user display names",
+        "A proprietary export that requires vendor support to decode",
+        "Retain all identity data indefinitely with no deletion path",
+        "Portable identity and entitlement exports, mapping lineage, audit evidence, key/credential transition and verified decommissioning"
+      ],
+      "answer_key": "D",
+      "explanation": "A complete exit path includes data, identity mappings, evidence, cryptographic transition and deletion assurance.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
