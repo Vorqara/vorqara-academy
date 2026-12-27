@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 36,
-    "technical": 36,
+    "total": 48,
+    "technical": 48,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 9,
-      "B": 9,
-      "C": 9,
-      "D": 9
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -779,6 +779,258 @@
       ],
       "answer_key": "D",
       "explanation": "Case closure should reflect evidence completeness and accountable acceptance of any gaps.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-037",
+      "prompt": "A customer wants to detect credential theft where an attacker steals a token from a legitimate workload and reuses it from another environment. What should Beacon analyse?",
+      "options": [
+        "Token issuer/subject, workload attestation, source network and runtime, token audience and lifetime, role assumptions and resource activity",
+        "Only the token's display name",
+        "The workload's CPU usage",
+        "The user's office location"
+      ],
+      "answer_key": "A",
+      "explanation": "Token reuse detection requires comparing the identity and context in which the token was issued and used.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-038",
+      "prompt": "A detection rule relies on event arrival time, but some sources buffer logs for hours. What is the best correction?",
+      "options": [
+        "Increase all alert severities",
+        "Use event-time semantics with source clock quality and allowed lateness, and expose ingestion delay in detections",
+        "Discard delayed events",
+        "Use analyst local time"
+      ],
+      "answer_key": "B",
+      "explanation": "Arrival time can distort sequence; event time and lateness handling are essential for reliable correlation.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-039",
+      "prompt": "A customer wants to identify malicious activity hidden within approved administrative sessions. What should Beacon correlate?",
+      "options": [
+        "Only successful login events",
+        "Only endpoint malware detections",
+        "Session identity, approved change scope, commands/API actions, target context, data access and deviations from expected behaviour",
+        "The administrator's job title"
+      ],
+      "answer_key": "C",
+      "explanation": "Approved sessions can be abused; actual actions should be compared with the approved scope.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-040",
+      "prompt": "A customer requires that threat intelligence cannot directly trigger high-impact automated response. What architecture is best?",
+      "options": [
+        "Allow any feed to execute playbooks",
+        "Give the feed provider an API key",
+        "Use an unreviewed webhook",
+        "Treat intelligence as enrichment evidence and require policy evaluation and appropriate human approval before consequential response"
+      ],
+      "answer_key": "D",
+      "explanation": "Threat intelligence should inform decisions, not directly exercise privileged response authority.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-041",
+      "prompt": "A customer wants to detect suspicious access across multiple cloud accounts where identities are federated. What is required?",
+      "options": [
+        "Cross-account subject and issuer mapping, role-assumption lineage, workload context and resource-level event correlation",
+        "Only account display names",
+        "A shared cloud administrator account",
+        "A static IP allowlist"
+      ],
+      "answer_key": "A",
+      "explanation": "Federated access requires tracing the identity across issuer, subject and assumed roles.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-042",
+      "prompt": "A customer reports that a parser update changed the meaning of a normalized event field used by several detection rules. What should Beacon operations do?",
+      "options": [
+        "Deploy the parser silently",
+        "Version the schema and parser, assess dependent rules, replay retained raw events and validate historical and current detection coverage",
+        "Delete affected alerts",
+        "Disable all rules"
+      ],
+      "answer_key": "B",
+      "explanation": "Schema changes can alter detection semantics and require dependency analysis and reprocessing.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-043",
+      "prompt": "A SOC wants to reduce alert fatigue without losing visibility into privileged service identities. What is the strongest strategy?",
+      "options": [
+        "Suppress all service account events",
+        "Lower every service-account alert to informational",
+        "Establish identity-specific baselines and narrow expected-behaviour rules, alerting on deviations and sensitive actions",
+        "Exclude service identities from cases"
+      ],
+      "answer_key": "C",
+      "explanation": "Privileged service accounts should remain visible with context-aware detections.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-044",
+      "prompt": "A customer needs to detect whether a cloud administrator disabled a security control and then created a new credential. What should be correlated?",
+      "options": [
+        "Only the new credential event",
+        "Only the control change",
+        "The administrator's profile",
+        "Actor identity, control-plane changes, audit configuration, credential creation and subsequent use with time and source context"
+      ],
+      "answer_key": "D",
+      "explanation": "The sequence may indicate defence evasion and persistence and should be investigated as a connected chain.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-045",
+      "prompt": "A customer wants to identify whether a suspicious executable was delivered through email, browser download or remote administration. What evidence should Beacon correlate?",
+      "options": [
+        "Email gateway, browser/download telemetry, file creation, process lineage, remote session and network events",
+        "Only the file hash",
+        "Only the endpoint name",
+        "The user's department"
+      ],
+      "answer_key": "A",
+      "explanation": "Delivery path and execution context help reconstruct how a file reached and ran on a host.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-046",
+      "prompt": "A threat-intelligence feed reports a new malicious domain but the source confidence is low. What should Beacon do?",
+      "options": [
+        "Block all domains from the same provider",
+        "Preserve confidence and provenance, correlate with local telemetry and use risk-based enrichment or alerting rather than treating it as confirmed",
+        "Delete the feed",
+        "Mark every matching event critical"
+      ],
+      "answer_key": "B",
+      "explanation": "Low-confidence intelligence should be contextualised rather than treated as a confirmed threat.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-047",
+      "prompt": "A customer wants to detect when an endpoint agent is disabled during suspicious activity. What is the strongest signal set?",
+      "options": [
+        "Only the agent's last heartbeat",
+        "Only a user login",
+        "Agent service/configuration changes, actor and process lineage, host telemetry gaps and related network/identity events",
+        "The endpoint's warranty"
+      ],
+      "answer_key": "C",
+      "explanation": "Agent tampering is best detected by correlating configuration change with actor and subsequent visibility loss.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-048",
+      "prompt": "A customer wants to verify that all alerts generated during a collector outage were recovered. What should Beacon reconcile?",
+      "options": [
+        "Only the current alert count",
+        "Only the collector's status",
+        "The case queue",
+        "Source event sequence, collector checkpoints, buffered records, replay acknowledgements, parser coverage and detection execution state"
+      ],
+      "answer_key": "D",
+      "explanation": "Complete recovery requires reconciling every stage from source to detection.",
       "domain": "technical",
       "difficulty": "professional",
       "review_status": "draft",
