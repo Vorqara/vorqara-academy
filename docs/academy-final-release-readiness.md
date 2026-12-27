@@ -109,3 +109,12 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - The database RPC is SECURITY DEFINER with a fixed empty search path, checks the authenticated user, and does not accept a client-supplied user ID. Execute permission is granted to authenticated users only.
 - Updated the learner-facing lab page with a reflection form and explicit messaging that submissions await instructor review. No automated grading, executable sandbox or practical-skill badge is claimed.
 - Instructor review, feedback, score assignment and learner resubmission remain to be built.
+
+
+## Update — 28 December 2026 (foundation pathways confirmed optional)
+
+- Product-course foundation mappings are advisory recommendations only. All 36 course-to-foundation mappings have `is_required=false` in the live Academy database.
+- Foundation path records remain `readiness_required=false`.
+- Readiness assessments help learners identify strengths and receive suggested review content. No score or foundation completion may block course enrolment, lesson access, course assessments, professional certification eligibility or checkout.
+- Learner-facing Foundations page now describes the pathways as optional and removes wording that implied a learner must complete them before progressing.
+- The foundation-readiness API explicitly returns recommendations only and states that foundation learning never gates access.
