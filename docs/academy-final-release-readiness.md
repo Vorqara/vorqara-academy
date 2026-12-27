@@ -60,3 +60,24 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - Create/configure Paystack and implement server-verified payment callbacks, idempotency, payment reconciliation, refund/failed-payment handling and learner-bound certification entitlements.
 - Implement a live FX quote provider, quote timestamp/expiry, rounding and documented spread before enabling NGN checkout.
 - Keep payment and email secrets server-side and out of source control.
+
+
+## Update — 27 December 2026 (learner catalogue expansion)
+
+- Six product-aligned practical simulation exercises have been published in Supabase and exposed through `/labs` and `/api/academy/labs`. The catalogue clearly labels them as synthetic guided simulations; it does not imply live infrastructure, automated grading, learner submission workflows, or sandbox provisioning.
+- Three foundation pathways have been published and exposed through `/foundations` and `/api/academy/foundations`. Automated placement, exemption and remedial assessment are not enabled; foundation pathways are therefore optional and do not block course enrolment.
+- Practical lab read access is explicitly limited by RLS to published rows for anon/authenticated roles.
+- Course catalogue navigation now links to practical labs and foundation pathways.
+
+## Remaining release blockers (unchanged)
+
+- Professional certification banks are not ready for publication. The 18 programmes still require at least 200 reviewed/approved questions each; currently only Flock Associate has 51 unapproved questions and the other 17 programmes have none. No professional certification exam is published. These must not be represented as complete or exposed for purchase.
+- Instructor Centre/Learning Studio and instructor recording/upload workflows are not implemented end-to-end.
+- Academy Live event scheduling, registration, meeting access and replay workflows are not implemented end-to-end.
+- Foundation readiness tests, scoring, exemption decisions and remedial routing are not implemented.
+- Partner/MSP/Corporate portal workflows require full end-to-end verification, including tenant separation, vouchers, reporting and admin permissions.
+- Lab learner submissions, instructor assessment and isolated executable sandbox provisioning are not implemented.
+- Email delivery and Paystack/FX checkout remain intentionally deferred to next week.
+- Latest code changes must pass CI/build and preview smoke tests before merge and production deployment.
+
+**Release decision: NO-GO for a claim of complete Academy functionality until these gates are closed or explicitly excluded from the launch scope with clear product messaging.**
