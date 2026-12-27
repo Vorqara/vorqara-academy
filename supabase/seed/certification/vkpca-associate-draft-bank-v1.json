@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 144,
+    "total": 148,
     "technical": 60,
     "architecture": 60,
-    "scenario": 24,
+    "scenario": 28,
     "answer_key_distribution": {
-      "A": 36,
-      "B": 36,
-      "C": 36,
-      "D": 36
+      "A": 37,
+      "B": 37,
+      "C": 37,
+      "D": 37
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3047,6 +3047,90 @@
       ],
       "answer_key": "D",
       "explanation": "Documentation controls do not compensate for unmanaged shared credentials; change the access pattern and rotate the secret.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-145",
+      "prompt": "A contractor's account is disabled, but an API token issued during the contract remains valid. What should the access team do?",
+      "options": [
+        "Revoke the token and related delegated grants, verify downstream invalidation and review token use since contract end",
+        "Wait for the token to expire naturally",
+        "Change the contractor's display name",
+        "Delete the contractor's profile photo"
+      ],
+      "answer_key": "A",
+      "explanation": "Non-interactive tokens must be included in offboarding and should not outlive the user's authority.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-146",
+      "prompt": "A Keybox connector begins failing after the target system enforces a new MFA requirement. What should operations do?",
+      "options": [
+        "Disable MFA on the target",
+        "Review supported integration and authentication methods, update the connector design and test a least-privilege supported path",
+        "Share a human administrator's MFA code with the connector",
+        "Mark every rotation as successful"
+      ],
+      "answer_key": "B",
+      "explanation": "Connector authentication must adapt to target security requirements without bypassing them or misreporting outcomes.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-147",
+      "prompt": "An approver receives a request for access to a sensitive server but cannot identify the requester’s business sponsor. What is the right decision?",
+      "options": [
+        "Approve because the server is important",
+        "Grant access for one day without explanation",
+        "Return or deny the request until a sponsor and business purpose are established",
+        "Share the server password with the requester's manager"
+      ],
+      "answer_key": "C",
+      "explanation": "Sensitive access requires accountable sponsorship and a clear purpose before approval.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-148",
+      "prompt": "A privileged account is used from an unexpected location at an unusual time. What should the analyst review?",
+      "options": [
+        "Only the user's last password change",
+        "The target's screen resolution",
+        "Whether the account name is short",
+        "Request context, identity and device signals, approval, session evidence and target-side activity to determine whether the access was legitimate"
+      ],
+      "answer_key": "D",
+      "explanation": "Contextual anomalies require investigation across the access chain rather than a single attribute.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
