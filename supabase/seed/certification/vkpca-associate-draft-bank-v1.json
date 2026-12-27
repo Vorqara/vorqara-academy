@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "programme": {
+    "id": "cc87f19f-a5a7-4919-a802-5403413ba99f",
+    "code": "VKPCA",
+    "product": "Vorqara Keybox",
+    "level": "associate"
+  },
+  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "blueprint": {
+    "required_total": 200,
+    "required_domains": {
+      "technical": 60,
+      "architecture": 60,
+      "scenario": 80
+    },
+    "sitting_questions": 100,
+    "duration_minutes": 80,
+    "pass_mark": 80,
+    "validity_days": 730
+  },
+  "counts": {
+    "total": 12,
+    "technical": 12,
+    "architecture": 0,
+    "scenario": 0,
+    "answer_key_distribution": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3
+    }
+  },
+  "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
+  "questions": [
+    {
+      "id": "vkpca-assoc-001",
+      "prompt": "A database administrator needs temporary access to a production database to investigate an outage. Which Keybox workflow is most appropriate?",
+      "options": [
+        "Request a named, time-bound privileged session with approval, scoped target access and an auditable record",
+        "Share the database administrator password in a team chat",
+        "Create a permanent account for the incident",
+        "Allow direct access from any workstation"
+      ],
+      "answer_key": "A",
+      "explanation": "A controlled request and session workflow limits duration and scope while preserving attribution and audit evidence.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-002",
+      "prompt": "Why should privileged credentials be stored in a managed vault rather than a shared spreadsheet?",
+      "options": [
+        "Spreadsheets provide stronger rotation by default",
+        "A vault can enforce access controls, protected storage, retrieval policies, rotation workflows and audit trails",
+        "A spreadsheet is difficult to search",
+        "A vault removes the need for identity verification"
+      ],
+      "answer_key": "B",
+      "explanation": "A managed vault centralises secret protection and governance capabilities that a shared document cannot reliably enforce.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-003",
+      "prompt": "A privileged account password has been checked out by an engineer and is now due for rotation. What should happen?",
+      "options": [
+        "Keep the same password until the engineer leaves",
+        "Send the password to the manager for safekeeping",
+        "Rotate it through the approved credential lifecycle and verify the target account accepted the new secret",
+        "Disable audit logging before rotation"
+      ],
+      "answer_key": "C",
+      "explanation": "Rotation should be performed through a controlled workflow and verified against the target system.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-004",
+      "prompt": "A service account is used by a business-critical application. Which governance approach is best?",
+      "options": [
+        "Let all developers know the password",
+        "Use a generic shared administrator login",
+        "Rotate the password manually whenever someone remembers",
+        "Assign an accountable owner, document dependencies, restrict retrieval, automate rotation where supported and monitor usage"
+      ],
+      "answer_key": "D",
+      "explanation": "Service accounts need ownership and dependency-aware lifecycle controls to avoid unmanaged standing privilege.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-005",
+      "prompt": "An administrator wants to retrieve a privileged password but has no approved business reason. What should Keybox do?",
+      "options": [
+        "Deny retrieval unless the request satisfies the configured policy and approval requirements",
+        "Allow retrieval because the user is an administrator",
+        "Reveal the password but create an audit alert",
+        "Allow retrieval if the user promises to return it"
+      ],
+      "answer_key": "A",
+      "explanation": "Privileged access should be governed by policy and business justification, not by broad role status alone.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-006",
+      "prompt": "A contractor needs access to a server for a two-hour maintenance window. Which control best reduces risk?",
+      "options": [
+        "Create a permanent local administrator account",
+        "Grant a time-limited, target-scoped session with approval and automatic expiry",
+        "Give the contractor the organisation's shared root password",
+        "Disable session recording for convenience"
+      ],
+      "answer_key": "B",
+      "explanation": "Time-bound and target-scoped access reduces standing privilege and improves accountability.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-007",
+      "prompt": "What is the primary security benefit of session recording for privileged access?",
+      "options": [
+        "It guarantees that no malicious action can occur",
+        "It replaces the need for access approvals",
+        "It provides evidence for review and investigation of privileged activity, subject to privacy and retention controls",
+        "It automatically remediates every command"
+      ],
+      "answer_key": "C",
+      "explanation": "Recording supports accountability and investigation but does not itself prevent misuse.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-008",
+      "prompt": "A credential rotation job fails because the target system is unreachable. What is the safest response?",
+      "options": [
+        "Mark rotation successful to clear the queue",
+        "Delete the credential record",
+        "Share the previous password with the requester",
+        "Record the failure, alert the owner, preserve safe access state and retry under controlled policy without falsely reporting success"
+      ],
+      "answer_key": "D",
+      "explanation": "Failed rotation must remain visible and should not be misrepresented as completed.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-009",
+      "prompt": "A privileged user leaves the organisation. Which Keybox action is essential?",
+      "options": [
+        "Revoke the user's Keybox access and active sessions, review credentials they could retrieve and rotate exposed secrets as required",
+        "Only remove the user's email account",
+        "Keep the user's access until the next quarterly review",
+        "Delete session records"
+      ],
+      "answer_key": "A",
+      "explanation": "Leaver handling must terminate active authority and assess whether privileged secrets were exposed.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-010",
+      "prompt": "A team wants to reduce direct SSH key distribution to administrators. Which Keybox capability addresses this need?",
+      "options": [
+        "A public file-sharing link",
+        "Brokered privileged sessions or controlled key retrieval with identity, policy and audit enforcement",
+        "A shared SSH private key stored in source control",
+        "A permanent firewall exception"
+      ],
+      "answer_key": "B",
+      "explanation": "Brokered access reduces uncontrolled copies of private keys and centralises session governance.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-011",
+      "prompt": "An auditor asks who accessed a privileged database account last month. What information should Keybox retain?",
+      "options": [
+        "Only the account's current password",
+        "Only the server hostname",
+        "Attributable access requests, approvals, retrieval/session events, timestamps, target identity and outcome, subject to retention policy",
+        "A manually maintained list of administrators"
+      ],
+      "answer_key": "C",
+      "explanation": "An audit trail must connect the human identity, approval, privileged target and activity lifecycle.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-012",
+      "prompt": "A privileged password is accidentally pasted into a support ticket. What should the security team do?",
+      "options": [
+        "Delete the ticket and assume the secret is safe",
+        "Ask the user to edit the message without rotating the secret",
+        "Ignore it if the ticket is internal",
+        "Treat the credential as exposed, restrict ticket visibility, rotate or revoke the secret and preserve incident evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Once a secret is disclosed in an uncontrolled channel, it should be considered compromised and remediated.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    }
+  ]
+}
