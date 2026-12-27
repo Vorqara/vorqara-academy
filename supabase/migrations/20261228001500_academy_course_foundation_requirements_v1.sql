@@ -1,7 +1,7 @@
 create table if not exists public.academy_course_foundation_requirements (
   course_id uuid not null references public.courses(id) on delete cascade,
   foundation_path_id uuid not null references public.academy_foundation_paths(id) on delete restrict,
-  is_required boolean not null default true,
+  is_required boolean not null default false,
   sequence_order integer not null default 1 check (sequence_order between 1 and 10),
   created_at timestamptz not null default now(),
   primary key (course_id, foundation_path_id)
@@ -17,7 +17,7 @@ using (false) with check (false);
 
 insert into public.academy_course_foundation_requirements
   (course_id, foundation_path_id, is_required, sequence_order)
-select c.id, f.id, true,
+select c.id, f.id, false,
   case
     when f.slug = 'cybersecurity-foundations' then 1
     when f.slug = 'networking-infrastructure-foundations' then 2
