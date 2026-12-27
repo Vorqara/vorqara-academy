@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 48,
-    "technical": 48,
+    "total": 60,
+    "technical": 60,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 12,
-      "B": 12,
-      "C": 12,
-      "D": 12
+      "A": 15,
+      "B": 15,
+      "C": 15,
+      "D": 15
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1031,6 +1031,258 @@
       ],
       "answer_key": "D",
       "explanation": "Worker compromise can expose registry access and supply-chain integrity; credential revocation and impact assessment are required.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-049",
+      "prompt": "A customer requires that vulnerability findings from source, container and IaC scans be correlated to a single production service. What is the key data requirement?",
+      "options": [
+        "Stable asset, component, source revision, build and deployment identifiers with ownership mapping across the software lifecycle",
+        "A shared finding title",
+        "A developer email address",
+        "A single severity label"
+      ],
+      "answer_key": "A",
+      "explanation": "Cross-stage correlation depends on stable technical identifiers linking findings to the actual service and deployed artifact.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-050",
+      "prompt": "A customer uses a proprietary package registry and wants Forge workers to access it without broad network access. What should be configured?",
+      "options": [
+        "A global registry administrator token and unrestricted egress",
+        "Scoped read-only registry identities, approved network routes, token rotation and per-project access audit",
+        "A shared password embedded in the worker image",
+        "Public access to the registry"
+      ],
+      "answer_key": "B",
+      "explanation": "Registry access should be narrowly scoped and isolated to the specific scanning workload.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-051",
+      "prompt": "A customer wants to ensure that no scan result is reported as clean when one required engine did not execute. What should Forge model?",
+      "options": [
+        "One boolean scan status",
+        "A green status if any engine succeeds",
+        "Per-engine completion and coverage states with explicit partial/failed semantics and policy handling for missing checks",
+        "A dashboard spinner"
+      ],
+      "answer_key": "C",
+      "explanation": "Scan completeness must be explicit; missing required analysis cannot be represented as a clean result.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-052",
+      "prompt": "A developer requests a permanent exception for an IaC rule because a cloud provider does not support the recommended setting. What should the reviewer require?",
+      "options": [
+        "A comment saying provider limitation",
+        "A copy of the cloud bill",
+        "A global suppression",
+        "Evidence of the provider limitation, affected resource scope, compensating controls, accountable approval, expiry/review and remediation alternative"
+      ],
+      "answer_key": "D",
+      "explanation": "Provider limitations need a bounded and evidence-backed risk decision, not an indefinite global suppression.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-053",
+      "prompt": "A customer wants to ensure build secrets are not exposed to untrusted pull-request code. What is the strongest CI design?",
+      "options": [
+        "Separate untrusted validation jobs from secret-bearing release jobs, use ephemeral least-privilege runners and require trusted review before privileged workflows",
+        "Expose deployment secrets to every pull request",
+        "Use one permanent runner with all secrets",
+        "Allow repository scripts to print environment variables"
+      ],
+      "answer_key": "A",
+      "explanation": "Untrusted code must not execute in a context that exposes privileged build or deployment secrets.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-054",
+      "prompt": "A vulnerability intelligence provider changes a package's affected version range. What should Forge do?",
+      "options": [
+        "Overwrite all prior finding data",
+        "Re-evaluate affected components and artifacts using versioned intelligence, preserve prior assessments and record the update provenance",
+        "Delete the package inventory",
+        "Close findings automatically"
+      ],
+      "answer_key": "B",
+      "explanation": "Intelligence changes should update risk while preserving historical evidence and explaining why findings changed.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-055",
+      "prompt": "A customer asks Forge to verify that a code fix is present in a binary deployed months ago. What is the correct approach?",
+      "options": [
+        "Assume the current main branch is deployed",
+        "Check only the repository's latest commit",
+        "Use deployment inventory and artifact provenance to identify the deployed digest, then analyse or rescan that exact artifact",
+        "Ask the developer"
+      ],
+      "answer_key": "C",
+      "explanation": "A source fix does not prove an old deployed binary contains the remediation; verify the exact artifact.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-056",
+      "prompt": "A scan rule is found to produce false negatives for a specific language construct. What should Forge engineering do?",
+      "options": [
+        "Disable all scanning for the language",
+        "Silently close affected findings",
+        "Change the rule title",
+        "Correct and version the rule, assess historical scans, notify affected customers and trigger re-analysis of impacted projects"
+      ],
+      "answer_key": "D",
+      "explanation": "A detection defect can invalidate prior assurance and requires transparent correction and retrospective impact assessment.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-057",
+      "prompt": "A customer wants to store scan evidence for seven years but source snippets only for 30 days. What should Forge support?",
+      "options": [
+        "Data-class-specific retention and deletion policies with separate storage, access controls and auditable disposition",
+        "One retention period for all data",
+        "Permanent retention of all source snippets",
+        "Manual deletion by developers"
+      ],
+      "answer_key": "A",
+      "explanation": "Different evidence classes have different business and privacy needs and should have independent lifecycle controls.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-058",
+      "prompt": "A Forge worker downloads a package but cannot verify its signature. What should happen?",
+      "options": [
+        "Proceed because the registry is private",
+        "Reject or quarantine the package according to policy, preserve evidence and alert on provenance/integrity failure",
+        "Disable package verification globally",
+        "Use the cached package without validation"
+      ],
+      "answer_key": "B",
+      "explanation": "Package integrity failures should not be silently bypassed; quarantine and investigate the source.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-059",
+      "prompt": "A customer wants to enforce a security baseline across projects but allow teams to add stricter rules. What is the best policy model?",
+      "options": [
+        "Independent policies with no hierarchy",
+        "A global baseline that teams can freely weaken",
+        "Versioned inherited policy with protected minimum requirements and team overlays that may strengthen but not silently weaken controls",
+        "One static rule file"
+      ],
+      "answer_key": "C",
+      "explanation": "Policy inheritance should preserve enterprise minimums while allowing stricter local controls.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfacp-prof-060",
+      "prompt": "A release is blocked by Forge, but the business requests an emergency deployment. What should happen?",
+      "options": [
+        "Let the developer bypass the gate without a record",
+        "Disable the policy globally",
+        "Delete the finding",
+        "Use an authorised emergency exception with independent risk approval, scope, compensating controls, expiry and post-release remediation tracking"
+      ],
+      "answer_key": "D",
+      "explanation": "Emergency release decisions require accountable risk acceptance and must not undermine the normal gate.",
       "domain": "technical",
       "difficulty": "professional",
       "review_status": "draft",
