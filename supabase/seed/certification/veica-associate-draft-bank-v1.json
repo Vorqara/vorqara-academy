@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 192,
+    "total": 200,
     "technical": 60,
     "architecture": 60,
-    "scenario": 72,
+    "scenario": 80,
     "answer_key_distribution": {
-      "A": 48,
-      "B": 48,
-      "C": 48,
-      "D": 48
+      "A": 50,
+      "B": 50,
+      "C": 50,
+      "D": 50
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -4055,6 +4055,174 @@
       ],
       "answer_key": "D",
       "explanation": "MFA approval can be manipulated through social engineering; the event should be investigated as potential account compromise.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-193",
+      "prompt": "A user's access was approved for a sensitive application, but the request contained no business justification. What should the access owner do?",
+      "options": [
+        "Request and document the missing business justification before provisioning, following the application's approval policy",
+        "Provision the access because approval was clicked",
+        "Grant the user all related application roles",
+        "Delete the request and ask the user to try again"
+      ],
+      "answer_key": "A",
+      "explanation": "Approval should be informed by a documented business need; a missing justification should be resolved before granting sensitive access.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-194",
+      "prompt": "An employee reports that a former colleague still appears in a shared application group. What should the application owner do?",
+      "options": [
+        "Assume the colleague cannot access anything because their corporate email is disabled",
+        "Verify the group membership and target account, remove stale access and confirm whether the lifecycle connector failed",
+        "Rename the group",
+        "Ask the former colleague to remove themselves"
+      ],
+      "answer_key": "B",
+      "explanation": "Group membership and target accounts must be checked directly; central email disablement does not prove the access is gone.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-195",
+      "prompt": "A contractor's engagement end date is extended by the project lead in an informal chat. What should the identity team require?",
+      "options": [
+        "No confirmation because project leads can always extend access",
+        "A new identity record",
+        "Authoritative sponsor or contract-owner confirmation through the approved process before changing the account expiry",
+        "The contractor's personal approval"
+      ],
+      "answer_key": "C",
+      "explanation": "Lifecycle changes should be supported by an accountable authoritative source rather than informal messages.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-196",
+      "prompt": "A user reports an unexpected sign-in approval request and has already denied it. What should the support team record?",
+      "options": [
+        "Only that the user called the help desk",
+        "A note that MFA is inconvenient",
+        "The user's current password",
+        "The time and context of the prompt, user response, related sign-in signals, investigation and any protective action taken"
+      ],
+      "answer_key": "D",
+      "explanation": "Recording context supports investigation and demonstrates how the potential authentication event was handled.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-197",
+      "prompt": "A department asks to keep a shared account for a departing employee's duties. What should the identity owner recommend?",
+      "options": [
+        "Replace shared use with named identities and approved delegation, then retire the former employee's account and review dependent resources",
+        "Keep the shared account but rotate the password annually",
+        "Allow all department members to use the former employee's credentials",
+        "Disable audit logging for the shared account"
+      ],
+      "answer_key": "A",
+      "explanation": "Named access and delegation preserve accountability and avoid retaining a departed person's identity.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-198",
+      "prompt": "An application connector is repeatedly failing to remove accounts after leaver events. What should the identity operations team do?",
+      "options": [
+        "Disable all leaver workflows",
+        "Contain the affected access risk, investigate connector permissions and errors, process outstanding removals and verify target account closure",
+        "Ignore the connector errors if users cannot sign in to the portal",
+        "Delete all application mappings"
+      ],
+      "answer_key": "B",
+      "explanation": "A recurring deprovisioning defect requires both immediate access remediation and correction of the integration.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-199",
+      "prompt": "A user requests access to an application that is not approved for their subsidiary. What should happen?",
+      "options": [
+        "Grant access because the user has a corporate account",
+        "Change the user's subsidiary attribute to match the application",
+        "Reject or route the request for a formal exception and verify the business and data-residency implications",
+        "Create a personal application account"
+      ],
+      "answer_key": "C",
+      "explanation": "Organisational boundaries and application eligibility must be respected; exceptions require explicit review.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-200",
+      "prompt": "A manager wants to approve access for an employee but is also the person who requested the same access on the employee's behalf. What is the appropriate workflow?",
+      "options": [
+        "Allow self-approval if the manager is senior",
+        "Approve automatically after a delay",
+        "Record the approval after provisioning",
+        "Detect the requester/approver conflict and route the decision to another authorised approver"
+      ],
+      "answer_key": "D",
+      "explanation": "Workflow controls should prevent conflicting roles from approving their own requests.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
