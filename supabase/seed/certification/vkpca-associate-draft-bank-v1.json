@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 148,
+    "total": 156,
     "technical": 60,
     "architecture": 60,
-    "scenario": 28,
+    "scenario": 36,
     "answer_key_distribution": {
-      "A": 37,
-      "B": 37,
-      "C": 37,
-      "D": 37
+      "A": 39,
+      "B": 39,
+      "C": 39,
+      "D": 39
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3131,6 +3131,174 @@
       ],
       "answer_key": "D",
       "explanation": "Contextual anomalies require investigation across the access chain rather than a single attribute.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-149",
+      "prompt": "A privileged account is found in an infrastructure template committed to source control. The template is private, but several developers can read it. What should happen?",
+      "options": [
+        "Treat the credential as exposed, rotate or revoke it, remove secret material from the template and adopt managed secret injection",
+        "Keep it because the repository is private",
+        "Rename the variable without rotating the credential",
+        "Ask developers not to copy the template"
+      ],
+      "answer_key": "A",
+      "explanation": "Private repositories still expose secrets to every reader and preserve history; rotate and remove the secret from the delivery path.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-150",
+      "prompt": "A database maintenance session was approved for 30 minutes, but the task needs another hour. What should the engineer do?",
+      "options": [
+        "Continue because the initial approval covers the whole change",
+        "Request an extension with updated justification and approval before the original authority expires",
+        "Use another administrator's credentials",
+        "Disable the session timeout"
+      ],
+      "answer_key": "B",
+      "explanation": "Extensions should be explicitly approved and recorded rather than silently exceeding the authorised window.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-151",
+      "prompt": "An application continues authenticating with an old secret after Keybox reports rotation complete. What should the owner investigate?",
+      "options": [
+        "Only the user's browser cache",
+        "The vault's display theme",
+        "Whether the application received and adopted the new secret and whether the old credential remains valid on the target",
+        "Whether the administrator has a new role"
+      ],
+      "answer_key": "C",
+      "explanation": "Rotation must propagate to consumers and invalidate the old secret; vault status alone is insufficient.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-152",
+      "prompt": "A security incident requires immediate access to a critical server, but the normal approver is unavailable. Which option is appropriate?",
+      "options": [
+        "Share an administrator's personal password",
+        "Create a permanent local account",
+        "Disable all approvals for the organisation",
+        "Use the documented break-glass path with alternate authorised approval, narrow scope, expiry and post-incident review"
+      ],
+      "answer_key": "D",
+      "explanation": "Emergency access should use a predefined, accountable alternative path with strict scope and review.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-153",
+      "prompt": "A privileged user attempts to export a list of every secret even though their role only permits access to a single database credential. What should Keybox do?",
+      "options": [
+        "Deny the export and enforce resource-scoped permissions, recording the attempted action",
+        "Allow export because the user can retrieve one secret",
+        "Export only the first hundred secrets",
+        "Ask the user to delete the file afterward"
+      ],
+      "answer_key": "A",
+      "explanation": "Bulk export exceeds the user's authorised scope and would create unnecessary unmanaged copies.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-154",
+      "prompt": "A team discovers that an inactive administrator account still has an active privileged session token. What is the correct action?",
+      "options": [
+        "Wait until the token's normal expiry",
+        "Revoke the token and active session, verify downstream invalidation and investigate any use after account disablement",
+        "Change the account's display name",
+        "Remove the account from the employee directory only"
+      ],
+      "answer_key": "B",
+      "explanation": "Account disablement must propagate to live session authority and tokens, with verification and investigation.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-155",
+      "prompt": "A privileged access review finds that a former project team still has access to a production vault folder. What should the owner do?",
+      "options": [
+        "Keep the access because the project is complete",
+        "Move the folder to another location",
+        "Reassess business need, remove stale membership and inherited permissions, and record the review decision",
+        "Disable the vault"
+      ],
+      "answer_key": "C",
+      "explanation": "Project completion is a lifecycle trigger to remove obsolete entitlements and verify inherited access.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-156",
+      "prompt": "A target connector has been granted full administrator access even though it only needs to rotate one service account. What is the best remediation?",
+      "options": [
+        "Keep the broad access for future convenience",
+        "Share the connector credential with the team",
+        "Disable all connector logging",
+        "Reduce connector permissions to the minimum operations and target scope, test rotation and monitor for permission errors"
+      ],
+      "answer_key": "D",
+      "explanation": "Connector privileges should be narrowly scoped to the actual required operation and target.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
