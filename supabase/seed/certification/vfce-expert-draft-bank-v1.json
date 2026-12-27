@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 60,
+    "total": 72,
     "technical": 60,
-    "architecture": 0,
+    "architecture": 12,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 15,
-      "B": 15,
-      "C": 15,
-      "D": 15
+      "A": 18,
+      "B": 18,
+      "C": 18,
+      "D": 18
     }
   },
   "review_statement": "Incomplete internal draft. Not approved, not imported and not available for live examinations. Owner approval and independent qualified SME validation remain pending.",
@@ -1292,6 +1292,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-061",
+      "prompt": "You are designing Flock's global SaaS and customer-managed deployment strategy. Which platform boundary best preserves customer data control while supporting central licensing?",
+      "options": [
+        "Separate entitlement and licensing services from customer data planes, using signed scoped entitlements and deployment-specific validation",
+        "Require every deployment to replicate raw endpoint data to the SaaS control plane",
+        "Embed licence decisions in the endpoint agent without central verification",
+        "Use one shared database for every deployment model"
+      ],
+      "answer_key": "A",
+      "explanation": "A separated entitlement plane supports central commercial governance without requiring customer security data to leave the customer's deployment boundary.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-063",
+      "prompt": "A regulated enterprise requires dedicated cloud isolation and customer-controlled keys. Which architecture decision should drive the deployment design?",
+      "options": [
+        "Choose the cheapest region and add a tenant label",
+        "Define isolation boundaries across compute, storage, network, identity and key custody, then validate operations and recovery against the customer's controls",
+        "Assume a dedicated virtual network alone provides complete isolation",
+        "Use shared service credentials across customer environments"
+      ],
+      "answer_key": "B",
+      "explanation": "Isolation is multi-layered. Dedicated compute alone does not address identity, storage, key and operational boundaries.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-065",
+      "prompt": "Flock is being designed for multiple regions with strict residency requirements and global executive reporting. What data pattern is most appropriate?",
+      "options": [
+        "Replicate all raw event data globally and filter by role",
+        "Disable all global reporting",
+        "Keep raw event processing regional and expose approved, minimised aggregates through a governed global reporting layer",
+        "Let each executive query regional databases directly"
+      ],
+      "answer_key": "C",
+      "explanation": "Regional raw data processing with controlled aggregate reporting preserves residency while meeting legitimate global oversight needs.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-067",
+      "prompt": "A customer wants to operate Flock on-premises with no standing vendor access but still receive product updates and support. Which operating model is strongest?",
+      "options": [
+        "Permanent vendor VPN access to the control plane",
+        "Shared local administrator credentials for support",
+        "Untracked manual patching by customer staff",
+        "Customer-controlled update promotion using signed artifacts, explicit support grants and auditable, time-bound access when authorised"
+      ],
+      "answer_key": "D",
+      "explanation": "Customer autonomy and supportability can coexist through signed releases and customer-controlled access grants.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-069",
+      "prompt": "An enterprise requires high availability across two regions but cannot tolerate split-brain policy authority. Which design is preferable?",
+      "options": [
+        "Define a single authoritative write leader or consensus-backed policy authority with regional failover and explicit fencing",
+        "Allow both regions to accept conflicting policy writes indefinitely",
+        "Resolve conflicts by selecting the newest local timestamp",
+        "Replicate only the dashboard database"
+      ],
+      "answer_key": "A",
+      "explanation": "A clear write authority and fencing prevent divergent policy state during regional partitions.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-071",
+      "prompt": "A customer wants to run Flock in a private Kubernetes cluster and retain responsibility for the underlying infrastructure. What must the product provide?",
+      "options": [
+        "A container image without deployment documentation",
+        "A supported deployment package with resource/security requirements, network and storage dependencies, upgrade/backup procedures and responsibility boundaries",
+        "A promise that Kubernetes automatically handles all security and recovery",
+        "A requirement to grant vendor cluster-admin access"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer-managed Kubernetes requires a tested deployment contract and clear shared-responsibility boundaries.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-073",
+      "prompt": "Flock must support regional disaster recovery while keeping endpoint identities stable. What architectural capability is essential?",
+      "options": [
+        "Generate new endpoint identities after every failover",
+        "Use hostnames as the only stable identifier",
+        "Replicate authoritative identity mappings and credential lifecycle state with tested recovery and conflict controls",
+        "Disable endpoint authentication during regional recovery"
+      ],
+      "answer_key": "C",
+      "explanation": "Stable identity depends on recovering authoritative mappings and credentials safely, not on mutable hostnames.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-075",
+      "prompt": "An enterprise wants to isolate high-risk workloads from general endpoint telemetry processing. Which architecture best reduces blast radius?",
+      "options": [
+        "Use a different dashboard colour for high-risk endpoints",
+        "Store high-risk events in the same unrestricted queue",
+        "Allow every tenant to define its own global processing priority",
+        "Use separate workload pools or partitions, scoped access and capacity reservations with controlled cross-pool reporting"
+      ],
+      "answer_key": "D",
+      "explanation": "Workload isolation and reserved capacity reduce noisy-neighbour effects and constrain operational blast radius.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-077",
+      "prompt": "A customer requires a formal architecture for retention and deletion across live databases, replicas, backups and archives. What should the design contain?",
+      "options": [
+        "A data lifecycle map with retention policy enforcement, legal holds, deletion propagation, backup expiry and auditable verification",
+        "A single database delete command",
+        "A policy that deletes only dashboard records",
+        "An assumption that backup rotation automatically satisfies every deletion request"
+      ],
+      "answer_key": "A",
+      "explanation": "Data deletion must cover every copy and lifecycle stage, with exceptions and verification explicitly handled.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-079",
+      "prompt": "Flock's central control plane must remain available when an optional analytics provider is unavailable. What architectural principle applies?",
+      "options": [
+        "Make all analytics synchronous with every endpoint action",
+        "Decouple optional analytics from critical control paths, with bounded dependencies, graceful degradation and observable provider health",
+        "Block enrolment and policy enforcement until analytics returns",
+        "Treat analytics provider errors as successful results"
+      ],
+      "answer_key": "B",
+      "explanation": "Critical endpoint management should not depend synchronously on nonessential analytics services.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-081",
+      "prompt": "A customer asks for a design that allows local business units to manage their own endpoints while central security controls the global baseline. Which model best fits?",
+      "options": [
+        "Independent tenant instances with no central governance",
+        "A single global admin role shared by every region",
+        "Hierarchical policy inheritance with protected global guardrails, delegated local scope, explicit override rules and audit",
+        "Allow local units to edit global policies directly"
+      ],
+      "answer_key": "C",
+      "explanation": "Hierarchical governance balances local autonomy with centrally enforced security constraints.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-083",
+      "prompt": "An architecture review finds that Flock's deployment model has no documented exit or migration path. What should be added?",
+      "options": [
+        "A clause stating that migration is outside product scope",
+        "A manual database copy instruction",
+        "A promise that all data will remain available forever",
+        "A tested portability and exit plan covering data export, identity mapping, credentials, agent transition, retention and verified deletion"
+      ],
+      "answer_key": "D",
+      "explanation": "Enterprise deployment architecture must include lifecycle exit, not just installation and steady-state operation.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
