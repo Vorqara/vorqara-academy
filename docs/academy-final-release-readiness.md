@@ -127,3 +127,12 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - Course knowledge checks no longer require examination vouchers. They do not create professional certificates. Historical course certificates, if any, are preserved; new course knowledge-check passes are recorded as learning assessment results only.
 - Learner pages now use “Course knowledge check” terminology and explicitly state that this is not a professional certification. The professional certification catalogue and paid exam entitlement flow remain separate.
 - Database RPCs enforce authentication, completed-course eligibility, server-side question selection, attempt ownership, timer expiry, server-side grading, and audit events.
+
+
+## Update — 28 December 2026 (professional certification engine)
+
+- Added a separate professional certification engine with 100-question randomised sittings, 80-minute server-side deadlines, 80% pass threshold, approved-bank release gating (minimum 200), secure server-side grading, attempt entitlement consumption and two-year professional credential issuance.
+- Added a distinct professional certification certificate table with RLS enabled, no direct anon/authenticated table access and public safe-metadata verification.
+- Added authenticated start/submit APIs, a timed examination interface, a published-programme catalogue API, learner entitlement API and credential verification integration.
+- All 18 programmes remain unpublished. Flock Associate has 51 draft questions and zero approved; the other 17 programmes have no questions. The new engine cannot start until a programme is published, has 200+ approved questions and the learner has an active entitlement.
+- Paystack/FX checkout is not integrated. No payment or live certification purchase is available. Full authenticated browser QA is not possible until a qualifying bank and active entitlement exist.
