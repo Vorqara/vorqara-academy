@@ -56,3 +56,8 @@ revoke all on function public.academy_org_assignment_history(uuid) from public,a
 grant execute on function public.academy_org_assign_free_course(uuid,uuid,uuid[]) to authenticated;
 grant execute on function public.academy_org_assignable_courses(uuid) to authenticated;
 grant execute on function public.academy_org_assignment_history(uuid) to authenticated;
+
+drop policy if exists "No direct client access to organisation course assignments" on public.organization_course_assignments;
+create policy "No direct client access to organisation course assignments"
+on public.organization_course_assignments for all to authenticated
+using (false) with check (false);
