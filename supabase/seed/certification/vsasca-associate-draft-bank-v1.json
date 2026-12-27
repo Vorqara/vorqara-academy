@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 72,
+    "total": 84,
     "technical": 60,
-    "architecture": 12,
+    "architecture": 24,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 18,
-      "B": 18,
-      "C": 18,
-      "D": 18
+      "A": 21,
+      "B": 21,
+      "C": 21,
+      "D": 21
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1535,6 +1535,258 @@
       ],
       "answer_key": "D",
       "explanation": "The system should help users detect and correct unsupported generation.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-073",
+      "prompt": "A customer requires that Spark cannot retrieve security evidence unless the requesting analyst has access in the originating product. What should the architecture enforce?",
+      "options": [
+        "Delegated, user-context authorization at every product API and evidence retrieval boundary, with tenant and object scope checks",
+        "A global Spark service account",
+        "A frontend-only permission check",
+        "A shared evidence database"
+      ],
+      "answer_key": "A",
+      "explanation": "Authorization must be inherited from the originating product and enforced before retrieval.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-074",
+      "prompt": "A customer wants to keep proprietary security data within its private environment while using Spark's orchestration layer. What is the strongest architecture?",
+      "options": [
+        "Upload all raw data to a global model provider",
+        "Customer-side retrieval and inference or approved private model endpoints with minimised metadata exchange and controlled egress",
+        "Allow unrestricted model traffic",
+        "Use a shared public vector store"
+      ],
+      "answer_key": "B",
+      "explanation": "Private retrieval and inference preserve data custody while allowing governed orchestration.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-075",
+      "prompt": "Spark must provide a fallback model when the primary provider is unavailable. What should determine whether a request can fail over?",
+      "options": [
+        "Provider availability only",
+        "Model speed only",
+        "Data classification, provider approval, retention and residency policy, task capability and audit requirements",
+        "The user's preference alone"
+      ],
+      "answer_key": "C",
+      "explanation": "Fallback routing must comply with the same data and provider governance as the primary route.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-076",
+      "prompt": "A customer wants to ensure AI-generated remediation suggestions cannot directly change product configurations. What is required?",
+      "options": [
+        "Give Spark write access but require a prompt confirmation",
+        "Allow model-generated API calls",
+        "Use a shared administrator token",
+        "Advisory-only output with changes submitted through existing product workflows, authorization and approval"
+      ],
+      "answer_key": "D",
+      "explanation": "The model should not bypass the control plane or existing approval workflows.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-077",
+      "prompt": "An enterprise wants to audit which internal documents influenced a Spark answer. What should be retained?",
+      "options": [
+        "Document identifiers, versions, retrieval timestamps, access authorization and cited passages or references subject to retention policy",
+        "Only the answer text",
+        "All documents copied into a public store",
+        "The model's hidden reasoning"
+      ],
+      "answer_key": "A",
+      "explanation": "Source lineage helps reviewers verify and reproduce the information used.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-078",
+      "prompt": "A customer wants to ensure Spark's vector retrieval respects document-level permissions. What should be implemented?",
+      "options": [
+        "Filter results after generating the answer",
+        "Permission-aware indexing and query-time authorization before retrieved content enters model context",
+        "A system prompt saying not to show restricted documents",
+        "A shared vector index"
+      ],
+      "answer_key": "B",
+      "explanation": "Restricted documents must be excluded before model context construction.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-079",
+      "prompt": "Spark's orchestration service calls product APIs on behalf of an analyst. Which identity should the APIs evaluate?",
+      "options": [
+        "A global service administrator",
+        "The model's identity only",
+        "The authenticated user or a properly delegated, scoped service identity carrying the user's authorization context",
+        "An anonymous request"
+      ],
+      "answer_key": "C",
+      "explanation": "Product APIs should know whose authority is being exercised and the scope of delegation.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-080",
+      "prompt": "A customer wants to prevent a malicious uploaded PDF from instructing Spark to disclose data. What should the architecture do?",
+      "options": [
+        "Trust uploaded documents",
+        "Allow documents to change system instructions",
+        "Give the model all data so it can decide",
+        "Sandbox document parsing, treat content as untrusted and enforce retrieval/tool permissions outside the model"
+      ],
+      "answer_key": "D",
+      "explanation": "Untrusted content cannot be allowed to redefine the assistant's security boundaries.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-081",
+      "prompt": "An enterprise needs to prevent model-provider outages from affecting core detection and response products. What is the best integration model?",
+      "options": [
+        "Keep Spark as an optional asynchronous advisory service with bounded dependencies and graceful degradation",
+        "Make every product request depend on model inference",
+        "Block endpoint policy updates when AI is down",
+        "Use an unapproved provider automatically"
+      ],
+      "answer_key": "A",
+      "explanation": "AI availability should not be a dependency for core security controls.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-082",
+      "prompt": "A customer requires different model providers for public, confidential and restricted data. What should Spark support?",
+      "options": [
+        "One model for all data",
+        "Policy-based provider routing by data classification, deployment region, approved retention and capability with audit",
+        "User-selected provider without controls",
+        "A shared API key"
+      ],
+      "answer_key": "B",
+      "explanation": "Data classification should govern model routing and data handling.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-083",
+      "prompt": "A customer wants to ensure that model-generated answers cannot cite stale internal procedures as current. What is necessary?",
+      "options": [
+        "Use the most frequently retrieved document",
+        "Ignore document dates",
+        "Version and effective-date metadata, source freshness rules and conflict handling during retrieval",
+        "A longer answer"
+      ],
+      "answer_key": "C",
+      "explanation": "Knowledge freshness and effective dates are important to avoid outdated guidance.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasca-assoc-084",
+      "prompt": "Spark's output is used in an audit report. What governance should apply?",
+      "options": [
+        "Automatic certification of the report",
+        "No human review",
+        "A model-generated approval",
+        "Human verification of claims and sources, approval by the accountable owner and retention of output provenance"
+      ],
+      "answer_key": "D",
+      "explanation": "AI-generated content should not become an authoritative audit conclusion without human accountability.",
       "domain": "architecture",
       "difficulty": "associate",
       "review_status": "draft",
