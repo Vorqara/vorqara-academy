@@ -39,3 +39,10 @@ The result is stored against the authenticated learner. A readiness result is no
 ## Important limitation
 
 The assessment records exemption eligibility, but automatic prerequisite bypass has not yet been wired into course enrolment or course prerequisite rules. Foundation pathways remain optional until the prerequisite mapping and learner progression rules are completed and tested. The assessment has not yet undergone a full authenticated end-to-end browser test.
+
+
+## Learner assessment history
+
+An authenticated learner can retrieve up to 50 completed readiness attempts through `GET /api/academy/foundations/assessment`. The history RPC returns only the learner's own path title, score, outcome and timestamps. It does not expose question IDs, submitted answers, answer keys or explanations. The Foundations page displays this account-bound history and refreshes it after a successful submission.
+
+The history function is SECURITY DEFINER only to read the protected attempts table; it requires `auth.uid()`, fixes its search path, filters strictly to the caller, returns a limited safe projection, and has EXECUTE revoked from `PUBLIC` and `anon`.
