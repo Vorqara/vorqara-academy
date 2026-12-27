@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 108,
+    "total": 120,
     "technical": 60,
-    "architecture": 48,
+    "architecture": 60,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 27,
-      "B": 27,
-      "C": 27,
-      "D": 27
+      "A": 30,
+      "B": 30,
+      "C": 30,
+      "D": 30
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2291,6 +2291,258 @@
       ],
       "answer_key": "D",
       "explanation": "Failover promotion should be evidence-based and verify both policy state and its dependencies.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-109",
+      "prompt": "A global enterprise wants to guarantee that a compromised regional identity administrator cannot elevate privileges in another region. What is the strongest design?",
+      "options": [
+        "Region-scoped administrative identities and credentials, server-side regional authorization, isolated policy authority and explicit cross-region delegation approval",
+        "One global administrator account with regional UI filters",
+        "Shared passwords across regional teams",
+        "Allow any regional administrator to select another region"
+      ],
+      "answer_key": "A",
+      "explanation": "Regional administrative isolation must be enforced by identity, credential and authorization boundaries.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-110",
+      "prompt": "A customer needs to support cryptographic rotation of tenant encryption keys without interrupting identity lookups. What should the architecture provide?",
+      "options": [
+        "Replace keys immediately and discard all encrypted records",
+        "Versioned key hierarchy, staged re-encryption, controlled dual-key transition, integrity checks and tested rollback/recovery",
+        "One permanent shared key for all tenants",
+        "Store old keys in application logs"
+      ],
+      "answer_key": "B",
+      "explanation": "Key rotation needs a controlled transition that preserves data integrity and availability while limiting the overlap window.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-111",
+      "prompt": "An enterprise wants to use a central policy engine for authentication and access decisions across heterogeneous applications. What must the architecture avoid?",
+      "options": [
+        "Using a common policy vocabulary",
+        "Maintaining per-application enforcement adapters",
+        "Assuming every relying application supports identical claims, session controls and authorization semantics",
+        "Versioning the policy model"
+      ],
+      "answer_key": "C",
+      "explanation": "A central model must account for target capability differences and cannot assume identical enforcement semantics.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-112",
+      "prompt": "A customer requires a disaster recovery exercise for Entry that proves both service restoration and security integrity. What should be measured?",
+      "options": [
+        "Only the time to boot a server",
+        "Only whether the portal loads",
+        "Only the number of users in the restored database",
+        "RPO/RTO, identity and entitlement consistency, key/secret recovery, federation validation, connector reconciliation and audit integrity"
+      ],
+      "answer_key": "D",
+      "explanation": "Recovery must demonstrate correct identity trust and access state, not just infrastructure availability.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-113",
+      "prompt": "A company wants to ensure that one customer cannot infer another customer's identity existence through error messages or timing. What should be designed?",
+      "options": [
+        "Consistent tenant-scoped authorization and privacy-preserving response behaviour across search, lookup, export and error paths",
+        "Unique usernames only",
+        "A different portal colour for each customer",
+        "Allow all users to query the directory but hide names"
+      ],
+      "answer_key": "A",
+      "explanation": "Metadata leakage can occur through indirect channels; tenant authorization and response behaviour should be tested consistently.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-114",
+      "prompt": "An enterprise requires central identity governance while applications retain local emergency access. What should the architecture require?",
+      "options": [
+        "Allow local emergency accounts to bypass monitoring",
+        "Inventory and govern local break-glass identities with scoped custody, alerting, expiry, rotation and reconciliation to central governance",
+        "Delete all local emergency accounts without recovery planning",
+        "Share one local emergency password across applications"
+      ],
+      "answer_key": "B",
+      "explanation": "Local emergency accounts remain part of the identity attack surface and need explicit governance.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-115",
+      "prompt": "A customer wants to ensure that an identity policy engine cannot be manipulated by untrusted user metadata. What should be enforced?",
+      "options": [
+        "Use every user-editable profile field as a policy input",
+        "Trust metadata because it appears in a signed token",
+        "Use only authoritative, server-governed attributes for authorization and validate claim provenance and freshness",
+        "Allow users to set their own access risk level"
+      ],
+      "answer_key": "C",
+      "explanation": "User-editable metadata is not an authoritative source for access decisions even when transported in a signed token.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-116",
+      "prompt": "A global enterprise wants to support a customer-managed identity data plane with central licensing and central support case management. What is the correct boundary?",
+      "options": [
+        "Replicate all identity records to vendor SaaS",
+        "Allow support staff permanent database access",
+        "Use the vendor licensing service as the identity provider",
+        "Keep customer identity processing and keys in the customer boundary; expose only scoped entitlement status and customer-approved diagnostic evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Central licensing and case tracking do not require central custody of customer identity data or standing access.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-117",
+      "prompt": "A customer requires a complete inventory of external identity trust relationships and their lifecycle owners. What should the platform maintain?",
+      "options": [
+        "A versioned federation trust registry with issuer, audience, keys, owner, tenant scope, purpose, status, expiry and revocation history",
+        "A list of partner logos",
+        "A shared spreadsheet of passwords",
+        "Only the most recently used issuer"
+      ],
+      "answer_key": "A",
+      "explanation": "Trust relationships are security dependencies and need explicit ownership, scope and lifecycle.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-118",
+      "prompt": "An enterprise needs to make sure policy exceptions do not silently survive a change in user role or application sensitivity. What is the best design?",
+      "options": [
+        "Allow exceptions to persist until manually noticed",
+        "Bind exceptions to identity, entitlement, resource and policy version with expiry and automatic re-evaluation when context changes",
+        "Store exceptions in user display names",
+        "Disable all exceptions permanently"
+      ],
+      "answer_key": "B",
+      "explanation": "Exception validity should be tied to the context that justified it and re-evaluated when that context changes.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-119",
+      "prompt": "A customer wants to ensure that a third-party identity analytics service cannot infer raw identities from event correlation identifiers. What should the design include?",
+      "options": [
+        "Use employee email as the correlation key",
+        "Send the full identity directory with every event",
+        "Pseudonymous scoped identifiers, controlled mapping access, data minimisation, retention limits and audited re-identification",
+        "Allow the analytics provider to query all identity tables"
+      ],
+      "answer_key": "C",
+      "explanation": "Pseudonymous identifiers reduce exposure only when mapping access and re-identification are separately governed.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-120",
+      "prompt": "An enterprise wants to prove that a policy-as-code change was deployed exactly as reviewed. What evidence should be retained?",
+      "options": [
+        "A link to the code repository only",
+        "A chat message from the developer",
+        "A screenshot of the deployment page",
+        "Reviewed commit and artifact hash, approvals, test results, environment promotion record, deployed policy version and post-deployment verification"
+      ],
+      "answer_key": "D",
+      "explanation": "A defensible chain binds review and approval to the exact artifact and the state deployed in production.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
