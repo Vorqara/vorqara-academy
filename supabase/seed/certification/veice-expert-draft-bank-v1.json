@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 60,
+    "total": 72,
     "technical": 60,
-    "architecture": 0,
+    "architecture": 12,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 15,
-      "B": 15,
-      "C": 15,
-      "D": 15
+      "A": 18,
+      "B": 18,
+      "C": 18,
+      "D": 18
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1292,6 +1292,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-061",
+      "prompt": "A global enterprise wants to centralise identity governance but maintain sovereign identity data planes in multiple jurisdictions. Which architecture is strongest?",
+      "options": [
+        "Regional identity data planes with local key custody and lifecycle enforcement, connected to a central governance plane through minimised, policy-governed metadata",
+        "A single global identity database replicated to every region",
+        "Independent regional identity systems with no correlation or audit",
+        "A global administrator account that can query all raw records"
+      ],
+      "answer_key": "A",
+      "explanation": "Regional data planes preserve residency and operational control while central governance can use minimised authorised metadata.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-062",
+      "prompt": "An enterprise requires high availability for federation but must avoid split-brain signing authority. What should the architecture use?",
+      "options": [
+        "Independent regional signing keys with no coordination or trust policy",
+        "A governed signing authority with protected key custody, controlled failover/fencing and relying-party trust transition",
+        "Allow every region to sign assertions with any key",
+        "Disable signature validation during failover"
+      ],
+      "answer_key": "B",
+      "explanation": "Federation signing is a trust root and needs explicit authority and failover semantics.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-063",
+      "prompt": "A customer wants a canonical identity graph across acquired companies, contractors and partners. What should drive the design?",
+      "options": [
+        "Email address as the universal primary key",
+        "Automatic merges based on matching display names",
+        "Stable global identity keys, source-linked identifiers, attribute authority, relationship types and controlled merge/split governance",
+        "One identity record for every application"
+      ],
+      "answer_key": "C",
+      "explanation": "A canonical graph must preserve multiple source identities and relationships without assuming mutable attributes uniquely identify a person.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-064",
+      "prompt": "A customer requires that a compromised regional identity service cannot issue tokens accepted outside its region. What is the strongest architecture?",
+      "options": [
+        "A common global signing key shared by all regions",
+        "A shared trust configuration that accepts every regional issuer",
+        "A global fallback token",
+        "Region-scoped issuer and key trust, relying-party audience restrictions, key isolation and cross-region authorization boundaries"
+      ],
+      "answer_key": "D",
+      "explanation": "Regional issuer and key boundaries limit where a compromised regional trust domain can be accepted.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-065",
+      "prompt": "A large enterprise wants to use attribute-based access across applications with different policy capabilities. What is the best architecture?",
+      "options": [
+        "A governed attribute and policy model with canonical semantics, application-specific enforcement adapters, validation and explicit unsupported-condition handling",
+        "Assume every application supports the same ABAC operators",
+        "Send all raw attributes to every application",
+        "Allow each application to reinterpret attributes without contract"
+      ],
+      "answer_key": "A",
+      "explanation": "A common policy model requires precise mappings and capability boundaries for heterogeneous applications.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-066",
+      "prompt": "A customer wants to ensure that privileged access is not granted solely because a user passed strong authentication. What design is correct?",
+      "options": [
+        "Treat phishing-resistant authentication as administrator authorization",
+        "Separate authentication assurance from entitlement authority, requiring business justification, scoped approval and policy checks for privileged actions",
+        "Grant global admin to all users with hardware keys",
+        "Disable MFA for privileged users"
+      ],
+      "answer_key": "B",
+      "explanation": "Authentication assurance is not a substitute for authorization and business need.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-067",
+      "prompt": "A global enterprise needs central reporting while keeping sensitive identity data local. Which data architecture should be used?",
+      "options": [
+        "Replicate all identity attributes to a global analytics store",
+        "Allow global analysts to query every region's production database",
+        "Regional processing with approved aggregates, minimised event schemas and governed global reporting access",
+        "Disable all cross-region monitoring"
+      ],
+      "answer_key": "C",
+      "explanation": "Minimised regional aggregates can provide central visibility without exporting raw identity records.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-068",
+      "prompt": "A customer needs a secure and recoverable identity service for a customer-managed private cloud. What should the deployment package include?",
+      "options": [
+        "Only a container image",
+        "A generic Kubernetes manifest with no security settings",
+        "A requirement for vendor root access",
+        "Versioned deployment artifacts, infrastructure/security requirements, key and secret lifecycle, backup/restore, monitoring, upgrade and responsibility documentation"
+      ],
+      "answer_key": "D",
+      "explanation": "Customer-managed deployment requires a complete operational contract and tested lifecycle, not just installation artifacts.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-069",
+      "prompt": "A company wants to ensure that an identity platform compromise cannot expose all connector credentials. What architecture is best?",
+      "options": [
+        "Per-connector credential isolation, workload identity, protected secret delivery, narrow permissions and independent rotation/revocation",
+        "One global connector credential stored in environment variables",
+        "Share all connector passwords with administrators",
+        "Embed credentials in user tokens"
+      ],
+      "answer_key": "A",
+      "explanation": "Compartmentalised credentials limit the blast radius and support targeted containment.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-070",
+      "prompt": "A customer wants to maintain access governance when a third-party application is unavailable for provisioning. What should the platform do?",
+      "options": [
+        "Mark every pending request as complete",
+        "Persist approved lifecycle intent, expose target status, retry safely and reconcile actual application state when the service returns",
+        "Drop all requests for that application",
+        "Grant local admin access to users"
+      ],
+      "answer_key": "B",
+      "explanation": "Durable workflows preserve governance intent while accurately representing target-side delay.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-071",
+      "prompt": "A customer asks for an architecture that allows one subsidiary to be recovered without restoring other subsidiaries. What should be designed?",
+      "options": [
+        "A single global backup with no tenant separation",
+        "A manual export of user display names",
+        "Tenant-scoped backup, encryption and restore with dependency mapping, validation and isolated recovery exercises",
+        "One shared recovery administrator credential"
+      ],
+      "answer_key": "C",
+      "explanation": "Selective recovery needs data and dependency boundaries that align with organisational isolation.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-072",
+      "prompt": "A global identity system must support independent policy changes in regional business units while preserving a central baseline. What model is best?",
+      "options": [
+        "Allow each region to edit the global baseline",
+        "Duplicate all policies and let them drift",
+        "Use one global administrator for every regional decision",
+        "Hierarchical policy inheritance with protected baseline controls, scoped regional overlays, exception approval and expiry"
+      ],
+      "answer_key": "D",
+      "explanation": "Policy hierarchy enables local adaptation without losing central guardrails and accountability.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
