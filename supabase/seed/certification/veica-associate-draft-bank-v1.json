@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 60,
+    "total": 72,
     "technical": 24,
     "architecture": 24,
-    "scenario": 12,
+    "scenario": 24,
     "answer_key_distribution": {
-      "A": 15,
-      "B": 15,
-      "C": 15,
-      "D": 15
+      "A": 18,
+      "B": 18,
+      "C": 18,
+      "D": 18
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1283,6 +1283,258 @@
       ],
       "answer_key": "D",
       "explanation": "Non-human identities need independent ownership and lifecycle controls when their creator leaves the organisation.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-061",
+      "prompt": "A user receives an access request notification for an application they have never heard of. They ask whether they should approve it because it came from the company portal. What should they do?",
+      "options": [
+        "Do not approve an unfamiliar request; verify the business need with the requester or manager and report suspicious activity",
+        "Approve it because the portal sent the notification",
+        "Forward the request to a colleague and ask them to approve",
+        "Ignore the request but keep the access if it appears later"
+      ],
+      "answer_key": "A",
+      "explanation": "Access requests should be based on a known business need; unexpected or unfamiliar requests should be verified rather than approved blindly.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-062",
+      "prompt": "A new SaaS application has been connected for SSO, but users receive an invalid audience error. What should the administrator compare?",
+      "options": [
+        "The user's department name and office location",
+        "The configured application audience/client identifier against the value expected by the service provider, along with the federation metadata",
+        "The employee's password length",
+        "The browser's saved bookmarks"
+      ],
+      "answer_key": "B",
+      "explanation": "An audience mismatch usually indicates the identity assertion or token is addressed to a different relying application than expected.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-063",
+      "prompt": "An employee changes departments and reports that they lost access to a shared document repository they still need for a cross-functional project. What is the right response?",
+      "options": [
+        "Restore all their old department access permanently",
+        "Ask a colleague to share their password",
+        "Review the continuing business need and grant a specific approved project entitlement with an owner and review/expiry date",
+        "Move the employee back to the old department in the identity system"
+      ],
+      "answer_key": "C",
+      "explanation": "A specific project entitlement preserves legitimate access without restoring the full set of obsolete role permissions.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-064",
+      "prompt": "A contractor's account is scheduled to expire tonight, but their manager is unavailable to confirm an extension. What should happen?",
+      "options": [
+        "Extend the account automatically for another year",
+        "Disable the expiry policy for all contractors",
+        "Allow the contractor to change their own end date",
+        "Follow the organisation's expiry and exception policy; do not extend access without an authorised confirmation"
+      ],
+      "answer_key": "D",
+      "explanation": "Access should not be extended without an authorised business basis; any exception must follow the defined process.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-065",
+      "prompt": "A user says the identity portal shows an application tile but clicking it returns an account-not-found message. What should support investigate?",
+      "options": [
+        "Whether the user is provisioned in the target application and whether the identity mapping and connector status are correct",
+        "Whether the portal tile has the right icon",
+        "Whether the user's laptop has enough disk space",
+        "Whether the user has changed their display picture"
+      ],
+      "answer_key": "A",
+      "explanation": "A visible launch tile does not prove the target account exists; provisioning and identity mapping must be checked.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-066",
+      "prompt": "A manager asks for a report of every application a departing employee could access. Which source is most useful?",
+      "options": [
+        "The employee's browser history alone",
+        "The identity platform's entitlement assignments and connected application provisioning/access records, including exceptions",
+        "A list of applications installed on the employee's phone",
+        "The manager's email inbox"
+      ],
+      "answer_key": "B",
+      "explanation": "Access visibility requires a consolidated view of assigned entitlements and target-system state, including any manual exceptions.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-067",
+      "prompt": "A user has lost access to all federated applications after their password was changed. What should the identity administrator check?",
+      "options": [
+        "Whether the employee's job title changed",
+        "Whether the applications have been renamed",
+        "Authentication state, identity provider session, MFA requirements and any account lock or policy condition affecting federation",
+        "Whether the employee has opened a support ticket before"
+      ],
+      "answer_key": "C",
+      "explanation": "A broad federation failure may be caused by central authentication/session or policy state rather than each application independently.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-068",
+      "prompt": "An employee asks to share their account with a colleague who is covering their duties during leave. What is the correct response?",
+      "options": [
+        "Allow it for a short time if the colleague is trusted",
+        "Send the employee's password to the colleague securely",
+        "Create a shared account for the department",
+        "Keep identities individual and arrange approved delegation or temporary role access for the covering colleague"
+      ],
+      "answer_key": "D",
+      "explanation": "Individual identities preserve attribution; delegated access is safer than sharing credentials.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-069",
+      "prompt": "A user reports an MFA prompt while they are not attempting to sign in. What is the safest immediate action?",
+      "options": [
+        "Deny the prompt, report it and follow the account-protection process; do not approve unexpected authentication attempts",
+        "Approve it to stop repeated notifications",
+        "Send the prompt screenshot with any code to a colleague",
+        "Disable all authentication factors"
+      ],
+      "answer_key": "A",
+      "explanation": "Unexpected prompts can indicate credential compromise or push fatigue; deny and report rather than approve.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-070",
+      "prompt": "A company discovers that a user was placed in an overly broad access group by mistake. What should the administrator do?",
+      "options": [
+        "Leave the membership until the next scheduled access review",
+        "Remove the excessive membership, assess what access was available or used, correct the assignment rule and record the remediation",
+        "Delete the user's identity record",
+        "Rename the group so it is less visible"
+      ],
+      "answer_key": "B",
+      "explanation": "Correct the immediate overgrant, assess potential exposure and fix the underlying rule with an audit trail.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-071",
+      "prompt": "A new application integration works for employees but fails for contractors. What is the most useful first comparison?",
+      "options": [
+        "The colour of the employee and contractor portal pages",
+        "The number of users in each group",
+        "Their identity attributes, group/role mappings, policy conditions and application claim requirements",
+        "The age of their laptops"
+      ],
+      "answer_key": "C",
+      "explanation": "Different identity populations may have different attributes or mapping rules; compare the data and policy path end to end.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-072",
+      "prompt": "An application owner wants to remove an access entitlement but keep the user's account for historical records. What is the appropriate action?",
+      "options": [
+        "Delete the user's entire identity and audit history",
+        "Keep the entitlement assigned but hide the application tile",
+        "Disable the identity platform for the whole department",
+        "Revoke the specific entitlement and deprovision access while retaining the required identity and audit records under retention policy"
+      ],
+      "answer_key": "D",
+      "explanation": "Access revocation should target the entitlement and preserve records needed for accountability and retention.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
