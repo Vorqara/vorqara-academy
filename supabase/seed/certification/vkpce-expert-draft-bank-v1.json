@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-121",
+      "prompt": "A customer suffers a compromise of its Keybox regional gateway cluster. Forensic review shows that one gateway identity was used to retrieve secrets from several target zones. What is the correct incident response?",
+      "options": [
+        "Isolate the cluster, revoke gateway identities and retrieval grants, rotate potentially exposed secrets, assess all sessions and target zones and rebuild under a verified trust baseline",
+        "Restart the gateways and keep their identities",
+        "Delete the retrieval logs",
+        "Disable session recording"
+      ],
+      "answer_key": "A",
+      "explanation": "The gateway identity compromise may cross zone boundaries; containment and impact analysis must cover every reachable target and secret.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-122",
+      "prompt": "A global Keybox platform experiences a network partition during a high-risk database rotation. Both regions report that they hold the active operation lease. What should the system do?",
+      "options": [
+        "Allow both rotations and reconcile later",
+        "Fence stale operation holders, establish one authoritative coordinator and reconcile target credential state before any retry",
+        "Choose the region with the most recent local timestamp",
+        "Disable target-side password validation"
+      ],
+      "answer_key": "B",
+      "explanation": "Split-brain rotation must be stopped through fencing and authoritative state reconciliation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-123",
+      "prompt": "A customer reports that a former MSP can still open privileged sessions after the contract was terminated. Which systems must be investigated?",
+      "options": [
+        "Only the MSP portal user list",
+        "Only the contract record",
+        "Delegation records, identity federation, cached grants, gateway tokens, connector credentials, active sessions and backup restoration state",
+        "Only the customer's billing account"
+      ],
+      "answer_key": "C",
+      "explanation": "Provider revocation must reach every technical access path and survive stale tokens and recovery events.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-124",
+      "prompt": "A privileged session approval was valid, but the target was compromised and isolated before session execution. What should Keybox do?",
+      "options": [
+        "Launch the session because approval exists",
+        "Ask the operator to proceed quickly",
+        "Remove the incident flag",
+        "Re-evaluate current target trust and incident state, deny or constrain the session and record the policy decision"
+      ],
+      "answer_key": "D",
+      "explanation": "Current target compromise status supersedes stale approval and should be enforced at session launch.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-125",
+      "prompt": "A session gateway crash dump is found to contain injected production credentials. What is the correct recovery?",
+      "options": [
+        "Treat credentials as exposed, secure and restrict crash artifacts, rotate or revoke affected secrets, rebuild the gateway and prevent secret capture in diagnostics",
+        "Delete the dump and resume sessions",
+        "Rotate only the gateway certificate",
+        "Ask operators to avoid crash dumps"
+      ],
+      "answer_key": "A",
+      "explanation": "Crash artifacts can expose plaintext secrets; remediation must cover the credentials and the diagnostic pipeline.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-126",
+      "prompt": "A customer needs to keep a privileged service running while rotating a credential that is embedded in several application instances. What should the response team do?",
+      "options": [
+        "Change the password immediately and accept downtime",
+        "Map consumers, stage the credential transition, update and verify every instance, drain old sessions and revoke the old credential",
+        "Share the new password in an incident chat",
+        "Disable rotation controls"
+      ],
+      "answer_key": "B",
+      "explanation": "A dependency-aware transition preserves availability while ensuring the previous credential is ultimately invalidated.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-127",
+      "prompt": "A customer wants to use Keybox break-glass access during an identity provider outage, but the cached identity record predates a recent employee termination. What is the safest decision?",
+      "options": [
+        "Allow access because the cached identity was once valid",
+        "Let the gateway administrator decide informally",
+        "Deny or restrict access where current revocation cannot be established, using a customer-controlled alternate approval path only if verified",
+        "Extend the cached record indefinitely"
+      ],
+      "answer_key": "C",
+      "explanation": "Offline identity continuity must account for revocation freshness and should not resurrect terminated identities.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-128",
+      "prompt": "A customer reports that a privileged session recording exists but its integrity manifest does not match the stored object. What should the incident lead do?",
+      "options": [
+        "Recalculate the manifest and overwrite the old value",
+        "Delete the recording",
+        "Assume the mismatch is harmless",
+        "Preserve the original object and metadata, treat evidence integrity as suspect, investigate storage and access history and document the evidence gap"
+      ],
+      "answer_key": "D",
+      "explanation": "An integrity mismatch is a potential tampering or storage failure and must not be silently repaired.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-129",
+      "prompt": "A cloud role was approved for 10 minutes, but a downstream API token remained valid for 45 minutes and was used after the role expired. What should be corrected?",
+      "options": [
+        "Bind downstream token lifetime and revocation to the originating role session, with short-lived issuance and target-side revalidation",
+        "Increase the cloud role duration",
+        "Disable API audit logs",
+        "Use a shared token for all administrators"
+      ],
+      "answer_key": "A",
+      "explanation": "Downstream credentials must not outlive the privileged authority that created them.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-130",
+      "prompt": "A customer discovers that an MSP operator changed a global Keybox policy that affects multiple tenants. What should the platform owner do?",
+      "options": [
+        "Accept the change because the MSP is certified",
+        "Contain or revert the unauthorised policy change, identify affected tenants and sessions, preserve evidence and tighten the MSP delegation boundary",
+        "Delete the policy history",
+        "Disable all customer approvals"
+      ],
+      "answer_key": "B",
+      "explanation": "Global policy changes require explicit authority; provider certification does not grant unbounded control.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-131",
+      "prompt": "A privileged account was rotated successfully on the primary database but not on a standby node. The standby becomes active during an outage. What should happen?",
+      "options": [
+        "Mark rotation complete because the primary changed",
+        "Disable the standby node's audit",
+        "Treat the standby as an exposed stale-credential target, rotate/revoke its old secret and verify the full cluster state",
+        "Share the new password with the DBA team"
+      ],
+      "answer_key": "C",
+      "explanation": "Rotation must include failover nodes; stale credentials can become active during disaster recovery.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-132",
+      "prompt": "A Keybox control-plane compromise may have altered queued privileged session requests. What must be validated before processing the queue?",
+      "options": [
+        "Only the queue length",
+        "The requester names",
+        "The dashboard status",
+        "Integrity of each request, approval, policy version, target identity, expiry and revocation state against trusted evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Queued requests are security decisions and must be revalidated after control-plane compromise.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
