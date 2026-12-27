@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-121",
+      "prompt": "A merger causes two identity sources to map the same person to different canonical identities. Several applications now show duplicate accounts. What should the incident team do?",
+      "options": [
+        "Contain further provisioning, establish authoritative identity correlation, reconcile target accounts and preserve audit lineage before resuming automated changes",
+        "Delete all duplicate accounts immediately without checking ownership",
+        "Choose the identity with the newest display name",
+        "Disable SSO for every application indefinitely"
+      ],
+      "answer_key": "A",
+      "explanation": "The team should stop duplicate propagation, correct identity correlation and reconcile target state without destroying account history.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-122",
+      "prompt": "A customer discovers that a deprovisioning connector was offline for six hours and several leaver accounts remain active. What is the best response?",
+      "options": [
+        "Wait for the next scheduled access review",
+        "Identify affected identities and applications, contain remaining access, replay lifecycle events idempotently and verify revocation and session termination",
+        "Delete the connector logs",
+        "Re-enable the terminated identities so the connector can process them"
+      ],
+      "answer_key": "B",
+      "explanation": "Containment and controlled replay restore lifecycle integrity while verification confirms access has actually been removed.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-123",
+      "prompt": "A privileged user authenticates successfully, but the device posture signal is stale. The policy engine allows access because no risk was returned. What should be corrected?",
+      "options": [
+        "Increase the user's password length",
+        "Change the application tile label",
+        "Define explicit stale/unknown signal handling and risk-based fallback so missing posture is not silently treated as compliant",
+        "Disable all device posture checks"
+      ],
+      "answer_key": "C",
+      "explanation": "Unknown signal state must be explicit and follow a defined risk policy rather than implicit allow.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-124",
+      "prompt": "A SAML signing certificate expires unexpectedly and users lose access to a critical application. What should the response team do?",
+      "options": [
+        "Disable signature validation on the application",
+        "Ask users to create local accounts",
+        "Replace the identity provider without testing",
+        "Restore a valid trusted signing configuration, coordinate metadata/certificate updates with the relying party and verify federation end to end"
+      ],
+      "answer_key": "D",
+      "explanation": "Recovery must restore cryptographic trust on both sides, not bypass signature validation.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-125",
+      "prompt": "An employee leaves, but a long-lived API token created for an integration under their identity continues to work. What is the correct remediation?",
+      "options": [
+        "Revoke or rotate the token, identify its dependent integration, transfer ownership to a managed service identity and verify least privilege",
+        "Leave the token active because the employee's account is disabled",
+        "Change only the employee's display name",
+        "Delete the employee's audit history"
+      ],
+      "answer_key": "A",
+      "explanation": "Non-human credentials need separate ownership and revocation; moving to a managed service identity prevents future dependency on a departing person.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-126",
+      "prompt": "A manager reports that a user was granted finance access through a nested group they were never intended to join. What should Entry operations investigate?",
+      "options": [
+        "Only whether the user has a finance job title",
+        "Group nesting, membership provenance, assignment rules and effective entitlement calculation; then revoke unintended access and test for similar cases",
+        "The user's browser version",
+        "Whether the finance application is popular"
+      ],
+      "answer_key": "B",
+      "explanation": "Nested group expansion can create unexpected entitlements; investigate provenance and the rule that produced access.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-127",
+      "prompt": "A customer wants to enforce urgent revocation of an administrator's access after suspected compromise. What should the incident lead verify?",
+      "options": [
+        "Only that the user's password was changed",
+        "Only that the account is hidden from the portal",
+        "Account disablement, active sessions, refresh/API tokens, delegated roles, connector credentials and downstream application grants",
+        "Whether the administrator has read the security policy"
+      ],
+      "answer_key": "C",
+      "explanation": "A compromised privileged identity may have multiple access paths beyond interactive login, all of which require containment.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-128",
+      "prompt": "A connector update begins creating duplicate users because a changed attribute mapping no longer matches existing target accounts. What is the safest response?",
+      "options": [
+        "Allow the duplicates and clean them up later",
+        "Disable all identity audit events",
+        "Delete the existing target accounts",
+        "Pause affected provisioning, roll back or correct the mapping, reconcile stable identifiers and validate against test fixtures before resuming"
+      ],
+      "answer_key": "D",
+      "explanation": "Containment prevents further duplicate creation while stable identity mapping is restored and tested.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-129",
+      "prompt": "A customer asks why an access request was approved even though the user lacked a required training status. What should the policy owner examine?",
+      "options": [
+        "Policy version, signal source/freshness, approval workflow and whether training status was actually configured as a decision condition",
+        "Only the user's password age",
+        "The colour of the request button",
+        "Whether the user has an active email address"
+      ],
+      "answer_key": "A",
+      "explanation": "The team must verify the intended policy and the evidence available at decision time rather than assume a control was configured.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-130",
+      "prompt": "A regional identity service is isolated during a network partition. Local users can still authenticate, but group membership data is several hours old. What should the service do?",
+      "options": [
+        "Treat all cached memberships as current indefinitely",
+        "Expose data freshness, apply bounded cache validity and risk-appropriate access behaviour, then reconcile with the authoritative source on recovery",
+        "Allow users to edit their cached group memberships",
+        "Disable all logging until connectivity returns"
+      ],
+      "answer_key": "B",
+      "explanation": "Bounded cache validity and explicit freshness prevent stale group state from becoming permanent authority.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-131",
+      "prompt": "A customer reports that an application still shows access after a successful deprovisioning API response. What should the engineer verify?",
+      "options": [
+        "That the HTTP status code was 200",
+        "That the user has logged out of the portal",
+        "The target application's effective account and role state, active sessions, asynchronous processing and any direct local grants",
+        "That the connector's configuration file exists"
+      ],
+      "answer_key": "C",
+      "explanation": "A successful API response may acknowledge a request rather than prove effective access removal.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-132",
+      "prompt": "An identity integration partner reports a suspected compromise of its connector credentials used across several customers. What should the service owner do?",
+      "options": [
+        "Wait for each customer to complain",
+        "Rotate only one customer's credentials",
+        "Keep the credentials active until the partner completes its investigation",
+        "Revoke the affected delegated credentials, assess all tenant scopes and actions, rotate secrets and coordinate customer-specific impact response"
+      ],
+      "answer_key": "D",
+      "explanation": "Shared delegated credentials create multi-tenant exposure and require coordinated containment and impact assessment.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
