@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft. Not approved, not imported and not available for live examinations. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored expert-level architecture draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-121",
+      "prompt": "A coordinated attack compromises a Flock update-signing service and attempts to distribute a malicious agent package. What should the incident commander prioritise?",
+      "options": [
+        "Suspend signing and distribution, activate key-compromise procedures, identify affected artifacts and versions, revoke compromised trust, preserve evidence and issue a verified recovery release",
+        "Continue distribution while investigating whether endpoints report issues",
+        "Disable signature validation to allow emergency updates",
+        "Delete signing logs to prevent further compromise"
+      ],
+      "answer_key": "A",
+      "explanation": "A signing compromise affects the product trust root. Contain distribution, revoke trust and establish a verified recovery path.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-123",
+      "prompt": "A customer reports that a compromised MSP technician used delegated access to change policies across several tenants. What is the correct response scope?",
+      "options": [
+        "Investigate only the tenant that first reported the change",
+        "Revoke the technician's identity and delegated sessions, identify every tenant in scope, preserve action evidence and coordinate tenant-specific incident response",
+        "Delete the MSP organisation to remove the audit trail",
+        "Ask each tenant to investigate independently without central containment"
+      ],
+      "answer_key": "B",
+      "explanation": "Delegated access creates cross-tenant blast radius. Containment and impact assessment must cover every customer in the identity's scope.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-125",
+      "prompt": "A Flock regional control plane becomes partitioned from the global authority, and both sides attempt policy updates. What should the platform do?",
+      "options": [
+        "Accept all changes and merge them later without review",
+        "Choose the region with the most endpoints",
+        "Fence the non-authoritative side from policy writes, preserve local operation within bounded policy validity and reconcile changes under controlled authority",
+        "Allow endpoints to select whichever policy they prefer"
+      ],
+      "answer_key": "C",
+      "explanation": "During a partition, clear write authority and fencing prevent split-brain policy changes while bounded local enforcement continues.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-127",
+      "prompt": "An enterprise reports that a threat actor disabled Flock on a group of critical servers using local administrator privileges. What should the incident lead do?",
+      "options": [
+        "Mark the servers as isolated because the agent is no longer active",
+        "Close alerts for the affected group",
+        "Wait for the next scheduled inventory scan",
+        "Treat the devices as potentially unprotected, contain through approved independent controls, preserve evidence and investigate tamper/offboarding signals"
+      ],
+      "answer_key": "D",
+      "explanation": "Agent absence is not protection. The response must account for the security visibility gap and use approved alternative containment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-129",
+      "prompt": "A major vulnerability in a shared Flock service could expose multiple tenants, but exploitation has not been confirmed. What is the best customer communication approach?",
+      "options": [
+        "Provide timely, evidence-based notice of potential exposure, affected scope, mitigations, uncertainty and update cadence without overstating confirmed compromise",
+        "Wait until every forensic question is resolved before notifying anyone",
+        "State that all tenants are compromised",
+        "Send only a generic marketing announcement"
+      ],
+      "answer_key": "A",
+      "explanation": "Communication should be prompt and accurate, distinguishing potential exposure from confirmed compromise and explaining mitigation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-131",
+      "prompt": "A customer discovers that an endpoint response action was executed without the required approval during an incident. What should the product owner do?",
+      "options": [
+        "Treat it as acceptable because the action was successful",
+        "Contain the workflow defect, preserve action and identity evidence, assess impact, correct authorization enforcement and review all similar actions",
+        "Delete the action record because approval was missing",
+        "Disable every response capability permanently"
+      ],
+      "answer_key": "B",
+      "explanation": "An approval bypass is a control failure even if the outcome appears beneficial; investigate and remediate the authorization path.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-133",
+      "prompt": "A global outage causes endpoint telemetry to be delayed by several hours. The dashboards still display the latest received posture as current. What is the key failure?",
+      "options": [
+        "A dashboard design preference",
+        "The endpoint inventory naming convention",
+        "Freshness and delayed-data semantics; reports must expose event age and stale/unknown state rather than imply current posture",
+        "The customer's firewall configuration"
+      ],
+      "answer_key": "C",
+      "explanation": "Delayed telemetry must not be represented as current state. Freshness is part of the security meaning of the report.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-135",
+      "prompt": "A threat actor obtains a valid endpoint credential and attempts to replay it from a different device. What should the incident team examine?",
+      "options": [
+        "Only the endpoint's hostname",
+        "Whether the credential contains enough characters",
+        "The colour of the authentication status indicator",
+        "Credential binding, token lifetime, device identity, replay detection, source context and revocation propagation"
+      ],
+      "answer_key": "D",
+      "explanation": "A valid credential can still be misused. Investigate binding and lifecycle controls and revoke exposed trust as necessary.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-137",
+      "prompt": "A customer asks whether Flock can safely restore endpoint management after a ransomware incident affecting its control plane. What must be validated before reconnection?",
+      "options": [
+        "Integrity of restored control-plane components, identity and key material, policy artifacts, audit evidence and endpoint credential lifecycle",
+        "Only that the web console loads",
+        "That the database server responds to ping",
+        "That the latest backup file exists"
+      ],
+      "answer_key": "A",
+      "explanation": "Recovery after compromise requires trust validation, not merely service availability.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-139",
+      "prompt": "An attacker manipulates DNS to redirect agents toward a rogue Flock management endpoint. What is the most important protection?",
+      "options": [
+        "Rely on the expected hostname alone",
+        "Strong authenticated server identity and certificate validation, with pinned or otherwise protected trust configuration and anti-downgrade controls",
+        "Allow agents to accept any certificate during network changes",
+        "Store the management endpoint only in a user-editable text file"
+      ],
+      "answer_key": "B",
+      "explanation": "DNS redirection must not be sufficient to impersonate the management service; endpoint authentication is critical.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-141",
+      "prompt": "A customer reports a sudden fleet-wide increase in unknown posture after a certificate rotation. What is the best expert response?",
+      "options": [
+        "Mark unknown devices as compliant to restore the dashboard",
+        "Roll back all certificates without checking the cause",
+        "Investigate trust-chain deployment and agent connectivity, preserve unknown status, validate rotation stages and use a controlled recovery plan",
+        "Disable certificate verification to restore heartbeats"
+      ],
+      "answer_key": "C",
+      "explanation": "Unknown posture should remain explicit while the team diagnoses certificate and connectivity state without weakening trust.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-143",
+      "prompt": "A product-wide incident reveals that the same privileged identity can approve, execute and erase the audit evidence of a response action. What systemic remediation is needed?",
+      "options": [
+        "Require the identity to use a longer password",
+        "Add a warning banner to the audit page",
+        "Ask administrators to self-report any misuse",
+        "Redesign separation of duties, privileged identity lifecycle and independently protected audit storage, then validate with adversarial tests"
+      ],
+      "answer_key": "D",
+      "explanation": "The incident exposes a systemic concentration of authority. Independent controls must separate action, approval and evidence custody.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level scenario draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
