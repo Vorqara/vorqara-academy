@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 108,
+    "total": 120,
     "technical": 60,
-    "architecture": 48,
+    "architecture": 60,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 27,
-      "B": 27,
-      "C": 27,
-      "D": 27
+      "A": 30,
+      "B": 30,
+      "C": 30,
+      "D": 30
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2291,6 +2291,258 @@
       ],
       "answer_key": "D",
       "explanation": "Shadow evaluation provides evidence about detection quality before production enforcement.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-109",
+      "prompt": "A customer requires a defensible chain from raw telemetry through parser, detection rule, case and response action. What architecture is strongest?",
+      "options": [
+        "Immutable source events and versioned transformations linked by stable IDs to rule evaluation, case lifecycle, approval and response evidence",
+        "A single mutable alert record",
+        "A dashboard screenshot",
+        "A manual incident spreadsheet"
+      ],
+      "answer_key": "A",
+      "explanation": "End-to-end provenance supports reproducible investigations and audit of every decision.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-110",
+      "prompt": "A customer wants to ensure that an external SOAR platform cannot change Beacon detection rules. What should be enforced?",
+      "options": [
+        "A shared administrator token",
+        "Separate read/event and action permissions from rule administration, with scoped service identity and backend authorization",
+        "A hidden rule editor",
+        "A contract clause only"
+      ],
+      "answer_key": "B",
+      "explanation": "SOAR integration should not gain policy administration authority unless explicitly required and separately approved.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-111",
+      "prompt": "A customer needs to detect cross-region attacks while keeping raw event payloads in their source regions. What should Beacon use?",
+      "options": [
+        "Global replication of all raw events",
+        "Manual daily reports",
+        "Federated entity and indicator correlation over minimised metadata with regional evidence retrieval",
+        "A shared global analyst account"
+      ],
+      "answer_key": "C",
+      "explanation": "Metadata correlation can identify cross-region patterns without transferring raw evidence.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-112",
+      "prompt": "A customer wants to guarantee that a detection rule update cannot create destructive response actions without approval. What should the architecture do?",
+      "options": [
+        "Allow rules to invoke actions directly",
+        "Use a shared service account",
+        "Rely on the rule author's training",
+        "Separate detection from response, require approved playbook mapping, action-specific authorization and human approval for high-impact actions"
+      ],
+      "answer_key": "D",
+      "explanation": "A rule update should not silently gain authority to execute consequential response.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-113",
+      "prompt": "A Beacon deployment needs to support customer-controlled encryption keys for raw events and case evidence. What is essential?",
+      "options": [
+        "Tenant-scoped key provider integration, cryptographic separation, rotation and recovery with no vendor access to plaintext by default",
+        "A global encryption key",
+        "A key stored in browser local storage",
+        "Plaintext storage with role-based access"
+      ],
+      "answer_key": "A",
+      "explanation": "Customer key custody must be enforced at storage and retrieval boundaries.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-114",
+      "prompt": "A customer wants to prevent a parser bug from silently dropping security events. What should be implemented?",
+      "options": [
+        "Ignore malformed events",
+        "Schema validation, raw event retention, parser error metrics, quarantine and coverage alerts with reprocessing support",
+        "Delete the source after repeated errors",
+        "Mark the source healthy if it sends any data"
+      ],
+      "answer_key": "B",
+      "explanation": "Parser failures should be visible and recoverable, not silently treated as successful ingestion.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-115",
+      "prompt": "A customer requires an independent audit trail for analyst changes to alert severity and case status. What should Beacon retain?",
+      "options": [
+        "Only the latest status",
+        "A text note",
+        "Original and revised values, actor, timestamp, rationale, approval where required and immutable change history",
+        "A screenshot of the case"
+      ],
+      "answer_key": "C",
+      "explanation": "Analyst actions should be attributable and historical decisions should remain reconstructable.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-116",
+      "prompt": "A customer wants to isolate a compromised regional collector fleet without losing buffered evidence. What should happen?",
+      "options": [
+        "Delete the fleet and its logs",
+        "Allow it to keep sending events",
+        "Disable regional authentication",
+        "Revoke collector identities and network routes, preserve signed local buffers, validate and replay evidence through trusted ingestion after containment"
+      ],
+      "answer_key": "D",
+      "explanation": "Containment should stop the compromised source while preserving evidence for later validation.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-117",
+      "prompt": "A customer wants to integrate Beacon with a corporate service catalog to improve alert prioritisation. What should be mapped?",
+      "options": [
+        "Stable asset and service identifiers, ownership, business criticality, environment and dependency relationships with freshness",
+        "Only server hostnames",
+        "Employee names",
+        "A free-text service description"
+      ],
+      "answer_key": "A",
+      "explanation": "Service context improves prioritisation when identifiers and ownership are reliable.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-118",
+      "prompt": "A customer needs to support high availability for detection during a database failover. What should be designed?",
+      "options": [
+        "One application server",
+        "Replicated durable event and detection state, idempotent replay, health-based failover and tested recovery objectives",
+        "A dashboard backup",
+        "Manual event exports"
+      ],
+      "answer_key": "B",
+      "explanation": "Detection continuity depends on recoverable processing state and safe replay.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-119",
+      "prompt": "A customer wants to keep evidence local but provide auditors with a verifiable global incident timeline. What should be exposed?",
+      "options": [
+        "Raw log copies in a shared bucket",
+        "A manual email",
+        "Integrity-protected event references, timestamps, parser/rule provenance and minimised metadata with authorised local retrieval",
+        "A global administrator account"
+      ],
+      "answer_key": "C",
+      "explanation": "Auditors can verify chronology and provenance without broad raw evidence transfer.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-120",
+      "prompt": "A Beacon service must support safe schema evolution without breaking customer detection rules. What should be used?",
+      "options": [
+        "Unversioned field changes",
+        "Delete old fields immediately",
+        "Allow every tenant to change canonical schema",
+        "Versioned schemas, compatibility contracts, deprecation windows, parser tests and rule impact analysis"
+      ],
+      "answer_key": "D",
+      "explanation": "Schema versioning and compatibility protect detection semantics during evolution.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
