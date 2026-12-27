@@ -1,0 +1,4 @@
+import {NextRequest,NextResponse} from "next/server";
+const URL=process.env.NEXT_PUBLIC_SUPABASE_URL!,KEY=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
+async function query(path:string){const r=await fetch(URL+"/rest/v1/"+path,{headers:{apikey:KEY,Authorization:"Bearer "+KEY},cache:"no-store"});if(!r.ok)throw new Error("Course catalogue unavailable");return r.json();}
+export async function GET(_req:NextRequest,{params}:{params:Promise<{slug:string}>}){const {slug}=await params;const rows=await query("courses?select=id,slug,title,summary,track,level,estimated_minutes,products(name,slug),course_modules(id,title,description,sort_order,lessons(id,title,content_md,sort_order,estimated_minutes,is_preview))&slug=eq."+encodeURIComponent(slug)+"&status=eq.published");if(!rows.length)return NextResponse.json({error:"Course not found or not yet published."},{status:404});return NextResponse.json({course:rows[0]});}
