@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 96,
+    "total": 108,
     "technical": 60,
     "architecture": 24,
-    "scenario": 12,
+    "scenario": 24,
     "answer_key_distribution": {
-      "A": 25,
-      "B": 24,
-      "C": 24,
-      "D": 23
+      "A": 28,
+      "B": 27,
+      "C": 27,
+      "D": 26
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -2048,6 +2048,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000097-f20c-4a01-9a01-000000000097",
+      "prompt": "During a ransomware investigation, a Flock isolation action is requested for a business-critical server, but the server’s owner disputes the impact. The configured incident policy requires incident-commander approval. What is the correct response?",
+      "options": [
+        "Preserve the alert and evidence, obtain the configured approval, communicate operational impact and execute only the supported authorised action",
+        "Allow the analyst to bypass approval because the incident is urgent",
+        "Disable the server’s network interface manually through an undocumented remote command",
+        "Close the alert until the server owner agrees"
+      ],
+      "answer_key": "A",
+      "explanation": "The response must follow the customer’s approval policy while coordinating business impact and retaining evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000098-f20c-4a01-9a01-000000000098",
+      "prompt": "After a regional network outage, thousands of endpoints reconnect simultaneously and overwhelm the Flock management service. What should the service architect prioritise?",
+      "options": [
+        "Increase client retry frequency so every endpoint reconnects immediately",
+        "Use bounded exponential backoff with jitter, capacity controls and queue monitoring, then validate recovery under load",
+        "Disable endpoint authentication temporarily",
+        "Drop all policy acknowledgements until the fleet is stable"
+      ],
+      "answer_key": "B",
+      "explanation": "Controlled retries and observable queue management prevent a reconnect storm from amplifying an outage.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000099-f20c-4a01-9a01-000000000099",
+      "prompt": "A customer discovers that an MSP technician viewed an endpoint record outside the technician’s assigned customer scope. What is the most appropriate incident classification and response?",
+      "options": [
+        "Treat it as a cosmetic interface issue",
+        "Ask the technician to promise not to repeat it",
+        "Treat it as a potential authorisation boundary breach, contain access, preserve audit evidence and investigate server-side scope enforcement",
+        "Delete the technician’s account and erase its activity history"
+      ],
+      "answer_key": "C",
+      "explanation": "Cross-customer access is a potential security boundary failure and must be investigated with evidence preserved.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000100-f20c-4a01-9a01-000000000100",
+      "prompt": "A security operations team reports that an endpoint is marked isolated in the console, but the host remains reachable. What should the incident lead do?",
+      "options": [
+        "Assume the host is isolated because the UI shows the requested state",
+        "Repeat the isolation action continuously",
+        "Close the incident because the control request was accepted",
+        "Distinguish requested, accepted, applied and verified states; inspect authenticated acknowledgements and use the customer’s approved containment procedure"
+      ],
+      "answer_key": "D",
+      "explanation": "A requested action is not proof of enforcement. The team must verify actual state and respond safely to uncertainty.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000101-f20c-4a01-9a01-000000000101",
+      "prompt": "A customer’s monthly posture report shows 100% compliance, but a review finds that several Linux endpoints have unsupported signal collectors. What should the product owner conclude?",
+      "options": [
+        "The report is misleading if unsupported signals were counted as compliant; correct the state model and reassess the affected population",
+        "The report is valid because unsupported means compliant",
+        "Remove all Linux endpoints from reporting without disclosure",
+        "Change the report date to the previous month"
+      ],
+      "answer_key": "A",
+      "explanation": "Unsupported or unknown evidence must not be represented as compliance; reporting semantics need correction and transparent reassessment.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000102-f20c-4a01-9a01-000000000102",
+      "prompt": "A new Flock release passes testing in one region but fails package verification in another region’s mirror. What should release management do?",
+      "options": [
+        "Ask administrators in the affected region to disable verification",
+        "Stop distribution from the affected path, validate artifact provenance and mirror integrity, and resume only after verified recovery",
+        "Publish the package through an untrusted personal storage account",
+        "Assume regional network latency caused a false failure"
+      ],
+      "answer_key": "B",
+      "explanation": "A signature or integrity failure is a release trust issue until proven otherwise; distribution should halt pending validation.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000103-f20c-4a01-9a01-000000000103",
+      "prompt": "A customer asks Vorqara support to export raw endpoint process telemetry for an investigation, but the contract restricts support access to metadata unless explicitly approved. What should support do?",
+      "options": [
+        "Export the raw telemetry because the request came from a customer administrator",
+        "Use a colleague’s account with broader privileges",
+        "Explain the restriction, request the required customer authorisation and provide only the permitted minimised evidence until approval is recorded",
+        "Send the data to a personal email address for faster review"
+      ],
+      "answer_key": "C",
+      "explanation": "Support must follow contractual data boundaries and obtain explicit authority before accessing restricted telemetry.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000104-f20c-4a01-9a01-000000000104",
+      "prompt": "A bank’s security team finds that a former employee’s account remains active in the Flock console after departure. What is the best response?",
+      "options": [
+        "Wait for the next quarterly access review",
+        "Rename the account to indicate that the employee left",
+        "Share the account with the replacement employee",
+        "Disable the account and revoke sessions/credentials through the approved offboarding process, then review recent activity and related access"
+      ],
+      "answer_key": "D",
+      "explanation": "Offboarding requires prompt revocation and a review of activity, not account reuse or delayed remediation.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000105-f20c-4a01-9a01-000000000105",
+      "prompt": "A customer’s endpoint fleet includes remote laptops that may remain offline for weeks. The customer wants assurance that expired policies are not silently treated as current. What should the architect recommend?",
+      "options": [
+        "Define policy freshness and expiry semantics, preserve last-known state with its timestamp, and require authenticated reconciliation on reconnection",
+        "Allow every offline endpoint to extend its own policy validity indefinitely",
+        "Delete offline devices automatically after one day",
+        "Display all cached policies as current regardless of age"
+      ],
+      "answer_key": "A",
+      "explanation": "Offline state should remain explicit, bounded and timestamped; reconnection must reconcile against current authority.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000106-f20c-4a01-9a01-000000000106",
+      "prompt": "A Flock-to-SIEM integration begins producing duplicate incidents after a receiver outage. The customer is considering disabling retries. What is the best remediation?",
+      "options": [
+        "Disable delivery acknowledgements and accept event loss",
+        "Implement stable event IDs and idempotent receiver processing, then test retry and replay behaviour",
+        "Generate a new event ID every time the sender retries",
+        "Grant the SIEM unrestricted database access"
+      ],
+      "answer_key": "B",
+      "explanation": "Idempotency preserves reliable delivery without duplicating downstream incident records.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000107-f20c-4a01-9a01-000000000107",
+      "prompt": "An enterprise rollout reaches 97% deployment, but all remaining failures are on systems supporting payment processing. What should the programme manager report?",
+      "options": [
+        "Declare success because the percentage is above the agreed average",
+        "Exclude payment systems from the deployment report",
+        "Report the rollout as incomplete against critical-asset coverage, prioritise root-cause resolution and obtain explicit risk acceptance for any exception",
+        "Mark failed endpoints as deployed to close the project"
+      ],
+      "answer_key": "C",
+      "explanation": "Critical-asset coverage matters more than a high aggregate percentage; exceptions require transparent risk handling.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000108-f20c-4a01-9a01-000000000108",
+      "prompt": "A customer requests that Flock automatically run arbitrary PowerShell commands whenever a detection rule fires. How should the product/security architect respond?",
+      "options": [
+        "Enable unrestricted command execution for tenant administrators",
+        "Allow scripts to run without audit if they are signed",
+        "Implement a hidden support-only command interface",
+        "Reject arbitrary execution and propose narrowly defined, allowlisted response actions with least privilege, approvals where required and complete auditability"
+      ],
+      "answer_key": "D",
+      "explanation": "Unrestricted remote command execution exceeds the approved product boundary; response capabilities must be constrained and governed.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
