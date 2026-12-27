@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 84,
+    "total": 96,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 21,
-      "B": 21,
-      "C": 21,
-      "D": 21
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1787,6 +1787,258 @@
       ],
       "answer_key": "D",
       "explanation": "Audit evidence must show what was scanned, under which rules and what decisions were made, with integrity controls.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-085",
+      "prompt": "A Forge deployment must support multiple business units with separate repository permissions and shared enterprise reporting. What architecture is suitable?",
+      "options": [
+        "Hierarchical organisation and project scopes with delegated roles, tenant-aware data access and governed aggregate reporting",
+        "A single global repository credential",
+        "Separate isolated products with no shared governance",
+        "A shared database account for every developer"
+      ],
+      "answer_key": "A",
+      "explanation": "Hierarchical scopes support local ownership without sacrificing enterprise-level oversight or isolation.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-086",
+      "prompt": "A customer requires private repository scanning without allowing Forge to store source code. Which capability is needed?",
+      "options": [
+        "A requirement to upload source archives manually",
+        "Customer-side scanner execution with scoped repository access and a secure channel for minimised findings and provenance",
+        "A shared source mirror in the vendor environment",
+        "A public code paste service"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer-side execution can keep source within the customer boundary while still sharing actionable results.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-087",
+      "prompt": "A scanning engine is upgraded and changes the meaning of several detection rules. What should Forge preserve?",
+      "options": [
+        "Only the latest finding state",
+        "The developer who clicked rescan",
+        "Scanner and rule versions, configuration, historical results and mapping to the artifact so results remain explainable",
+        "The build server's hostname"
+      ],
+      "answer_key": "C",
+      "explanation": "Versioned scan provenance is necessary to explain why findings changed between runs.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-088",
+      "prompt": "An enterprise wants a central risk view across source repositories, containers and cloud infrastructure. What is the most important correlation key?",
+      "options": [
+        "The developer's display name",
+        "The project's colour",
+        "A common severity label only",
+        "Stable asset, component and artifact identifiers that link findings to source, build and deployment context"
+      ],
+      "answer_key": "D",
+      "explanation": "Stable technical identifiers allow findings to be correlated across different parts of the software lifecycle.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-089",
+      "prompt": "A Forge worker crashes while analysing a large repository. What should the platform do?",
+      "options": [
+        "Record the failed job, clean up the isolated worker, preserve partial diagnostic metadata and retry under bounded resource and retry policy",
+        "Mark the scan complete",
+        "Reuse the crashed worker for another tenant",
+        "Delete the repository"
+      ],
+      "answer_key": "A",
+      "explanation": "Worker failure should be contained and observable, with safe cleanup and controlled retry.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-090",
+      "prompt": "A customer asks for a release policy that blocks only exploitable critical findings in production dependencies. What should be configured?",
+      "options": [
+        "Block every informational finding",
+        "A policy combining severity, exploitability, dependency scope and production reachability, with approved exceptions and audit",
+        "Ignore transitive dependencies",
+        "Let each developer decide whether to release"
+      ],
+      "answer_key": "B",
+      "explanation": "Release policy should reflect risk context and make the decision criteria transparent and enforceable.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-091",
+      "prompt": "A security analyst changes a finding's severity manually. What should Forge record?",
+      "options": [
+        "Only the new severity",
+        "Nothing if the analyst is senior",
+        "Original and adjusted severity, rationale, evidence, actor, timestamp and approval or review state",
+        "Only the analyst's department"
+      ],
+      "answer_key": "C",
+      "explanation": "Severity overrides affect prioritisation and must preserve original evidence and decision provenance.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-092",
+      "prompt": "A company wants to ensure security scans cannot read deployment secrets from CI environments. What is the strongest control?",
+      "options": [
+        "Use the same runner for every pipeline",
+        "Store secrets in the repository",
+        "Allow all scan steps to inherit the full CI environment",
+        "Run scanners with a minimal environment and isolated credentials, explicitly excluding deployment secrets and privileged tokens"
+      ],
+      "answer_key": "D",
+      "explanation": "Scanning jobs should not inherit secrets they do not need; isolation limits impact from untrusted code or tooling.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-093",
+      "prompt": "A customer wants Forge to scan generated API specifications and identify insecure endpoints. Which capability is relevant?",
+      "options": [
+        "API specification analysis and policy checks for authentication, authorisation, data exposure and insecure operations",
+        "Identity access reviews",
+        "Privileged password rotation",
+        "Endpoint device isolation"
+      ],
+      "answer_key": "A",
+      "explanation": "API specification analysis can identify design-level security gaps before implementation or release.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-094",
+      "prompt": "A vulnerability finding is fixed in the main branch but remains open in an older release branch. What should Forge show?",
+      "options": [
+        "Close all instances because one branch is fixed",
+        "Branch- and artifact-specific finding status, remediation commit and remaining affected release versions",
+        "Delete the old branch from the repository",
+        "Change the finding owner"
+      ],
+      "answer_key": "B",
+      "explanation": "Findings must be tracked per affected code line or artifact; a fix in one branch does not remediate every release.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-095",
+      "prompt": "A customer wants to compare security posture before and after a release. What data should Forge retain?",
+      "options": [
+        "Only the current vulnerability count",
+        "Only the release date",
+        "Versioned scan results and policy context linked to source and artifact versions, with comparable metrics",
+        "A manually written summary"
+      ],
+      "answer_key": "C",
+      "explanation": "Trend analysis requires comparable historical results and clear context for tool or policy changes.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-096",
+      "prompt": "A new scanning integration requires access to repository webhooks. What should the security architect ensure?",
+      "options": [
+        "Use a personal administrator token with no expiry",
+        "Allow webhook payloads from any source",
+        "Store webhook secrets in a public configuration file",
+        "Validate webhook signatures, scope repository permissions, protect secrets and make event processing idempotent"
+      ],
+      "answer_key": "D",
+      "explanation": "Webhook integrations must authenticate events and constrain permissions while handling duplicate delivery safely.",
       "domain": "architecture",
       "difficulty": "associate",
       "review_status": "draft",
