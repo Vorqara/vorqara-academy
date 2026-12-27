@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 36,
-    "technical": 36,
+    "total": 48,
+    "technical": 48,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 9,
-      "B": 9,
-      "C": 9,
-      "D": 9
+      "A": 12,
+      "B": 12,
+      "C": 12,
+      "D": 12
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -779,6 +779,258 @@
       ],
       "answer_key": "D",
       "explanation": "Historical decision explanation requires the exact policy version and context used at the time.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-037",
+      "prompt": "An enterprise discovers that a tenant administrator can export identity data from another tenant by changing a tenant ID in the request. What is the expert remediation?",
+      "options": [
+        "Enforce authenticated tenant context and object-level authorization server-side for every query/export path, then test identifier tampering and review exposure logs",
+        "Randomise tenant IDs only",
+        "Hide the tenant selector in the UI",
+        "Require users to change passwords"
+      ],
+      "answer_key": "A",
+      "explanation": "Tenant context must be derived from trusted authorization and enforced on every path; obscurity does not prevent cross-tenant access.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-038",
+      "prompt": "A customer wants to guarantee that identity provisioning cannot create privilege escalation through untrusted source attributes. What control is essential?",
+      "options": [
+        "Allow all source attributes to drive roles",
+        "Validate attribute provenance and allowed values, separate authoritative from user-editable attributes, and constrain policy mappings with review and tests",
+        "Let users edit their own job codes",
+        "Trust any attribute received over HTTPS"
+      ],
+      "answer_key": "B",
+      "explanation": "Transport security does not make an attribute authoritative; privilege-driving data needs provenance and validation.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-039",
+      "prompt": "A customer needs to process millions of identity lifecycle events while meeting urgent revocation objectives. What architecture is most suitable?",
+      "options": [
+        "A single synchronous API call for every event",
+        "One unbounded queue without tenant isolation",
+        "Partitioned, tenant-aware event processing with priority for revocations, idempotency, backpressure and end-to-end service objectives",
+        "Drop all events during peak load"
+      ],
+      "answer_key": "C",
+      "explanation": "Large-scale lifecycle processing requires controlled partitioning, prioritisation and resilience without losing events.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-040",
+      "prompt": "A customer requires that a compromised application cannot use its connector to change authoritative HR attributes. What is the correct boundary?",
+      "options": [
+        "Allow application connectors to update all identity sources",
+        "Use a shared directory administrator token",
+        "Let applications modify HR data when users are signed in",
+        "Separate read/provisioning scopes from authoritative source write authority and enforce narrow service permissions"
+      ],
+      "answer_key": "D",
+      "explanation": "Connectors should not possess authority to modify the authoritative identity source unless explicitly required and governed.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-041",
+      "prompt": "A customer wants to revoke an external partner's trust relationship after a suspected partner compromise. What must be considered beyond disabling the partner record?",
+      "options": [
+        "Issuer trust, signing keys, active tokens/sessions, delegated roles, cached metadata and all tenant/application access paths",
+        "Only the partner's display name",
+        "Only the partner's email domain",
+        "Whether the partner can still see the public website"
+      ],
+      "answer_key": "A",
+      "explanation": "Trust termination must invalidate active cryptographic and authorization paths, not just remove a directory object.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-042",
+      "prompt": "A customer reports that an access decision was made using a device signal from the wrong device. What is the likely design weakness?",
+      "options": [
+        "A short token lifetime",
+        "Insufficient binding between device identity and the posture assertion, or inadequate provenance validation",
+        "A missing employee phone number",
+        "An outdated application logo"
+      ],
+      "answer_key": "B",
+      "explanation": "Device posture must be cryptographically and logically bound to the requesting device and authenticated context.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-043",
+      "prompt": "An enterprise wants to ensure that service identity credentials cannot be extracted from connector logs or crash dumps. Which controls are appropriate?",
+      "options": [
+        "Store credentials in command-line arguments",
+        "Print secrets only in debug mode",
+        "Use protected secret delivery, redaction, memory minimisation, secure crash handling and automated secret-scanning tests",
+        "Include credentials in error messages for easier support"
+      ],
+      "answer_key": "C",
+      "explanation": "Secret protection must cover runtime handling, diagnostics and automated detection, not just encrypted storage.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-044",
+      "prompt": "A customer requires that a policy engine's emergency override cannot remain active indefinitely. What should Entry enforce?",
+      "options": [
+        "A warning message after 30 days",
+        "A note in the administrator handbook",
+        "An email reminder to the approver",
+        "Server-enforced expiry, bounded scope, explicit approval, automatic reversion and post-use review with audit evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Emergency overrides need technical expiry and reversion, not merely administrative reminders.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-045",
+      "prompt": "A customer wants to verify that a user's application permissions match their approved role after a role mapping change. What is the best test?",
+      "options": [
+        "Compare expected entitlement mapping with target-side effective permissions, including inherited and direct grants, then reconcile differences",
+        "Check only that the role name appears in the portal",
+        "Ask the user whether access works",
+        "Check only the provisioning API response"
+      ],
+      "answer_key": "A",
+      "explanation": "Effective permissions must be checked in the target, including access paths that may bypass central mappings.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-046",
+      "prompt": "A customer experiences a partial database restore that recovers identity records but not access review evidence. What should the recovery design include?",
+      "options": [
+        "Treat the review evidence as optional",
+        "Consistent backup and restore coverage for identity state, policy history and audit evidence, with integrity verification and recovery objectives",
+        "Recreate old approvals manually without provenance",
+        "Delete the review feature"
+      ],
+      "answer_key": "B",
+      "explanation": "Identity governance evidence is part of the critical system state and must be recoverable and verifiable.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-047",
+      "prompt": "A customer wants to apply data minimisation to identity analytics while retaining useful security monitoring. What should the design do?",
+      "options": [
+        "Copy all identity attributes into a global data lake",
+        "Remove all audit data",
+        "Classify event fields, retain only purpose-necessary attributes, pseudonymise where appropriate and govern regional access and retention",
+        "Allow analysts to decide which personal fields to export"
+      ],
+      "answer_key": "C",
+      "explanation": "Data minimisation preserves required security signals while limiting personal data exposure and access.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-048",
+      "prompt": "An identity platform's policy engine depends on a third-party service that experiences latency spikes. What resilience pattern is best?",
+      "options": [
+        "Make every access decision wait indefinitely",
+        "Retry synchronously without a timeout",
+        "Allow the external service to bypass policy",
+        "Use bounded timeouts, cached trusted signals where valid, circuit breakers and explicit fail-safe outcomes based on resource sensitivity"
+      ],
+      "answer_key": "D",
+      "explanation": "External dependencies should be bounded and degrade predictably rather than cascading failures into identity decisions.",
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
