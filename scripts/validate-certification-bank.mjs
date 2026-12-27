@@ -23,7 +23,7 @@ const statuses = { technical_passed: 0, owner_pending: 0, sme_pending: 0, fully_
 questions.forEach((q, i) => {
   const label = `Question ${i + 1}`;
   if (typeof q.prompt !== "string" || q.prompt.trim().length < 15) errors.push(`${label}: prompt missing or too short`);
-  const normalised = (q.prompt || "").trim().toLowerCase().replace(/\\s+/g, " ");
+  const normalised = (q.prompt || "").trim().toLowerCase().replace(/\s+/g, " ");
   if (prompts.has(normalised)) errors.push(`${label}: duplicate prompt`);
   prompts.add(normalised);
   if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some(v => typeof v !== "string" || !v.trim())) errors.push(`${label}: must have four non-empty options`);
