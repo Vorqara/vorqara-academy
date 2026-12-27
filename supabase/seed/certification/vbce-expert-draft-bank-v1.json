@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 84,
+    "total": 96,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 21,
-      "B": 21,
-      "C": 21,
-      "D": 21
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1787,6 +1787,258 @@
       ],
       "answer_key": "D",
       "explanation": "Regional action boundaries prevent one compromised control plane from automatically controlling every region.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-085",
+      "prompt": "A customer requires Beacon to provide global incident command while each region retains authority over response execution and evidence custody. What architecture is strongest?",
+      "options": [
+        "Federated incident coordination with shared case metadata and stable entity IDs, regional evidence stores and region-controlled action brokers",
+        "A single global administrator controlling all actions",
+        "Independent regional systems with no correlation",
+        "Global replication of all raw evidence"
+      ],
+      "answer_key": "A",
+      "explanation": "Federated command supports coordination without centralising regional authority or raw evidence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-086",
+      "prompt": "A customer wants to ensure that a compromised detection rule cannot suppress alerts from unrelated tenants. What should be implemented?",
+      "options": [
+        "One global editable rule file",
+        "Tenant-scoped rule storage and execution, protected global baselines, isolated data access and cross-tenant negative tests",
+        "A warning in the rule editor",
+        "A shared administrator role"
+      ],
+      "answer_key": "B",
+      "explanation": "Tenant isolation must cover rule execution and data scope, not just storage.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-087",
+      "prompt": "A Beacon platform must maintain reliable alert ordering across regions with clock drift and asynchronous replication. What should it use?",
+      "options": [
+        "Local timestamps only",
+        "Arrival order only",
+        "Durable event sequence, source and arrival timestamps, clock-quality metadata and explicit reconciliation semantics",
+        "Manual analyst notes"
+      ],
+      "answer_key": "C",
+      "explanation": "Distributed event order requires multiple time references and durable sequence information.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-088",
+      "prompt": "A customer requires that a response action cannot be executed if the case was closed or superseded after approval. What should the action broker validate?",
+      "options": [
+        "Only the playbook name",
+        "The user's display name",
+        "The alert severity",
+        "Current case and target state, approval freshness, unique action ID, policy version and idempotency state at execution time"
+      ],
+      "answer_key": "D",
+      "explanation": "Action authority must be revalidated at the enforcement boundary.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-089",
+      "prompt": "A customer wants to integrate Beacon with a third-party identity platform but keep identity authority separate. What is the strongest model?",
+      "options": [
+        "Federated event and identity contracts with issuer validation, stable subject mapping, scoped API permissions and clear ownership of identity lifecycle",
+        "A shared identity administrator account",
+        "Direct access to the identity database",
+        "Trust any signed token"
+      ],
+      "answer_key": "A",
+      "explanation": "Federation requires issuer and subject validation while preserving distinct authority boundaries.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-090",
+      "prompt": "A customer wants to ensure that global threat analytics cannot retrieve raw regional evidence. What should be enforced?",
+      "options": [
+        "A global analyst role",
+        "Metadata-only analytics APIs with region-aware evidence retrieval and backend authorization on every query/export",
+        "A UI filter",
+        "A shared object-storage bucket"
+      ],
+      "answer_key": "B",
+      "explanation": "Global analytics should use minimised metadata and leave raw evidence access to authorised regional paths.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-091",
+      "prompt": "A Beacon platform needs to support secure parser updates without breaking existing customer rules. What is the strongest lifecycle?",
+      "options": [
+        "Replace parsers in place without versioning",
+        "Delete old schemas",
+        "Versioned parser/schema releases, compatibility tests, dependent-rule impact analysis, staged rollout and rollback",
+        "Allow each tenant to modify parser code in production"
+      ],
+      "answer_key": "C",
+      "explanation": "Parser changes affect event semantics and must be versioned and tested against dependent detections.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-092",
+      "prompt": "A customer wants to recover one region after a compromise without trusting its previous rule and collector state. What should be validated?",
+      "options": [
+        "Only the database backup",
+        "The dashboard URL",
+        "The region's IP address",
+        "Trusted binaries and signing roots, collector identities, parser/rule versions, revocation state and integrity of buffered evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Regional recovery must re-establish trust in both processing configuration and evidence sources.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-093",
+      "prompt": "A customer requires a proof that no event data crossed a regional boundary during a network incident. What should be examined?",
+      "options": [
+        "Egress telemetry, routing and storage configuration, export logs, service identities and independent network controls",
+        "A policy document",
+        "A dashboard screenshot",
+        "The number of collectors"
+      ],
+      "answer_key": "A",
+      "explanation": "Residency proof needs technical evidence of actual data movement and enforced network boundaries.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-094",
+      "prompt": "A customer wants to prevent a custom response playbook from changing its own approval requirements. What is appropriate?",
+      "options": [
+        "Let playbooks edit global policy",
+        "Separate playbook execution from policy administration, with signed policy and approval authority outside the playbook runtime",
+        "A shared service account",
+        "A warning message"
+      ],
+      "answer_key": "B",
+      "explanation": "Playbooks should execute approved actions, not rewrite the policy that governs them.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-095",
+      "prompt": "A customer requires a forensic case to remain verifiable after migration to a different storage provider. What should Beacon preserve?",
+      "options": [
+        "Only the case title",
+        "A storage URL",
+        "Integrity manifests, source event references, parser/rule provenance, export history and verification keys independent of storage provider",
+        "A screenshot"
+      ],
+      "answer_key": "C",
+      "explanation": "Evidence provenance and integrity should survive storage migration.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-096",
+      "prompt": "A customer wants to use a customer-managed HSM for Beacon evidence encryption. What should the product provide?",
+      "options": [
+        "One vendor-held master key",
+        "Plaintext event processing in a shared service",
+        "A key stored in the browser",
+        "Provider abstraction with scoped cryptographic operations, key versioning, recovery, audit and fail-safe behaviour"
+      ],
+      "answer_key": "D",
+      "explanation": "Customer HSM integration needs a governed key lifecycle and reliable failure semantics.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
