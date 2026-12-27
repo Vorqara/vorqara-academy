@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 140,
+    "total": 144,
     "technical": 60,
     "architecture": 60,
-    "scenario": 20,
+    "scenario": 24,
     "answer_key_distribution": {
-      "A": 35,
-      "B": 35,
-      "C": 35,
-      "D": 35
+      "A": 36,
+      "B": 36,
+      "C": 36,
+      "D": 36
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2963,6 +2963,90 @@
       ],
       "answer_key": "D",
       "explanation": "Revoking vault access alone may not revoke copied target credentials; target-side trust must be removed and checked.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-141",
+      "prompt": "An administrator approves a request for a production secret but the requester's identity is disabled before retrieval. What should Keybox do?",
+      "options": [
+        "Re-check identity status at retrieval time and deny access when the requester is no longer authorised",
+        "Honor the approval forever",
+        "Allow access from a known IP address",
+        "Create a replacement account automatically"
+      ],
+      "answer_key": "A",
+      "explanation": "The access decision must be current at the point of enforcement, not rely solely on an earlier approval.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-142",
+      "prompt": "A service owner reports that an application failed immediately after a scheduled credential rotation. Which evidence is most useful?",
+      "options": [
+        "The vault home page colour",
+        "Rotation timeline, connector response, target account state, dependent service logs and credential version used by the application",
+        "The number of vault folders",
+        "The engineer's browser history"
+      ],
+      "answer_key": "B",
+      "explanation": "Correlating the vault operation with target and application state identifies where the rotation workflow failed.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-143",
+      "prompt": "A user attempts to check out a secret outside their approved maintenance window. What should happen?",
+      "options": [
+        "Allow checkout and notify the owner later",
+        "Extend the window automatically",
+        "Deny the request or require a new approval for a valid window, while recording the policy decision",
+        "Reveal the secret but block the session"
+      ],
+      "answer_key": "C",
+      "explanation": "Time-window restrictions must be enforced before secret disclosure or session launch.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-144",
+      "prompt": "An organisation discovers a shared privileged password in an old runbook that is still used by a support team. What is the best response?",
+      "options": [
+        "Keep it because it is documented",
+        "Move the runbook to a restricted folder only",
+        "Ask the team to memorise the password",
+        "Replace the shared secret with managed named access where possible, rotate the exposed credential and update the operational procedure"
+      ],
+      "answer_key": "D",
+      "explanation": "Documentation controls do not compensate for unmanaged shared credentials; change the access pattern and rotate the secret.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
