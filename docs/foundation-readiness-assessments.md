@@ -38,7 +38,7 @@ The result is stored against the authenticated learner. It is advisory only and 
 
 ## Important limitation
 
-The assessment records exemption eligibility, but automatic prerequisite bypass has not yet been wired into course enrolment or course prerequisite rules. Foundation pathways remain optional until the prerequisite mapping and learner progression rules are completed and tested. The assessment has not yet undergone a full authenticated end-to-end browser test.
+Foundation pathways are optional learning resources. Their content is authored as four units per pathway, with lesson explanations, learning outcomes and a practical activity in each unit. The units are currently presented as expandable learning material; per-unit completion tracking, learner bookmarks and foundation-course certificates are not implemented. Readiness results remain advisory and do not control access. The assessment has not yet undergone a full authenticated end-to-end browser test.
 
 
 ## Learner assessment history
@@ -56,4 +56,4 @@ Published product courses are now mapped to two relevant foundation pathways:
 
 The mapping is stored in `academy_course_foundation_requirements`. Learners can retrieve their own latest assessment outcome for each mapped pathway through the authenticated `academy_course_foundation_readiness` RPC and `GET /api/academy/courses/foundation-readiness?course_id=...`. The response distinguishes `not_assessed`, `recommended`, `foundation_required`, and `exemption_eligible`.
 
-This is an optional readiness/advisory layer and must remain non-blocking. Foundation modules are currently represented as pathway content outlines, not fully authored, tracked course lessons. Product-course enrolment, lesson access, course assessments, professional certification eligibility and checkout must remain available regardless of foundation completion or assessment score. Future foundation lesson delivery may add optional progress tracking and recommendation improvements, but must not introduce prerequisite enforcement.
+This is an optional readiness/advisory layer and must remain non-blocking. Each foundation pathway now contains four authored learning units. Each unit includes an overview, learning outcomes, three explanatory lesson sections and a practical activity. Content is stored in `academy_foundation_paths.modules` and versioned in `supabase/seed/academy-foundation-content-v1.json`; the learner page renders each unit as expandable content. Per-unit progress tracking, bookmarks and foundation-specific certificates are not implemented. Product-course enrolment, lesson access, course assessments, professional certification eligibility and checkout must remain available regardless of foundation completion or assessment score. Future progress tracking may improve recommendations, but must not introduce prerequisite enforcement.
