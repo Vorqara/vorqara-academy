@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 172,
+    "total": 180,
     "technical": 60,
     "architecture": 60,
-    "scenario": 52,
+    "scenario": 60,
     "answer_key_distribution": {
-      "A": 43,
-      "B": 43,
-      "C": 43,
-      "D": 43
+      "A": 45,
+      "B": 45,
+      "C": 45,
+      "D": 45
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3635,6 +3635,174 @@
       ],
       "answer_key": "D",
       "explanation": "The effective permission chain must be corrected and tested, and prior exposure should be assessed.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-173",
+      "prompt": "A critical database account has been checked out by an engineer whose laptop is reported stolen. What should the security team do?",
+      "options": [
+        "Revoke the user's sessions and access, rotate the exposed credential, assess endpoint and target logs and preserve incident evidence",
+        "Wait for the laptop to reconnect",
+        "Only change the engineer's email password",
+        "Delete the checkout record"
+      ],
+      "answer_key": "A",
+      "explanation": "A stolen device may expose active sessions or retrieved secrets; contain access and rotate credentials while investigating.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-174",
+      "prompt": "A privileged access approval is valid for one server, but the engineer requests access to a second server during the same task. What should happen?",
+      "options": [
+        "Assume the second server is covered",
+        "Require the second target to be added to the request and approved under policy before access",
+        "Allow access if both servers have the same operating system",
+        "Change the audit log after the session"
+      ],
+      "answer_key": "B",
+      "explanation": "Each target must be within the approved scope; additional resources need explicit authorization.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-175",
+      "prompt": "A service account owner cannot explain why a privileged account is still active. What is the best next step?",
+      "options": [
+        "Leave it active because it may be important",
+        "Move it to an unmonitored folder",
+        "Investigate usage and dependencies, identify an accountable owner and retire or restrict the account through change control if no need exists",
+        "Publish its password to find the owner"
+      ],
+      "answer_key": "C",
+      "explanation": "Unknown purpose is a governance gap; determine dependency and ownership before controlled restriction or retirement.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-176",
+      "prompt": "An organisation discovers a vault administrator has been using the same identity to approve requests and alter approval policies. What is the main corrective action?",
+      "options": [
+        "Require the administrator to change their password",
+        "Add a second-factor prompt to the same account only",
+        "Disable access reviews",
+        "Separate policy administration and access approval roles, enforce independent authorization and audit the prior actions"
+      ],
+      "answer_key": "D",
+      "explanation": "The same identity should not control both the rules and approval decisions for privileged access.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-177",
+      "prompt": "A privileged password is rotated, but an offline server has not received the new credential. What should the operator do?",
+      "options": [
+        "Keep the target state marked unverified, coordinate a safe update when reachable and ensure the old credential is revoked or otherwise bounded by an approved exception",
+        "Mark the rotation complete for all targets",
+        "Email the new password to every server administrator",
+        "Disable all account monitoring"
+      ],
+      "answer_key": "A",
+      "explanation": "Rotation completion must be target-specific and verified; offline targets need explicit exception handling.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-178",
+      "prompt": "A user asks to bypass session recording because their maintenance task contains sensitive customer data. What is the best response?",
+      "options": [
+        "Disable recording for all sessions",
+        "Apply approved privacy and data-minimisation controls while preserving required evidence, or use a formally approved exception with safeguards",
+        "Allow the user to connect directly with no audit",
+        "Delete the recording after the task without a record"
+      ],
+      "answer_key": "B",
+      "explanation": "Privacy concerns should be addressed through governed controls, not by silently removing accountability.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-179",
+      "prompt": "A customer wants to know whether a privileged secret has been retrieved by any user in the last 90 days. Which evidence should Keybox use?",
+      "options": [
+        "Only the current secret owner",
+        "Only the last password rotation date",
+        "Audited retrieval and checkout events filtered by secret identity, requester, time and outcome",
+        "A manual email survey of administrators"
+      ],
+      "answer_key": "C",
+      "explanation": "The access history must be derived from attributable, retained retrieval events.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-180",
+      "prompt": "A privileged user is approved for a session but the target's risk classification changes to critical before launch. What should Keybox do?",
+      "options": [
+        "Use the earlier approval without re-evaluation",
+        "Allow access if the user is senior",
+        "Ignore target classification changes",
+        "Re-evaluate policy against the current target classification and require any additional approval or controls before launch"
+      ],
+      "answer_key": "D",
+      "explanation": "Authorization should account for current resource risk, not rely on stale classification at request time.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
