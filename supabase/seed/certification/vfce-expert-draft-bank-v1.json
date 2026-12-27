@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 24,
-    "technical": 24,
+    "total": 36,
+    "technical": 36,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 6,
-      "B": 6,
-      "C": 6,
-      "D": 6
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 9
     }
   },
   "review_statement": "Incomplete internal draft. Not approved, not imported and not available for live examinations. Owner approval and independent qualified SME validation remain pending.",
@@ -527,6 +527,258 @@
       ],
       "answer_key": "D",
       "explanation": "RPO and RTO are demonstrated through measured recovery exercises, not configuration claims.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-025",
+      "prompt": "Flock's policy distribution service must support very large fleets with customer-defined rollout windows. Which scheduling architecture is most robust?",
+      "options": [
+        "Tenant-aware scheduling with bounded concurrency, fairness, jitter, cohort controls, priority classes and observable completion state",
+        "A single global queue that releases every endpoint simultaneously",
+        "Client-side random delays with no central visibility",
+        "Unlimited concurrent delivery"
+      ],
+      "answer_key": "A",
+      "explanation": "Tenant-aware scheduling controls fleet impact and prevents one tenant or rollout from starving others.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-027",
+      "prompt": "A customer requires independent verification that endpoint isolation is effective even when the agent reports success. Which approach is strongest?",
+      "options": [
+        "Treat the agent's success response as conclusive",
+        "Use independent corroborating network/control-plane evidence where available, record verification confidence and preserve unresolved states",
+        "Assume isolation based on the alert severity",
+        "Close the incident after the API returns 200"
+      ],
+      "answer_key": "B",
+      "explanation": "Independent verification avoids relying solely on the component that performed the action and makes uncertainty explicit.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-029",
+      "prompt": "A product team proposes storing all audit events in the same database schema and under the same administrator permissions as ordinary configuration. What is the expert concern?",
+      "options": [
+        "There is no concern if the database is encrypted",
+        "Audit tables will use more storage",
+        "The same authority could alter both operational state and its evidence; separate permissions, protected retention and tamper-evident controls are needed",
+        "Audit events should be stored only in browser local storage"
+      ],
+      "answer_key": "C",
+      "explanation": "Audit evidence loses value if the same principals can alter both actions and records without independent controls.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-031",
+      "prompt": "A customer requires cryptographic proof that an exported policy bundle is the exact artifact approved by its change board. What should Flock provide?",
+      "options": [
+        "A policy name and a timestamp in the export filename",
+        "A screenshot of the approval page",
+        "A hash calculated by the browser after download",
+        "A signed approval record bound to the immutable policy artifact hash, version, target scope and approver identity"
+      ],
+      "answer_key": "D",
+      "explanation": "Binding approval to the immutable artifact hash and scope proves what was authorised, not merely that a similarly named policy was approved.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-033",
+      "prompt": "An incident reveals that Flock's event pipeline can silently discard malformed events. What is the correct remediation?",
+      "options": [
+        "Define schema validation and quarantine/dead-letter handling, preserve provenance, alert on rejection rates and support controlled replay after correction",
+        "Ignore malformed events because they cannot be trusted",
+        "Convert every malformed event into a successful empty event",
+        "Disable schema validation"
+      ],
+      "answer_key": "A",
+      "explanation": "Malformed data should be isolated and observable with replay controls; silent loss hides visibility gaps.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-035",
+      "prompt": "A customer needs to enforce a separation between endpoint response approval and endpoint response execution across a large SOC. Which control model is best?",
+      "options": [
+        "Use a team-wide shared account",
+        "Enforce workflow state transitions with distinct approver/executor permissions, conflict checks, emergency exception policy and immutable audit",
+        "Allow analysts to approve their own actions if severity is critical",
+        "Rely on manager email approval outside the system without recording it"
+      ],
+      "answer_key": "B",
+      "explanation": "A server-enforced workflow provides scalable separation of duties and attributable exceptions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-037",
+      "prompt": "Flock's agent protocol must evolve while older supported agents remain deployed. Which compatibility strategy is most appropriate?",
+      "options": [
+        "Break the protocol with every server release",
+        "Require all customers to upgrade all agents on the same day",
+        "Use versioned protocol negotiation, backward-compatible changes, deprecation windows and compatibility test matrices",
+        "Let clients infer protocol behaviour from response text"
+      ],
+      "answer_key": "C",
+      "explanation": "Protocol versioning and compatibility windows enable safe staged upgrades across heterogeneous fleets.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-039",
+      "prompt": "A customer requests a deployment where vendor staff cannot access the management plane under any circumstance. What must the deployment design support?",
+      "options": [
+        "A permanent vendor administrator account that is disabled in the UI",
+        "An undocumented support tunnel",
+        "A shared customer password for vendor troubleshooting",
+        "Customer-operated identity, network and key controls with no standing vendor path, plus an explicit customer-controlled support mechanism if later authorised"
+      ],
+      "answer_key": "D",
+      "explanation": "The architecture must remove standing vendor access and make any future support access explicitly customer-controlled.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-041",
+      "prompt": "A critical detection is delayed because enrichment depends on an external threat-intelligence provider. What is the best resilience design?",
+      "options": [
+        "Decouple core detection from optional enrichment, apply bounded timeouts/caching and mark enrichment status without blocking critical alert generation",
+        "Block all alerts until enrichment succeeds",
+        "Treat missing enrichment as a clean result",
+        "Disable the detection rule whenever the provider is unavailable"
+      ],
+      "answer_key": "A",
+      "explanation": "Optional external enrichment should not become a single point of failure for core detection and alerting.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-043",
+      "prompt": "A customer needs to validate that policy changes cannot be applied by a compromised read-only user. What testing should be performed?",
+      "options": [
+        "Test only the role label shown in the user interface",
+        "Attempt direct API/RPC calls and object-reference tampering using read-only credentials, verifying server-side denial and audit behaviour",
+        "Assume the frontend hides the edit controls",
+        "Check whether the user can download a report"
+      ],
+      "answer_key": "B",
+      "explanation": "Authorization must be tested at the API and data layer, including attempts that bypass the interface.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-045",
+      "prompt": "A customer wants Flock to retain endpoint evidence for seven years while minimising operational database cost. Which design should be evaluated?",
+      "options": [
+        "Keep all data in hot storage forever",
+        "Delete records after 90 days regardless of contract",
+        "Tiered immutable or protected archive with governed retention, encryption, integrity verification, access controls and retrieval testing",
+        "Export to an unmanaged shared drive"
+      ],
+      "answer_key": "C",
+      "explanation": "Long-term retention requires a governed archive with integrity and retrieval assurance, not simply moving files elsewhere.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored expert-level draft; first-pass scope and answer-key review performed. Full bank semantic audit, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfce-exp-047",
+      "prompt": "A major incident reveals that customers did not receive timely notification of a security-relevant service degradation. What platform capability should be improved?",
+      "options": [
+        "A longer marketing newsletter",
+        "A public status page updated only after recovery",
+        "An internal dashboard with no notification routing",
+        "Severity-based customer notification workflows with tenant impact mapping, delivery tracking, escalation and auditable communication history"
+      ],
+      "answer_key": "D",
+      "explanation": "Incident communications must be operationally integrated, scoped to affected customers and verifiable.",
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
