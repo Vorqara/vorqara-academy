@@ -1,0 +1,39 @@
+# Professional certification question-bank governance
+
+## Review workflow
+
+Each question has three independent approval gates:
+
+1. **Technical review** — checks whether the question is technically correct, unambiguous, aligned to the product feature baseline and appropriate for the certification level.
+2. **Owner approval** — records the product owner's acceptance of the question and its answer key.
+3. **Independent SME validation** — records the qualified external/independent reviewer and a report, ticket or evidence reference.
+
+A question becomes exam-eligible only when all three gates are approved. An internal AI-assisted review is not independent SME validation. The review console does not fabricate SME names or mark this gate complete.
+
+Editing a question resets all three review gates and returns it to draft. All imports enter as drafts with pending reviews. Review and edit actions are audited.
+
+## Bulk import rules
+
+- Admin-only authenticated RPC.
+- 1–200 questions per import.
+- Target programme must be unpublished.
+- Each question must have a 20–2,000 character prompt, four distinct options, one A–D answer key, a 20–3,000 character explanation, one of the three blueprint domains, and difficulty matching the target certification level.
+- Duplicate prompts are rejected within the batch and against the existing programme bank.
+- Failed validation rejects the whole batch; partial inserts are not retained.
+- Imported questions are always drafts.
+
+## Programme publication gate
+
+A programme can be published only when:
+- It uses the approved standard: 100 questions per sitting, 80 minutes, 80% pass mark and 730-day credential validity.
+- It has at least 200 questions that passed technical review, owner approval and recorded independent SME validation.
+- The approved bank meets the blueprint: at least 30% technical/implementation, 30% architecture/design and 40% scenario analysis/troubleshooting.
+- Every approved question has four options, a valid answer key and a sufficiently detailed explanation.
+
+## Current state
+
+- 18 professional certification programmes exist; all are unpublished.
+- Flock Associate contains 51 draft questions. None has technical review, owner approval or independent SME validation recorded.
+- The other 17 programmes contain no questions.
+- No certification programme is eligible for publication.
+- The admin console is available at `/admin/certifications` after administrator sign-in.
