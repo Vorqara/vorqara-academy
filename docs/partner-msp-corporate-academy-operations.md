@@ -6,7 +6,7 @@ The `/organization` workspace supports three organisation kinds: channel partner
 ## Free team course assignment
 - Organisation owners, organisation administrators and training administrators can assign published courses that are explicitly marked free.
 - Administrators select one or more active organisation members and the course.
-- The server validates organisation membership, course publication/free status, role and selected learner list.
+- The server validates organisation membership, course publication/free status, role and selected learner list. Assignments can be marked mandatory or optional and can carry an optional due date; these values are retained in the assignment history.
 - Enrolments are created or linked to the selected organisation, and the assignment history records who assigned the course and when.
 - Learner progress is visible in the organisation workspace alongside the existing course completion and certificate reports.
 - Direct client reads/writes of the assignment table are denied. All operations use authenticated RPCs with internal role checks and audit events.
