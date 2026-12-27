@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Professional-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-121",
+      "prompt": "A SOC detects a privileged cloud identity disabling audit logging, creating a new access key and exporting sensitive objects within minutes. What should the incident commander do?",
+      "options": [
+        "Treat the sequence as suspected account compromise and defence evasion, preserve independent cloud evidence, revoke credentials and sessions, assess exported data and contain the affected identity",
+        "Close the alerts as separate events",
+        "Wait for the user to confirm",
+        "Delete the new access key without preserving evidence"
+      ],
+      "answer_key": "A",
+      "explanation": "The correlated sequence suggests persistence and exfiltration; containment and evidence preservation are priorities.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-122",
+      "prompt": "A detection rule stops firing after a parser upgrade, but raw events show the expected suspicious behaviour. What should the engineer do?",
+      "options": [
+        "Suppress the rule permanently",
+        "Compare raw and normalised fields, validate parser/schema versions, replay representative events and restore detection with regression tests",
+        "Lower the rule severity",
+        "Delete the source"
+      ],
+      "answer_key": "B",
+      "explanation": "The issue may be a parser regression rather than a change in attacker behaviour.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-123",
+      "prompt": "A customer discovers that a workload identity token was issued legitimately but used from an unapproved region to access sensitive resources. What should be investigated?",
+      "options": [
+        "Only the token's expiry",
+        "Only the source IP",
+        "Workload attestation, token issuer/subject/audience, runtime location, role assumptions, resource actions and subsequent token reuse",
+        "The workload's display name"
+      ],
+      "answer_key": "C",
+      "explanation": "Legitimate issuance does not prove legitimate use; investigate the token's full context and activity.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-124",
+      "prompt": "A SOAR playbook automatically isolates an endpoint based on a high-confidence alert, but the alert was replayed from an old incident. What is the correct fix?",
+      "options": [
+        "Disable all isolation actions",
+        "Allow the playbook to retry",
+        "Change the alert title",
+        "Require event freshness, case and asset binding, current policy evaluation, idempotent action IDs and approval for the relevant action"
+      ],
+      "answer_key": "D",
+      "explanation": "Response automation must verify that the alert is current and applies to the intended endpoint.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-125",
+      "prompt": "A customer reports a suspicious login followed by mailbox forwarding, OAuth consent and cloud storage export. What is the best investigation approach?",
+      "options": [
+        "Correlate authentication, token and consent events, mailbox rule changes, application scopes and data access/export to reconstruct account compromise and impact",
+        "Investigate only the login",
+        "Delete the mailbox rule",
+        "Close the case because MFA was used"
+      ],
+      "answer_key": "A",
+      "explanation": "The sequence may show account takeover and persistence leading to data exfiltration.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-126",
+      "prompt": "A regional collector was offline during an incident and later replays buffered events, generating duplicate alerts. What should Beacon operations do?",
+      "options": [
+        "Delete all replayed events",
+        "Use stable event IDs and idempotent ingestion, reconcile sequence and preserve source provenance while linking duplicates to existing cases",
+        "Disable event buffering",
+        "Close duplicate cases manually without review"
+      ],
+      "answer_key": "B",
+      "explanation": "Replay should not create duplicate investigations and must preserve original event evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-127",
+      "prompt": "A customer discovers that an analyst downgraded a critical alert after receiving pressure from the affected service owner. What should happen?",
+      "options": [
+        "Accept the downgrade because the service owner is accountable",
+        "Delete the analyst's note",
+        "Review the change against evidence, restore the original risk where unsupported and require independent approval for high-impact severity changes",
+        "Close the case"
+      ],
+      "answer_key": "C",
+      "explanation": "Severity changes should be evidence-based and protected from conflicts of interest.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-128",
+      "prompt": "A threat-intelligence provider retracts an indicator that was used to isolate several endpoints. What should Beacon do?",
+      "options": [
+        "Automatically unisolate every endpoint",
+        "Delete the indicator history",
+        "Ignore the retraction",
+        "Reassess affected cases using source provenance and effective time, review response impact and authorise any recovery actions based on current evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "A retraction requires reassessment, not automatic reversal of potentially necessary containment.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-129",
+      "prompt": "A cloud administrator account is disabled, but a workload continues to use a refresh token issued before disablement. What should the response include?",
+      "options": [
+        "Revoke downstream refresh/access tokens and workload grants, inspect token issuance and resource activity and verify denial after revocation",
+        "Only change the administrator's password",
+        "Delete the identity profile",
+        "Wait for natural expiry"
+      ],
+      "answer_key": "A",
+      "explanation": "Existing tokens and grants can outlive interactive account disablement.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-130",
+      "prompt": "A detection engineer finds that a rule was suppressing all activity from an approved remote administration tool, including activity outside approved hours. What is the best correction?",
+      "options": [
+        "Keep the suppression because the tool is approved",
+        "Replace the blanket exclusion with identity, schedule, target and command baselines and alert on deviations",
+        "Disable remote administration detections",
+        "Suppress all signed binaries"
+      ],
+      "answer_key": "B",
+      "explanation": "Approved tools still require behavioural monitoring and scoped exceptions.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-131",
+      "prompt": "A customer reports that Beacon missed an alert because a critical cloud event was parsed with no actor identity. What should happen?",
+      "options": [
+        "Assume the account owner performed it",
+        "Close the alert",
+        "Preserve raw payload, correct and version the parser, reprocess retained events and assess detection gaps during the affected period",
+        "Disable cloud audit ingestion"
+      ],
+      "answer_key": "C",
+      "explanation": "Missing actor data is an attribution defect and should be corrected with retrospective reprocessing.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-132",
+      "prompt": "A SOC sees a high-severity alert but cannot retrieve raw evidence because the regional evidence store is unavailable. What should the case show?",
+      "options": [
+        "Resolved",
+        "False positive",
+        "No incident",
+        "Evidence retrieval unavailable, current metadata and source references retained, impact on confidence documented and escalation/exception recorded"
+      ],
+      "answer_key": "D",
+      "explanation": "Unavailable evidence should be explicit; analysts must not imply a complete investigation.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
