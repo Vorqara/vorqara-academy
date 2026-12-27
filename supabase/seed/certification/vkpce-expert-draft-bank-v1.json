@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 84,
+    "total": 96,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 21,
-      "B": 21,
-      "C": 21,
-      "D": 21
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1787,6 +1787,258 @@
       ],
       "answer_key": "D",
       "explanation": "Data lifecycle should destroy recoverable customer secrets while preserving only specifically held records under restricted custody.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-085",
+      "prompt": "A customer requires active-active Keybox gateways but a single authoritative approval decision per privileged request. Which design is strongest?",
+      "options": [
+        "A central or consensus-backed decision authority issuing unique signed grants, with gateways performing independent validation and fencing duplicate execution",
+        "Allow each gateway to approve requests locally",
+        "Use a shared password to identify approvals",
+        "Resolve duplicate sessions by timestamp after execution"
+      ],
+      "answer_key": "A",
+      "explanation": "A unique authoritative grant prevents multiple gateways from independently creating conflicting access decisions.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-086",
+      "prompt": "A customer wants to run Keybox in an isolated network and still receive urgent security updates. What architecture should support this?",
+      "options": [
+        "Permanent vendor remote access",
+        "Signed offline update bundles with trusted provenance, customer-controlled validation and promotion, and a documented emergency distribution process",
+        "Unsigned binary downloads from public storage",
+        "A shared administrator account"
+      ],
+      "answer_key": "B",
+      "explanation": "Offline environments can receive updates securely through signed, verifiable artifacts and customer-controlled release promotion.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-087",
+      "prompt": "A customer wants to ensure that no gateway can access secret material for targets outside its assigned zone. What is essential?",
+      "options": [
+        "A gateway hostname prefix",
+        "A network diagram",
+        "Zone-specific workload identity, scoped secret retrieval and target authorization, egress restrictions and negative cross-zone tests",
+        "A warning banner"
+      ],
+      "answer_key": "C",
+      "explanation": "Gateway identity and secret permissions must be scoped to the zone, with backend enforcement and testing.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-088",
+      "prompt": "A Keybox control plane must support policy rollbacks without allowing stale policy versions to become authoritative. What should be designed?",
+      "options": [
+        "Allow any administrator to select any old version",
+        "Store policy version only in the UI",
+        "Use local gateway timestamps",
+        "Monotonic policy versioning with signed rollback authorization, explicit supersession and gateway-side rejection of stale or unauthorised versions"
+      ],
+      "answer_key": "D",
+      "explanation": "Rollback is a controlled new policy decision; version monotonicity prevents stale artifacts from silently regaining authority.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-089",
+      "prompt": "A customer requires independent cryptographic domains for secrets and session recordings. Why is this useful?",
+      "options": [
+        "Compromise of one key domain does not automatically expose the other data class, and custody/retention can be governed independently",
+        "It reduces the number of users",
+        "It removes the need for access control",
+        "It guarantees no data can be deleted"
+      ],
+      "answer_key": "A",
+      "explanation": "Separate key domains reduce blast radius and allow different access and retention requirements.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-090",
+      "prompt": "A customer wants to enforce that an MSP cannot export session recordings even when it can review session metadata. What architecture supports this?",
+      "options": [
+        "A single read-only role for all data",
+        "Separate metadata review and recording retrieval permissions, with tenant-scoped authorization and customer approval for export",
+        "Hide the export button only",
+        "Store recordings in a public bucket"
+      ],
+      "answer_key": "B",
+      "explanation": "Evidence metadata and raw recordings are different sensitivity classes and should have separate access authority.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-091",
+      "prompt": "A Keybox service uses distributed locks but cannot guarantee that an old worker stops after its lease expires. What should be added?",
+      "options": [
+        "A longer lease",
+        "A warning message",
+        "Fencing tokens validated by the target-operation coordinator and durable operation versions",
+        "A shared lock password"
+      ],
+      "answer_key": "C",
+      "explanation": "Fencing prevents stale workers from committing operations after authority has moved.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-092",
+      "prompt": "A customer needs a provable chain from a customer approval to a privileged database command. Which evidence architecture is strongest?",
+      "options": [
+        "A single session screenshot",
+        "A text field containing the change ticket",
+        "A manually written audit summary",
+        "Integrity-linked records for request, approver, policy decision, session gateway, target identity, command evidence and target audit"
+      ],
+      "answer_key": "D",
+      "explanation": "A complete evidence chain correlates authorization with actual target activity and protects the linkage from alteration.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-093",
+      "prompt": "A customer wants to migrate Keybox to a different HSM provider without exposing private keys. What should the platform support?",
+      "options": [
+        "Customer-controlled key rewrapping or HSM-to-HSM migration with provider capability validation, dual control and tested recovery",
+        "Export private keys to a CSV file",
+        "Use a global vendor key temporarily",
+        "Disable encryption during migration"
+      ],
+      "answer_key": "A",
+      "explanation": "Cryptographic migration should preserve customer custody and avoid plaintext key export.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-094",
+      "prompt": "A customer requires that privileged sessions stop when an account's risk status changes to compromised mid-session. What should the architecture provide?",
+      "options": [
+        "A daily risk report",
+        "Event-driven risk propagation, session re-evaluation and target-side termination or restriction with acknowledgement and audit",
+        "A manual email to the user",
+        "A longer session timeout"
+      ],
+      "answer_key": "B",
+      "explanation": "Risk changes must reach active enforcement points quickly enough to terminate or constrain dangerous sessions.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-095",
+      "prompt": "A multi-region Keybox platform has inconsistent time sources, affecting approval expiry and recording correlation. What is the expert-level remedy?",
+      "options": [
+        "Ignore timestamp differences",
+        "Use the local browser clock",
+        "Trusted time synchronisation, monotonic sequencing, explicit clock-skew bounds and signed timestamps for security-critical events",
+        "Increase token lifetimes"
+      ],
+      "answer_key": "C",
+      "explanation": "Reliable time and sequence are necessary for expiry enforcement and forensic evidence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpce-exp-096",
+      "prompt": "A customer wants to ensure that customer-managed deployments can be supported without vendor access to secret plaintext. What should be provided?",
+      "options": [
+        "A shared support administrator account",
+        "An encrypted database backup sent to vendor support",
+        "A remote desktop session with unrestricted access",
+        "Customer-visible diagnostics, redacted support bundles, customer-approved scoped sessions and cryptographic boundaries that keep plaintext under customer control"
+      ],
+      "answer_key": "D",
+      "explanation": "Supportability should not require vendor custody of customer secrets or unrestricted infrastructure access.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
