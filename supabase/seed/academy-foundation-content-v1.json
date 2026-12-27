@@ -1,0 +1,322 @@
+{
+  "version": 1,
+  "optional": true,
+  "readiness_is_advisory": true,
+  "pathways": [
+    {
+      "slug": "cybersecurity-foundations",
+      "modules": [
+        {
+          "title": "Security principles and risk",
+          "duration_minutes": 25,
+          "overview": "Understand why organisations protect information, systems and services, and how security decisions reduce business risk.",
+          "learning_outcomes": [
+            "Explain confidentiality, integrity and availability using enterprise examples.",
+            "Distinguish an asset, threat, vulnerability, likelihood and impact.",
+            "Describe how risk treatment choices relate to business priorities."
+          ],
+          "lessons": [
+            {
+              "heading": "The purpose of information security",
+              "body": "Information security protects information and the systems that create, process, store and transmit it. Confidentiality limits disclosure to authorised parties; integrity protects accuracy and completeness; availability keeps services usable when needed. A payroll database illustrates all three: salaries must not be disclosed, payment values must not be altered improperly, and payroll must be available at the right time."
+            },
+            {
+              "heading": "From assets to risk",
+              "body": "An asset is something the organisation values, such as customer records, endpoints, cloud workloads, source code or business services. A threat may exploit a vulnerability. Risk considers the likelihood of an event and its potential impact in context. A vulnerable internet-facing service handling sensitive data may deserve more attention than an isolated test system."
+            },
+            {
+              "heading": "Treating risk responsibly",
+              "body": "Organisations can reduce risk through safeguards, avoid an activity, transfer part of the financial impact, or consciously accept a documented residual risk. Security teams should explain trade-offs in business terms, assign accountable owners and revisit decisions when the environment changes."
+            }
+          ],
+          "practice": "Choose a business service and identify one important asset, a plausible threat, a weakness, a likely business impact and one proportionate treatment."
+        },
+        {
+          "title": "Threats, vulnerabilities and controls",
+          "duration_minutes": 30,
+          "overview": "Learn common attack paths and the preventive, detective and corrective controls used to manage them.",
+          "learning_outcomes": [
+            "Differentiate threats from vulnerabilities and incidents.",
+            "Classify controls as preventive, detective or corrective.",
+            "Explain defence in depth and why no single control is sufficient."
+          ],
+          "lessons": [
+            {
+              "heading": "Common threat paths",
+              "body": "Threats include credential theft, phishing, malicious software, exploitation of exposed services, insider misuse, supply-chain compromise and accidental disclosure. Attackers often combine weaknesses: a stolen password, missing multifactor authentication and excessive permissions can turn one compromised account into a wider incident."
+            },
+            {
+              "heading": "Control categories",
+              "body": "Preventive controls try to stop an unwanted event, such as MFA, secure configuration and network segmentation. Detective controls identify suspicious activity, such as endpoint alerts, access logs and anomaly monitoring. Corrective controls restore a safer state, such as credential rotation, patching, recovery and carefully authorised containment."
+            },
+            {
+              "heading": "Defence in depth",
+              "body": "Layered controls reduce dependence on a single safeguard. Endpoint protection, identity controls, network boundaries, secure development, monitoring, backups and user awareness address different parts of an attack path. Controls must be configured, monitored and tested; merely purchasing a product does not establish that protection is effective."
+            }
+          ],
+          "practice": "Map a phishing-to-account-compromise scenario to at least one preventive, one detective and one corrective control."
+        },
+        {
+          "title": "Identity, access and least privilege",
+          "duration_minutes": 25,
+          "overview": "Understand identities, authentication, authorisation and access governance across people, services and devices.",
+          "learning_outcomes": [
+            "Distinguish identification, authentication and authorisation.",
+            "Explain MFA, least privilege and separation of duties.",
+            "Describe joiner, mover and leaver access reviews."
+          ],
+          "lessons": [
+            {
+              "heading": "Identity and authentication",
+              "body": "An identity represents a person, service, workload or device. Identification states which identity is being claimed; authentication verifies the claim; authorisation determines what the verified identity may do. Passwords, cryptographic keys, certificates and biometrics can contribute to authentication, with multifactor authentication combining independent factor categories."
+            },
+            {
+              "heading": "Least privilege and separation of duties",
+              "body": "Least privilege grants only the access needed for a defined task and period. Separation of duties prevents one person from controlling every stage of a sensitive process. Privileged access should be individually attributable, protected, reviewed and removed when no longer needed."
+            },
+            {
+              "heading": "Identity lifecycle",
+              "body": "Joiner, mover and leaver processes align access with employment and responsibilities. Access reviews confirm that permissions remain appropriate. Service accounts and machine identities also need owners, purpose, credential rotation and retirement controls."
+            }
+          ],
+          "practice": "Create a simple access review for a finance administrator who changes role, identifying what to retain, change and revoke."
+        },
+        {
+          "title": "Monitoring and incident response",
+          "duration_minutes": 30,
+          "overview": "Learn how security teams use evidence, triage, containment and recovery to manage incidents.",
+          "learning_outcomes": [
+            "Explain the role of logs, alerts and asset context.",
+            "Describe a basic incident-response lifecycle.",
+            "Communicate observed facts separately from assumptions."
+          ],
+          "lessons": [
+            {
+              "heading": "Visibility and evidence",
+              "body": "Logs and telemetry provide records of activity across identities, endpoints, networks, applications and cloud services. Useful records include actor, target, timestamp, action, outcome and source context. Time synchronisation, access control and retention support reliable investigations."
+            },
+            {
+              "heading": "Triage and response",
+              "body": "A typical response process includes preparation, detection and analysis, containment, eradication, recovery and lessons learned. Triage assesses credibility, scope, business impact and urgency. Containment actions should be proportionate, authorised and recorded because they may disrupt business operations."
+            },
+            {
+              "heading": "Evidence-led communication",
+              "body": "An alert is a signal to investigate, not automatically proof of compromise. Responders should distinguish confirmed facts, working hypotheses and unknowns. Preserve relevant evidence, document decisions and communicate impact and next steps to the right stakeholders."
+            }
+          ],
+          "practice": "Write a short incident update that separates confirmed observations, current assessment, unknowns, containment actions and next update."
+        }
+      ]
+    },
+    {
+      "slug": "networking-infrastructure-foundations",
+      "modules": [
+        {
+          "title": "TCP/IP, OSI and addressing",
+          "duration_minutes": 30,
+          "overview": "Build a practical understanding of network layers, IP addressing, ports and common connection flows.",
+          "learning_outcomes": [
+            "Describe the purpose of common OSI and TCP/IP layers.",
+            "Distinguish IP addresses, ports and protocols.",
+            "Explain how a client reaches a service across a network."
+          ],
+          "lessons": [
+            {
+              "heading": "Layered networking",
+              "body": "Layered models help engineers reason about communication. Physical and link technologies move frames across local media; the network layer routes packets between networks; the transport layer provides communication semantics such as TCP reliability or UDP datagrams; application protocols define service behaviour. Troubleshooting should identify which layer is failing rather than assume every outage is an application defect."
+            },
+            {
+              "heading": "Addressing and ports",
+              "body": "An IP address identifies a network interface in an addressing context. A subnet defines which addresses are local; a default gateway forwards traffic to other networks. TCP and UDP ports identify application endpoints on a host. A connection may fail because of routing, name resolution, filtering, service availability or an incorrect port."
+            },
+            {
+              "heading": "Following a request",
+              "body": "When a user opens a secure web service, the client resolves a name, determines a destination address, reaches the service through routing and filtering controls, establishes a transport connection and negotiates TLS before exchanging application data. Each stage offers different diagnostic evidence."
+            }
+          ],
+          "practice": "Trace a workstation request to an HTTPS application and list one test or evidence source for DNS, routing, TCP reachability and TLS."
+        },
+        {
+          "title": "DNS, DHCP, routing and switching",
+          "duration_minutes": 30,
+          "overview": "Understand the network services that allow devices to obtain configuration, resolve names and communicate.",
+          "learning_outcomes": [
+            "Explain the purpose of DNS and DHCP.",
+            "Describe switching within a local network and routing between networks.",
+            "Recognise common symptoms of addressing and name-resolution faults."
+          ],
+          "lessons": [
+            {
+              "heading": "DNS name resolution",
+              "body": "DNS translates names into records such as addresses and service information. Clients may use local caches and configured resolvers. Incorrect records, stale caches, unavailable resolvers or split-horizon configuration can cause different users to reach different destinations."
+            },
+            {
+              "heading": "DHCP and network configuration",
+              "body": "DHCP commonly provides clients with an address lease, subnet mask or prefix, default gateway and DNS resolver information. A missing or incorrect lease can prevent communication even when the physical network is functioning."
+            },
+            {
+              "heading": "Switching and routing",
+              "body": "Switches forward local Ethernet frames using MAC address learning and VLAN boundaries. Routers forward packets between IP networks using routing tables and policy. VLANs can separate broadcast domains, but meaningful security segmentation also requires appropriate routing and access controls."
+            }
+          ],
+          "practice": "A laptop receives an address but cannot open internal services by name. Build a troubleshooting sequence covering DHCP options, DNS resolution, gateway reachability and route/filter checks."
+        },
+        {
+          "title": "Firewalls, segmentation and VPNs",
+          "duration_minutes": 30,
+          "overview": "Explore how network security boundaries control traffic and support secure remote connectivity.",
+          "learning_outcomes": [
+            "Explain stateful traffic filtering and rule evaluation.",
+            "Describe segmentation and least-access network design.",
+            "Compare site-to-site and remote-access VPN use cases."
+          ],
+          "lessons": [
+            {
+              "heading": "Firewall policy",
+              "body": "A firewall applies rules to traffic using attributes such as source, destination, protocol, port, interface, identity or application context, depending on the platform. Rule order, default behaviour, logging and change control matter. Broad any-to-any rules increase exposure and make review difficult."
+            },
+            {
+              "heading": "Segmentation",
+              "body": "Segmentation limits unnecessary communication between users, servers, management planes, production systems and sensitive workloads. A boundary is effective only when routes, firewall rules, identity and administrative access are consistently controlled. VLANs alone do not guarantee isolation."
+            },
+            {
+              "heading": "VPN fundamentals",
+              "body": "A site-to-site VPN connects network environments, while a remote-access VPN connects an individual device or user to approved resources. Strong authentication, device posture where available, narrow access scope, encryption and monitoring help reduce the risk of remote connectivity."
+            }
+          ],
+          "practice": "Design a simple three-zone network for users, application servers and management systems; identify only the flows each zone needs."
+        },
+        {
+          "title": "Windows, Linux, servers and cloud basics",
+          "duration_minutes": 35,
+          "overview": "Understand operating-system roles, service management, hardening and shared-responsibility concepts.",
+          "learning_outcomes": [
+            "Identify common Windows and Linux administration concepts.",
+            "Explain why patching, service hardening and logging matter.",
+            "Describe basic cloud service and shared-responsibility models."
+          ],
+          "lessons": [
+            {
+              "heading": "Operating-system fundamentals",
+              "body": "Windows and Linux provide user and service identities, processes, filesystems, networking and security controls. Administrators should understand local accounts, groups, permissions, running services, update mechanisms and system logs. Commands and management tools differ by platform, so procedures must be validated for the target operating system."
+            },
+            {
+              "heading": "Server security and operations",
+              "body": "Servers should run only necessary services, use supported versions, receive security updates, restrict administrative access and send useful logs to protected monitoring. Backups and recovery tests are part of operational resilience. A successful patch deployment should be verified rather than assumed."
+            },
+            {
+              "heading": "Cloud and shared responsibility",
+              "body": "Cloud services can be infrastructure, platform or software services. The provider and customer divide responsibilities differently depending on the service. Customers generally remain responsible for identity, data classification, configuration and appropriate access even when the provider manages underlying infrastructure."
+            }
+          ],
+          "practice": "For a small business application hosted in the cloud, list customer-owned responsibilities for identity, data, configuration, monitoring and recovery."
+        }
+      ]
+    },
+    {
+      "slug": "enterprise-technology-business-foundations",
+      "modules": [
+        {
+          "title": "Enterprise IT environments",
+          "duration_minutes": 25,
+          "overview": "Recognise the systems, teams and operating models commonly found in medium and large organisations.",
+          "learning_outcomes": [
+            "Identify common enterprise infrastructure components.",
+            "Explain how IT operations, security and business teams collaborate.",
+            "Recognise dependencies and service ownership."
+          ],
+          "lessons": [
+            {
+              "heading": "The enterprise technology landscape",
+              "body": "An organisation may operate endpoints, identity directories, networks, data centres, cloud platforms, business applications, databases, collaboration services and third-party integrations. These components depend on one another. A security design should account for the actual environment rather than assume a single network or technology stack."
+            },
+            {
+              "heading": "Teams and responsibilities",
+              "body": "IT operations maintain services; security teams define and monitor safeguards; application teams build and support software; business owners understand process impact; procurement and legal teams manage commercial and contractual requirements. Responsibility boundaries should be clear, especially for privileged actions and incident response."
+            },
+            {
+              "heading": "Service ownership and dependencies",
+              "body": "A service has users, owners, technical dependencies, recovery requirements and business impact. Mapping dependencies helps prioritise controls and plan changes. A seemingly minor identity or DNS outage can affect many applications."
+            }
+          ],
+          "practice": "Map the people, systems and dependencies involved in delivering one critical business service."
+        },
+        {
+          "title": "Business risk and security requirements",
+          "duration_minutes": 30,
+          "overview": "Translate security concerns into business outcomes, requirements and measurable acceptance criteria.",
+          "learning_outcomes": [
+            "Connect security risks to operational and financial impact.",
+            "Distinguish business requirements from technical features.",
+            "Define measurable security acceptance criteria."
+          ],
+          "lessons": [
+            {
+              "heading": "Business impact",
+              "body": "Security failures can affect revenue, service availability, regulatory obligations, customer trust, safety and operational continuity. The same technical weakness may have different significance depending on the data, process and organisation involved."
+            },
+            {
+              "heading": "Requirements before features",
+              "body": "A requirement describes an outcome or constraint, such as reducing unauthorised privileged access, improving endpoint visibility or shortening incident triage. Product features are possible ways to meet the requirement. Discovery should establish scope, current state, constraints, ownership and success measures before proposing a solution."
+            },
+            {
+              "heading": "Acceptance and measurement",
+              "body": "Good acceptance criteria are observable and measurable. Examples include the proportion of managed endpoints reporting within an agreed interval, time to revoke a departing employee's access, percentage of privileged sessions reviewed, or remediation time for high-risk findings. Baselines and definitions should be agreed before measuring improvement."
+            }
+          ],
+          "practice": "Turn the concern 'we need better security' into three specific requirements with a measurable outcome and accountable owner."
+        },
+        {
+          "title": "Stakeholder discovery and procurement",
+          "duration_minutes": 30,
+          "overview": "Learn how to ask useful discovery questions and navigate enterprise decision-making responsibly.",
+          "learning_outcomes": [
+            "Identify technical, business, security and procurement stakeholders.",
+            "Use open questions to understand needs and constraints.",
+            "Describe common enterprise evaluation and procurement stages."
+          ],
+          "lessons": [
+            {
+              "heading": "Stakeholder mapping",
+              "body": "Enterprise decisions may involve a business sponsor, security leader, IT operations, architects, administrators, end users, finance, procurement, legal and risk teams. Each stakeholder evaluates different outcomes. A successful engagement identifies who owns the problem, who will operate the solution and who approves risk and spend."
+            },
+            {
+              "heading": "Discovery conversations",
+              "body": "Start with the business process and current challenge. Ask what is in scope, how the current environment works, where failures occur, what has already been tried, what constraints apply and how success will be measured. Avoid assuming a feature request reveals the underlying need."
+            },
+            {
+              "heading": "Evaluation and procurement",
+              "body": "A buying process may include technical discovery, architecture review, proof of value, security assessment, data-protection review, commercial evaluation, procurement approval and contract negotiation. Be accurate about product capability, roadmap, integrations, certifications and deployment status. Never present unvalidated functionality as available."
+            }
+          ],
+          "practice": "Prepare five open-ended discovery questions for a security leader and five different questions for the team that will administer the platform."
+        },
+        {
+          "title": "Deployment and licensing concepts",
+          "duration_minutes": 25,
+          "overview": "Understand common software deployment models, responsibility boundaries and subscription licensing principles.",
+          "learning_outcomes": [
+            "Compare SaaS, dedicated cloud, private cloud and on-premises deployment models.",
+            "Explain why deployment readiness must be validated.",
+            "Identify common licensing metrics and renewal considerations."
+          ],
+          "lessons": [
+            {
+              "heading": "Deployment models",
+              "body": "SaaS is operated by the provider; dedicated cloud separates a customer's service environment; customer-managed private cloud and on-premises models place more infrastructure responsibility with the customer. Hybrid models combine environments and increase integration and operational complexity. A product should advertise only deployment modes that have been implemented, tested and supported."
+            },
+            {
+              "heading": "Responsibility and lifecycle",
+              "body": "Deployment planning covers identity, network paths, data residency, backup, upgrades, monitoring, incident response, support access and disaster recovery. Responsibilities should be written down for the provider and customer. Customer-managed infrastructure does not remove the need for secure updates and licensing controls."
+            },
+            {
+              "heading": "Licensing and commercial fit",
+              "body": "Licensing metrics should reflect the value and cost driver of the product, such as managed endpoints, active identities, privileged accounts, developer seats or monitored assets. Enterprise proposals should explain included capabilities, usage limits, support, renewal dates, overages and the process for changing quantities."
+            }
+          ],
+          "practice": "Compare SaaS and customer-managed deployment for a regulated organisation, listing operational responsibilities, security considerations and questions to resolve before a proposal."
+        }
+      ]
+    }
+  ]
+}
