@@ -1,0 +1,61 @@
+# Vorqara Academy — Final Release Readiness
+
+**Checkpoint:** 27 December 2026  
+**Target:** Controlled production deployment on 28 December 2026  
+**Repository:** `Vorqara/vorqara-academy`  
+**Branch:** `academy/expanded-ecosystem-rollout`  
+**Production project:** `vorqara-academy`
+
+This document is the release gate. A green source build is necessary but is not evidence that every workflow has passed production QA.
+
+## Approved scope to preserve
+
+- Seven Academy divisions: Sales, Sales Technical, Technical, Partner, MSP, Corporate and Academy Administration.
+- Six approved Vorqara products only: Flock, Entry, Keybox, Forge, Beacon and Spark.
+- Eighteen product/role learning paths (Sales, Sales Technical and Technical for each product).
+- Free, account-bound individual training. Partner/MSP training is free for employees of organisations with the relevant active Vorqara product subscription.
+- Training completion badges are not professional certifications.
+- Professional certification is separate and paid: six products x Associate, Professional and Expert (18 programmes).
+- Associate: US$99, one attempt. Professional: US$179, one attempt. Expert: US$279, two attempts in the same purchase. Certificates valid for two years.
+- Professional exams: 100 questions, 80 minutes, 80% pass mark, 200+ approved questions in each bank, 100 randomised per sitting. Do not expose answer keys to candidates.
+- NGN checkout must use a fresh, timestamped USD/NGN quote with visible rate, expiry and final amount. No fixed hardcoded NGN conversion.
+- Paystack and branded email are intentionally deferred to the following week.
+
+## Verified at this checkpoint
+
+- Dedicated Academy Supabase project is active and its migrations through `academy_two_foundation_units_for_all_courses_v1` are recorded.
+- Eighteen course records and the two contextual foundation modules per course are present in the database.
+- Three shared foundation paths exist.
+- Free individual enrolment has a dedicated authenticated workflow.
+- Certification programme records and approved USD prices exist; all programmes remain unpublished.
+- Certification question insertion has been tested after correcting the JSON-to-record column mapping. The Flock Associate bank currently contains 51 unique draft questions. They have not been approved.
+- The feature branch is 19 commits ahead of `main`, with no commits behind it.
+- Draft PR #1 exists. It is intentionally not merged.
+- A previous production build passed, but it was for an earlier commit.
+- The current production deployment still serves an earlier `main` commit, not the full expanded feature branch.
+
+## Release blockers / explicit non-claims
+
+The following are not complete or not yet verified and must not be represented as finished:
+
+1. **Professional certification banks:** the requirement is 200+ reviewed/approved questions for each of 18 programmes (3,600 minimum). Current verified content is 51 draft questions in Flock Associate and zero in the other 17 programmes. No certification exam is ready to publish.
+2. **Practical labs:** database foundations exist, but no populated practical lab catalogue or complete learner-facing lab execution/submission workflow has been verified.
+3. **Instructor Centre and Learning Studio:** instructor/session schema exists, but there are no instructor or session records and no verified end-to-end instructor authoring/upload workflow.
+4. **Quarterly Academy Live/webinars:** event and registration schema exists, but no event records or verified scheduling/registration/recording workflow has been confirmed.
+5. **Foundation readiness/exemptions:** three foundation paths exist; full placement assessment, exemption and remedial pathway behaviour still requires verification.
+6. **Production UI QA:** mobile/responsive, accessibility, navigation, learner, partner/MSP, corporate and administration flows need end-to-end production-candidate QA.
+7. **Latest source build:** the exact feature-branch head must pass CI after all remaining changes. The previous successful build was not for the latest complete release candidate.
+8. **Production deployment:** the full candidate must be deployed and smoke-tested before the Academy is announced.
+
+## Deployment decision
+
+**NO-GO until the release candidate is merged and deployed from the intended branch, the latest build is green, critical learner/admin flows pass smoke tests, and the product owner accepts the explicitly gated features.**
+
+If the 28 December release proceeds before certification banks, labs, instructor delivery and webinars are complete, it must be described as an initial Academy launch with those capabilities visibly marked as forthcoming or gated. Do not imply the entire approved ecosystem is live.
+
+## Following-week integrations
+
+- Configure and verify branded email using the existing Vorqara Resend account and approved Academy sender addresses; do not change unrelated DNS records.
+- Create/configure Paystack and implement server-verified payment callbacks, idempotency, payment reconciliation, refund/failed-payment handling and learner-bound certification entitlements.
+- Implement a live FX quote provider, quote timestamp/expiry, rounding and documented spread before enabling NGN checkout.
+- Keep payment and email secrets server-side and out of source control.
