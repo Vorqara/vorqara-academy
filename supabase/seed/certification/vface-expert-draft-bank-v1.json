@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-121",
+      "prompt": "A customer discovers that a malicious CI action used a stolen runner token to modify release artifacts and generate valid signatures. What is the incident commander’s priority?",
+      "options": [
+        "Revoke runner and signing identities, quarantine affected artifacts, map every workflow and deployment in scope, rebuild from trusted infrastructure and issue new attestations",
+        "Trust the signatures because they validate",
+        "Delete the malicious action and close the incident",
+        "Only rotate the developer's password"
+      ],
+      "answer_key": "A",
+      "explanation": "A compromised runner can produce valid signatures; the trust failure spans build identity, artifact integrity and deployment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-122",
+      "prompt": "A Forge scanner's rule pack was modified by an attacker to suppress critical findings, and the malicious pack was active for several weeks. What should the product owner do?",
+      "options": [
+        "Restore the previous rule pack and continue",
+        "Revoke the rule distribution identity, validate trusted rule provenance, identify affected scans and releases, notify customers and run retrospective scans with corrected rules",
+        "Delete all findings from the period",
+        "Disable all scanning"
+      ],
+      "answer_key": "B",
+      "explanation": "A malicious rule pack may invalidate past assurance and requires retrospective analysis, not only a forward fix.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-123",
+      "prompt": "A production artifact passes Forge policy, but the deployment platform cannot verify the signed release attestation because the signing service is unavailable. What is the safest response?",
+      "options": [
+        "Deploy based on a green dashboard",
+        "Accept a verbal confirmation from the release manager",
+        "Block promotion or use a formally governed emergency exception with independent evidence and audit; do not silently bypass verification",
+        "Disable signature checks"
+      ],
+      "answer_key": "C",
+      "explanation": "Deployment should verify the attestation at the enforcement point; service outages need an explicit controlled exception.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-124",
+      "prompt": "A customer discovers that an AI remediation suggestion included source code from another tenant. What should happen?",
+      "options": [
+        "Edit the suggestion and move on",
+        "Delete the chat history only",
+        "Disable the user's account",
+        "Contain AI retrieval and context caches, assess cross-tenant exposure, revoke affected access, preserve evidence and test isolation across retrieval, embeddings and prompts"
+      ],
+      "answer_key": "D",
+      "explanation": "Cross-tenant leakage can occur across multiple AI context stores and needs end-to-end containment and investigation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-125",
+      "prompt": "A critical vulnerability is introduced through a compromised compiler package, but the source repository and pull request were reviewed. What assurance failed?",
+      "options": [
+        "Build input and toolchain provenance; the reviewed source does not prove the compiler or generated artifact was trustworthy",
+        "The code review process",
+        "The repository branch protection",
+        "The source control identity"
+      ],
+      "answer_key": "A",
+      "explanation": "A trusted source review is insufficient if the toolchain that transforms source into the artifact is compromised.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-126",
+      "prompt": "A customer requests that an emergency release bypass a required scan engine because a regional worker is offline. What should the release authority do?",
+      "options": [
+        "Allow deployment because other engines passed",
+        "Apply the documented coverage-outage policy, assess artifact risk, obtain independent approval and compensating evidence or defer release",
+        "Mark the missing engine clean",
+        "Disable the engine requirement globally"
+      ],
+      "answer_key": "B",
+      "explanation": "Missing required coverage is an assurance gap and needs a controlled risk decision.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-127",
+      "prompt": "A scanner result is signed by a valid worker identity, but the job manifest references a different repository than the release. What should Forge do?",
+      "options": [
+        "Accept it because the worker is trusted",
+        "Change the repository name in the result",
+        "Reject the result as mismatched, preserve evidence and require a new scan bound to the correct project and source revision",
+        "Close all findings"
+      ],
+      "answer_key": "C",
+      "explanation": "Worker authenticity does not excuse a scope mismatch; results must be bound to the intended source.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-128",
+      "prompt": "A customer discovers that a critical rule was disabled by a project administrator and several releases passed during the period. What is the correct response?",
+      "options": [
+        "Re-enable the rule and move on",
+        "Delete the administrator's account",
+        "Assume no exploit occurred",
+        "Restore protected policy, identify all affected release decisions and artifacts, assess exposure and require retrospective scanning and governance remediation"
+      ],
+      "answer_key": "D",
+      "explanation": "A detection control bypass can invalidate release assurance and must be assessed across all affected releases.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-129",
+      "prompt": "A production artifact contains a malicious package that was signed by a trusted internal build identity after the identity was compromised. What is the right response?",
+      "options": [
+        "Revoke the compromised build identity, identify all artifacts signed during the exposure window, quarantine or rebuild them and re-establish signing trust",
+        "Trust the signature because it is internal",
+        "Only delete the package from source",
+        "Change the artifact tag"
+      ],
+      "answer_key": "A",
+      "explanation": "Internal signing authority can be compromised; all artifacts signed during the window require assessment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-130",
+      "prompt": "A customer wants to prove that an emergency exception did not allow a different artifact to deploy. What should be checked?",
+      "options": [
+        "The exception title",
+        "The exception's immutable artifact digest and release identifier against the deployed digest, plus approval and policy records",
+        "The release manager's email",
+        "The vulnerability severity only"
+      ],
+      "answer_key": "B",
+      "explanation": "Exception scope must be bound to immutable artifact identity and verified at deployment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-131",
+      "prompt": "A customer experiences a regional outage and local Forge workers have buffered scan results. What must be verified before central policy uses them?",
+      "options": [
+        "Only the file count",
+        "That the worker has rebooted",
+        "Result sequence integrity, job and artifact binding, worker identity, completeness and duplicate handling during replay",
+        "The dashboard's refresh interval"
+      ],
+      "answer_key": "C",
+      "explanation": "Buffered results need integrity and scope validation before they influence release decisions.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-132",
+      "prompt": "A vulnerability intelligence provider reports active exploitation for a component, but the package version mapping is ambiguous. What should Forge do?",
+      "options": [
+        "Apply the alert to every package with a similar name",
+        "Ignore the alert",
+        "Change every finding to critical",
+        "Preserve the source intelligence, resolve component identity and version evidence, expose uncertainty and apply a governed risk response"
+      ],
+      "answer_key": "D",
+      "explanation": "Incorrect component mapping can misdirect risk decisions; ambiguity should be resolved and made explicit.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
