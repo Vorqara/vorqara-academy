@@ -72,3 +72,5 @@
 .cert-import-panel{padding:14px;border:1px solid #d9e6f8;background:#f5f8ff;border-radius:8px;margin:15px 0}.cert-import-panel summary{font:800 12px Manrope;cursor:pointer;color:#2459b4}.cert-import-panel p{font-size:10px;line-height:1.7;color:#65798e}.cert-import-panel textarea{display:block;width:100%;border:1px solid #dce5ed;border-radius:7px;padding:10px;background:#fff;font:10px ui-monospace,monospace;margin:10px 0}
 
 .cert-review-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.cert-review-actions a{text-decoration:none;font-size:10px}
+
+.cert-owner-bulk{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px;margin:12px 0;background:#eff5ff;border:1px solid #d4e3fa;border-radius:8px}.cert-owner-bulk b{font:800 12px Manrope}.cert-owner-bulk p{font-size:10px;line-height:1.6;color:#63758a;margin:5px 0 0}@media(max-width:700px){.cert-owner-bulk{align-items:flex-start;flex-direction:column}}
