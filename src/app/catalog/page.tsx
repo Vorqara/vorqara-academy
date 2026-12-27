@@ -1,5 +1,7 @@
 "use client";
-import { ArrowRight, BookOpen, BriefcaseBusiness, Code2, GraduationCap, ShieldCheck, Users } from "lucide-react";\nimport { useEffect, useState } from "react";
+import { ArrowRight, BookOpen, BriefcaseBusiness, Code2, GraduationCap, ShieldCheck, Users } from "lucide-react";
+import { useEffect, useState } from "react";
+import Link from "next/link";
 
 const productPaths = [
   { name:"Vorqara Flock", area:"Endpoint security", tracks:["Sales","Sales Technical","Technical"] },
@@ -15,7 +17,10 @@ const rolePaths = [
   {icon:Code2,name:"Technical",desc:"Deployment, configuration, administration, troubleshooting and advanced operations."},
   {icon:GraduationCap,name:"Expert pathways",desc:"Advanced, cross-product architecture and specialist capability development."},
 ];
+type PublishedCourse={id:string;slug:string;title:string;summary:string;track:string;level:string;estimated_minutes:number;products?:{name:string;slug:string}};
 export default function Catalogue(){
+ const [courses,setCourses]=useState<PublishedCourse[]>([]);const [loading,setLoading]=useState(true);
+ useEffect(()=>{fetch("/api/academy/courses").then(async r=>{const d=await r.json();if(r.ok)setCourses(d.courses||[])}).catch(()=>{}).finally(()=>setLoading(false))},[]);
  return <main className="inner-page"><header className="inner-header"><a className="inner-brand" href="/" aria-label="Vorqara Academy home"><img src="/brand/vorqara-logo-horizontal-dark.svg" alt="Vorqara" width="170" height="40"/><span>ACADEMY</span></a><nav><a href="/">Home</a><a href="/partners">Partners & MSPs</a><a href="mailto:academy@vorqara.com">Contact</a></nav></header>
  <section className="inner-hero"><div className="section-label">LEARNING CATALOGUE</div><h1>Choose what you<br/><em>want to master.</em></h1><p>Explore role-based learning structures across the Vorqara portfolio. Each product curriculum is designed around sales, sales technical and technical responsibilities.</p><div className="catalog-status">CURRICULUM FRAMEWORK · COURSE ENROLMENT AND EXAM PURCHASE ARE NOT YET OPEN</div></section>
  <section className="catalog-content"><div className="catalog-title"><div><div className="section-label">AVAILABLE COURSES</div><h2>Published learning paths.</h2><p>Approved courses appear here when the Academy team publishes their curriculum.</p></div></div>{loading?<div className="catalog-empty">Loading published courses…</div>:courses.length?<div className="published-course-grid">{courses.map(c=><Link className="published-course-card" href={"/learn/"+c.slug} key={c.id}><span className="track-tag">{c.track.replace("_"," ")}</span><h3>{c.title}</h3><p>{c.summary}</p><div><small>{c.products?.name||"Vorqara Academy"} · {c.level} · {c.estimated_minutes} min</small><b>Open course <ArrowRight size={14}/></b></div></Link>)}</div>:<div className="catalog-empty"><b>New courses are being prepared.</b><p>Published courses will appear here after content review. Sign in to access your learner workspace.</p><Link href="/login">Sign in to Academy →</Link></div>}<div className="role-grid">{rolePaths.map(({icon:Icon,name,desc})=><article key={name}><Icon/><h3>{name}</h3><p>{desc}</p><span>Curriculum pathway <ArrowRight size={14}/></span></article>)}</div>
