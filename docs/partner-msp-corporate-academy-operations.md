@@ -1,0 +1,26 @@
+# Partner, MSP and Corporate Academy Operations
+
+## Organisation workspace
+The `/organization` workspace supports three organisation kinds: channel partner, managed service provider and corporate/enterprise. Organisation owners can invite employees and appoint permitted administrators. Organisation administrators can manage learners and training assignments; auditors have read-only reporting access. Membership changes and organisation actions are recorded in the Academy audit log.
+
+## Free team course assignment
+- Organisation owners, organisation administrators and training administrators can assign published courses that are explicitly marked free.
+- Administrators select one or more active organisation members and the course.
+- The server validates organisation membership, course publication/free status, role and selected learner list.
+- Enrolments are created or linked to the selected organisation, and the assignment history records who assigned the course and when.
+- Learner progress is visible in the organisation workspace alongside the existing course completion and certificate reports.
+- Direct client reads/writes of the assignment table are denied. All operations use authenticated RPCs with internal role checks and audit events.
+
+## Separate voucher operations
+Training and exam vouchers remain separate. The existing voucher wallet supports batches, allocation, status, expiry and employee assignment. Paystack purchase/checkout remains disabled until the company's payment configuration is completed.
+
+## Important entitlement boundary
+This implementation assigns only courses already marked free in the Academy catalogue. It does not yet verify a paid Vorqara product subscription before granting product-specific partner/MSP training. Product-subscription entitlements must be connected to the central Vorqara licensing/customer portal before claiming subscription-gated automatic training access. Paid course checkout is also not enabled.
+
+## Remaining organisation capabilities
+- Automated product-subscription entitlement sync and product-scoped training access.
+- Paid bulk voucher checkout and invoice/payment reconciliation after Paystack integration.
+- Email delivery of invitations after branded Academy email configuration.
+- CSV/XLSX reporting export and scheduled corporate learning reports.
+- Organisation-level learning plans with due dates and mandatory course assignments.
+- Authenticated end-to-end tests with separate owner, admin, training-admin, auditor and learner accounts.
