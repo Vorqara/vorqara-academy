@@ -30,7 +30,8 @@ export default function CertificationReviewPage(){
  const [editExplanation,setEditExplanation]=useState("");
  const [editDomain,setEditDomain]=useState("technical");
  const [editDifficulty,setEditDifficulty]=useState("associate");
- const [editing,setEditing]=useState(false);\n const [importJson,setImportJson]=useState("");
+ const [editing,setEditing]=useState(false);
+ const [importJson,setImportJson]=useState("");
  const selectedProgramme=programmes.find(p=>p.id===selected)||null;
  const loadProgrammes=useCallback(async()=>{
   const r=await fetch("/api/admin/certifications");if(r.status===401){router.replace("/login");return}
