@@ -119,3 +119,50 @@ begin
 end $$;
 revoke all on function public.academy_instructor_submit_resource(uuid) from public,anon;
 grant execute on function public.academy_instructor_submit_resource(uuid) to authenticated;
+
+alter table public.academy_instructor_resources add column if not exists lesson_id uuid references public.lessons(id) on delete set null;
+create index if not exists academy_instructor_resources_lesson_idx on public.academy_instructor_resources(lesson_id) where lesson_id is not null;
+create or replace function private.academy_can_read_lesson_resource(p_path text)
+returns boolean language sql stable security definer set search_path=''
+as $$ select exists(select 1 from public.academy_instructor_resources r join public.lessons l on l.id=r.lesson_id join public.course_modules m on m.id=l.module_id join public.enrollments e on e.course_id=m.course_id where r.storage_path=p_path and r.status='approved' and e.learner_id=(select auth.uid())); $$;
+revoke all on function private.academy_can_read_lesson_resource(text) from public,anon;
+grant execute on function private.academy_can_read_lesson_resource(text) to authenticated;
+drop policy if exists "Instructors and admins read Academy content" on storage.objects;
+drop policy if exists "Instructors admins and enrolled learners read Academy content" on storage.objects;
+create policy "Instructors admins and enrolled learners read Academy content" on storage.objects for select to authenticated
+using (bucket_id='academy-instructor-content' and (((storage.foldername(name))[1]=(select auth.uid())::text and (select private.academy_is_approved_instructor())) or (select private.academy_is_admin()) or (select private.academy_can_read_lesson_resource(name))));
+create or replace function public.academy_admin_list_lessons_for_resource_assignment()
+returns jsonb language plpgsql stable security definer set search_path=''
+as $$ begin
+ if not (select private.academy_is_admin()) then raise exception 'Administrator access required'; end if;
+ return coalesce((select jsonb_agg(jsonb_build_object('lesson_id',l.id,'lesson_title',l.title,'module_title',m.title,'course_id',c.id,'course_title',c.title,'course_slug',c.slug,'product_slug',p.slug) order by c.title,m.sort_order,l.sort_order) from public.lessons l join public.course_modules m on m.id=l.module_id join public.courses c on c.id=m.course_id left join public.products p on p.id=c.product_id),'[]'::jsonb);
+end $$;
+create or replace function public.academy_admin_assign_resource_to_lesson(p_resource_id uuid,p_lesson_id uuid)
+returns jsonb language plpgsql security definer set search_path=''
+as $$
+declare v_r public.academy_instructor_resources; v_course_slug text; v_product_slug text; v_lesson_title text;
+begin
+ if not (select private.academy_is_admin()) then raise exception 'Administrator access required'; end if;
+ select c.slug,p.slug,l.title into v_course_slug,v_product_slug,v_lesson_title from public.lessons l join public.course_modules m on m.id=l.module_id join public.courses c on c.id=m.course_id left join public.products p on p.id=c.product_id where l.id=p_lesson_id;
+ if v_lesson_title is null then raise exception 'Lesson not found'; end if;
+ select * into v_r from public.academy_instructor_resources where id=p_resource_id and status='approved' for update;
+ if v_r.id is null then raise exception 'Only approved resources can be assigned'; end if;
+ if v_r.course_slug is not null and v_r.course_slug<>v_course_slug then raise exception 'Resource course pathway does not match this lesson'; end if;
+ if v_r.product_key is not null and v_product_slug is not null and v_r.product_key<>v_product_slug then raise exception 'Resource product does not match this lesson'; end if;
+ update public.academy_instructor_resources set lesson_id=p_lesson_id,course_slug=v_course_slug,updated_at=now() where id=p_resource_id;
+ insert into public.audit_events(actor_id,action,resource_type,resource_id,metadata) values(auth.uid(),'academy.instructor_resource.assigned','instructor_resource',p_resource_id::text,jsonb_build_object('lesson_id',p_lesson_id,'course_slug',v_course_slug));
+ return jsonb_build_object('resource_id',p_resource_id,'lesson_id',p_lesson_id,'lesson_title',v_lesson_title,'course_slug',v_course_slug);
+end $$;
+create or replace function public.academy_learner_lesson_resources(p_lesson_ids uuid[])
+returns jsonb language plpgsql stable security definer set search_path=''
+as $$
+begin
+ if auth.uid() is null then raise exception 'Sign in required'; end if;
+ return coalesce((select jsonb_agg(jsonb_build_object('id',r.id,'lesson_id',r.lesson_id,'title',r.title,'description',r.description,'resource_type',r.resource_type,'storage_path',r.storage_path,'file_name',r.file_name,'mime_type',r.mime_type) order by r.created_at) from public.academy_instructor_resources r join public.lessons l on l.id=r.lesson_id join public.course_modules m on m.id=l.module_id join public.enrollments e on e.course_id=m.course_id and e.learner_id=auth.uid() where r.status='approved' and r.lesson_id=any(coalesce(p_lesson_ids,'{}'::uuid[]))),'[]'::jsonb);
+end $$;
+revoke all on function public.academy_admin_list_lessons_for_resource_assignment() from public,anon;
+revoke all on function public.academy_admin_assign_resource_to_lesson(uuid,uuid) from public,anon;
+revoke all on function public.academy_learner_lesson_resources(uuid[]) from public,anon;
+grant execute on function public.academy_admin_list_lessons_for_resource_assignment() to authenticated;
+grant execute on function public.academy_admin_assign_resource_to_lesson(uuid,uuid) to authenticated;
+grant execute on function public.academy_learner_lesson_resources(uuid[]) to authenticated;
