@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 96,
+    "total": 108,
     "technical": 60,
-    "architecture": 36,
+    "architecture": 48,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 24,
-      "B": 24,
-      "C": 24,
-      "D": 24
+      "A": 27,
+      "B": 27,
+      "C": 27,
+      "D": 27
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2039,6 +2039,258 @@
       ],
       "answer_key": "D",
       "explanation": "A freshness claim requires evidence of the exact intelligence data and policy state used at decision time.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-097",
+      "prompt": "A customer requires Forge to support a zero-trust build architecture where every scan worker is independently verified before receiving repository access. What should be implemented?",
+      "options": [
+        "Workload attestation and identity-bound admission, short-lived scoped repository credentials, policy version verification and continuous worker health checks",
+        "A shared worker password",
+        "A list of worker IP addresses",
+        "A permanent repository token"
+      ],
+      "answer_key": "A",
+      "explanation": "Zero-trust worker admission verifies identity and posture before granting access and limits credential lifetime.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-098",
+      "prompt": "A customer wants to preserve a single source of truth for finding lifecycle while allowing multiple scanner engines to contribute evidence. What is the best architecture?",
+      "options": [
+        "Let each scanner independently close findings",
+        "Canonical finding lifecycle with source-specific evidence records, deduplication, provenance and controlled state transitions",
+        "A global free-text alert stream",
+        "Delete duplicate records automatically"
+      ],
+      "answer_key": "B",
+      "explanation": "A common lifecycle prevents inconsistent states while preserving each engine's evidence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-099",
+      "prompt": "A customer requires that local policy extensions cannot change global vulnerability intelligence or severity mappings. What should be separated?",
+      "options": [
+        "The dashboard and website",
+        "The repository name",
+        "Policy evaluation extensions from trusted intelligence ingestion and severity normalisation authority, with read-only scoped access",
+        "The developer accounts"
+      ],
+      "answer_key": "C",
+      "explanation": "Extensions should consume trusted intelligence but not modify the underlying source or global mapping.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-100",
+      "prompt": "A Forge service needs to support tenant-specific data encryption and customer-held keys while maintaining central audit. What is appropriate?",
+      "options": [
+        "A global shared key",
+        "A plaintext analytics database",
+        "A key stored in each browser",
+        "Tenant-scoped encryption and key provider integration with central audit metadata that does not expose key material"
+      ],
+      "answer_key": "D",
+      "explanation": "Central audit can track operations without holding customer cryptographic keys or plaintext evidence.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-101",
+      "prompt": "A customer requires that a compromised project administrator cannot approve a release exception and alter the policy that evaluates it. What control is strongest?",
+      "options": [
+        "Separation of duties across project, policy and risk-acceptance roles, protected policy versions and independent exception approval",
+        "A shared admin account",
+        "A warning message",
+        "A quarterly access review only"
+      ],
+      "answer_key": "A",
+      "explanation": "The requester, policy administrator and risk approver should not be the same unchecked authority.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-102",
+      "prompt": "A customer wants to ensure that custom scanner output cannot inject untrusted HTML or scripts into the analyst console. What should Forge enforce?",
+      "options": [
+        "Trust the scanner because it is authenticated",
+        "Schema validation, output encoding, content sanitisation and isolation of external evidence rendering",
+        "Disable all custom scanners",
+        "Allow raw HTML in findings"
+      ],
+      "answer_key": "B",
+      "explanation": "Authenticated scanners can still emit malicious content; output must be validated and safely rendered.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-103",
+      "prompt": "A customer wants to run scans across a large distributed microservice estate but maintain accurate service ownership. What should the architecture include?",
+      "options": [
+        "Only repository names",
+        "One global project owner",
+        "Service catalog integration with repository, component and artifact relationships plus ownership and environment mapping",
+        "A manual list of developers"
+      ],
+      "answer_key": "C",
+      "explanation": "Ownership and service mapping enable risk triage across distributed repositories and deployed services.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-104",
+      "prompt": "A customer requires that a policy gate be deterministic across repeated evaluations of the same artifact. What should be controlled?",
+      "options": [
+        "The dashboard refresh interval",
+        "The developer's timezone",
+        "The browser version",
+        "Policy, scanner and intelligence versions, configuration, artifact identity and evaluation inputs with reproducible decision logs"
+      ],
+      "answer_key": "D",
+      "explanation": "Deterministic decisions require fixed, recorded inputs and versions.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-105",
+      "prompt": "A customer wants to support secure build provenance when builds are executed by multiple CI providers. What is the best approach?",
+      "options": [
+        "Normalise provider attestations into a common verified provenance model while preserving provider signatures, identity and build-specific evidence",
+        "Trust any JSON provenance document",
+        "Use a shared CI administrator token",
+        "Ignore provider differences"
+      ],
+      "answer_key": "A",
+      "explanation": "A common model supports governance while retaining the native trust evidence from each build provider.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-106",
+      "prompt": "A customer requires that a scanner cannot alter its own job assignment or target project scope. What should be enforced?",
+      "options": [
+        "Allow the worker to select any repository",
+        "Signed job manifests and server-side authorization binding worker identity to approved project and source scope",
+        "A warning in the job output",
+        "A shared worker account"
+      ],
+      "answer_key": "B",
+      "explanation": "Job scope should be assigned and verified by the orchestrator, not chosen by the worker.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-107",
+      "prompt": "A customer wants to support secure deletion of proprietary source snippets while preserving finding and release evidence. What is required?",
+      "options": [
+        "Delete the entire tenant",
+        "Keep every snippet forever",
+        "Separate source evidence retention from metadata/attestation retention, with verified deletion, legal holds and cryptographic erasure where appropriate",
+        "Move snippets to a public archive"
+      ],
+      "answer_key": "C",
+      "explanation": "Data-class-specific lifecycle lets the platform preserve necessary audit evidence without retaining unnecessary source.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-108",
+      "prompt": "A customer asks for a formal threat model for Forge's AI-assisted remediation feature. What should it include?",
+      "options": [
+        "Only prompt examples",
+        "A list of supported languages",
+        "The model's benchmark score",
+        "Prompt injection, source/data exfiltration, cross-tenant retrieval, insecure code generation, tool authority, human review and audit boundaries"
+      ],
+      "answer_key": "D",
+      "explanation": "AI remediation introduces both data and action risks that need explicit trust-boundary analysis.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
