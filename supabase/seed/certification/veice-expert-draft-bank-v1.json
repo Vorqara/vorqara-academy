@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 168,
+    "total": 176,
     "technical": 60,
     "architecture": 60,
-    "scenario": 48,
+    "scenario": 56,
     "answer_key_distribution": {
-      "A": 42,
-      "B": 42,
-      "C": 42,
-      "D": 42
+      "A": 44,
+      "B": 44,
+      "C": 44,
+      "D": 44
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3551,6 +3551,174 @@
       ],
       "answer_key": "D",
       "explanation": "Provider replacement must re-establish trust from known-good keys and preserve identity mapping without carrying compromise forward.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-169",
+      "prompt": "A privileged role is granted through an emergency access package, but the package's expiry job is delayed. What should the identity platform do?",
+      "options": [
+        "Enforce expiry at the authorization and token/session layer, alert on delayed cleanup and reconcile downstream grants until revocation is verified",
+        "Wait for the scheduled job and allow access",
+        "Extend the package automatically",
+        "Hide the expired package from the user interface"
+      ],
+      "answer_key": "A",
+      "explanation": "Expiry must be enforced where authority is used, not depend only on a background cleanup job.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-170",
+      "prompt": "A company acquires a subsidiary whose identity provider uses weak account recovery. The subsidiary must remain federated temporarily. What is the strongest interim control?",
+      "options": [
+        "Accept all subsidiary authentication as equivalent to corporate assurance",
+        "Apply trust restrictions, require stronger assurance for sensitive applications, limit privileged claims and monitor recovery-related risk while remediation proceeds",
+        "Disable all identity monitoring",
+        "Share corporate administrator credentials with subsidiary staff"
+      ],
+      "answer_key": "B",
+      "explanation": "Federation should be constrained to the assurance level actually provided, with sensitive access protected by stronger controls.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-171",
+      "prompt": "An enterprise's access analytics model flags an identity as risky because of unusual access patterns, but the user is a legitimate incident responder. What should happen?",
+      "options": [
+        "Automatically suspend all incident response accounts",
+        "Ignore the alert because the user is an administrator",
+        "Use context-aware investigation and an approved responder exception with scoped authority, enhanced logging and expiry",
+        "Permanently whitelist the identity"
+      ],
+      "answer_key": "C",
+      "explanation": "Risk signals should be investigated and exceptions should be temporary, scoped and monitored rather than permanent.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-172",
+      "prompt": "A lifecycle integration creates a new application account every time an employee's department changes. What is the root architectural issue?",
+      "options": [
+        "The user has too many devices",
+        "The application uses a dark theme",
+        "The employee's email address is too long",
+        "Provisioning lacks stable identity correlation and idempotent update semantics for mover events"
+      ],
+      "answer_key": "D",
+      "explanation": "A department change should update an existing identity's entitlements, not create a new identity each time.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-173",
+      "prompt": "An attacker uses a compromised OAuth client to request scopes beyond its original purpose. What should the IAM platform enforce?",
+      "options": [
+        "Scope minimisation, consent governance, client identity validation, risk monitoring and revocation of excessive grants",
+        "Allow clients to expand scopes without review",
+        "Use the same client secret for every application",
+        "Ignore delegated permissions for machine identities"
+      ],
+      "answer_key": "A",
+      "explanation": "OAuth client permissions must remain bounded to the registered purpose and be governed when scopes change.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-174",
+      "prompt": "A global company wants to separate identity administration from application entitlement ownership. What is the best model?",
+      "options": [
+        "Give identity administrators ownership of every business permission",
+        "Centralise identity lifecycle and authentication controls while delegating application entitlement decisions to accountable owners under global policy and audit",
+        "Allow application owners to manage employee passwords",
+        "Let each user approve their own application access"
+      ],
+      "answer_key": "B",
+      "explanation": "Separation preserves central identity security while ensuring business owners remain accountable for application access.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-175",
+      "prompt": "An enterprise requires a full audit trail of changes to authentication policy. Which evidence is essential?",
+      "options": [
+        "Only the current policy document",
+        "Only the number of users affected",
+        "Actor, approval, reason, previous and new policy version, effective scope, rollout result and rollback history",
+        "A screenshot of the login page"
+      ],
+      "answer_key": "C",
+      "explanation": "Policy audit must capture decision provenance and the actual deployment outcome, not just the final state.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-176",
+      "prompt": "A customer requests that high-risk identity events automatically trigger account disablement. What should the architect consider?",
+      "options": [
+        "Disable every identity whenever any risk alert occurs",
+        "Allow the model to disable accounts without logging",
+        "Use only IP address as the risk signal",
+        "Define confidence thresholds, impact-aware response tiers, human review for disruptive actions and safe rollback with audit"
+      ],
+      "answer_key": "D",
+      "explanation": "Automated response must balance containment against false positives and business disruption through governed thresholds and review.",
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
