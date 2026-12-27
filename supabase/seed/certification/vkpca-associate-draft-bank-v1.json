@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 136,
+    "total": 140,
     "technical": 60,
     "architecture": 60,
-    "scenario": 16,
+    "scenario": 20,
     "answer_key_distribution": {
-      "A": 34,
-      "B": 34,
-      "C": 34,
-      "D": 34
+      "A": 35,
+      "B": 35,
+      "C": 35,
+      "D": 35
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2879,6 +2879,90 @@
       ],
       "answer_key": "D",
       "explanation": "Shared credentials amplify compromise; staged uniqueness reduces lateral movement while managing operational dependencies.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-137",
+      "prompt": "A customer terminates a managed service provider relationship, but the provider's technician still has an active privileged session. What is the priority?",
+      "options": [
+        "Revoke the delegation and active sessions, rotate exposed credentials where needed and verify that no provider access remains",
+        "Wait for the technician to close the session",
+        "Remove the provider from the billing system only",
+        "Rename the provider organisation"
+      ],
+      "answer_key": "A",
+      "explanation": "Termination must revoke live authority and verify downstream session and credential closure.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-138",
+      "prompt": "A privileged session recording is missing after an outage. What should the incident owner do?",
+      "options": [
+        "Create a replacement recording from memory",
+        "Preserve related gateway and target logs, investigate recording pipeline and storage integrity, document the evidence gap and remediate",
+        "Close the incident because the session ended",
+        "Ask the user to recreate the session"
+      ],
+      "answer_key": "B",
+      "explanation": "A missing record is an evidence integrity issue; preserve alternative sources and document the gap rather than fabricating evidence.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-139",
+      "prompt": "A database owner approves read-only access, but the user can run write statements through the brokered session. What should happen?",
+      "options": [
+        "Ask the user to be careful",
+        "Record a warning and allow access",
+        "Stop the session, correct target privilege enforcement and retest before granting access",
+        "Change the request to administrator after the fact"
+      ],
+      "answer_key": "C",
+      "explanation": "Effective privileges must match approved scope; a mismatch requires containment and correction.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Keybox scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vkpca-assoc-140",
+      "prompt": "A team discovers that a former employee's SSH key remains authorised on production servers after Keybox access was revoked. What is the correct action?",
+      "options": [
+        "Assume the key is harmless because the vault account is disabled",
+        "Wait until the key is used",
+        "Delete the employee's email account",
+        "Remove or revoke the target-side key, verify propagation across servers and investigate any post-departure use"
+      ],
+      "answer_key": "D",
+      "explanation": "Revoking vault access alone may not revoke copied target credentials; target-side trust must be removed and checked.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
