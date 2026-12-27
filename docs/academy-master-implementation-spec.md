@@ -230,8 +230,17 @@ Professional certification is a separate paid assessment service. There are 18 t
 - Partner/MSP/corporate bulk seats may be purchased by an organisation and allocated to named users. Once allocated, each seat is bound to its designated learner.
 - Ordinary learners must not see or manage voucher codes or a voucher wallet. They should see examination eligibility, purchase/seat status and attempts remaining. Voucher/entitlement administration remains an internal/organisation-admin function.
 
-### 8.3 Certification pricing
-Certification prices are not yet approved. Do not invent or publish prices. Build a configurable pricing model supporting NGN and USD, product/level price, one-attempt or two-attempt seat policy, retake purchases, bulk seat pricing and enterprise/partner pricing. Paystack checkout remains disabled until the user's Paystack account and integration are completed next week.
+### 8.3 Approved certification pricing
+The approved USD list prices are identical across all six product programmes:
+- Associate: **US$99**, one attempt.
+- Professional: **US$179**, one attempt.
+- Expert: **US$279**, two attempts included in one purchase.
+
+USD is the authoritative list currency. An optional NGN checkout amount must be calculated from a fresh, timestamped USD/NGN FX quote at checkout. Show the rate, quote timestamp, NGN total and expiry to the learner; do not hardcode a permanent naira price. FX provider, rounding/spread and quote-lock duration are part of the Paystack integration workstream. Payment remains disabled until Paystack is configured and tested.
+
+A paid seat is bound to one registered learner. Associate and Professional failures require a new paid seat. Expert includes two attempts; no cash refund for an unused second attempt after a first-attempt pass. Organisational bulk seats may be purchased centrally but must be allocated to named learners.
+
+The 18 certification programmes carry these approved prices in the database. They remain unpublished/unavailable for live examination until each programme has at least 200 technically and editorially reviewed, approved questions and the secure 100-question/80-minute exam workflow passes QA. Generated or draft questions must never be served to candidates.
 
 ## 9. Course assessments versus certification examinations
 
