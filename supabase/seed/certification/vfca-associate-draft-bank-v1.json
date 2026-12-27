@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 166,
+    "total": 178,
     "technical": 60,
-    "architecture": 48,
+    "architecture": 60,
     "scenario": 58,
     "answer_key_distribution": {
-      "A": 42,
-      "B": 43,
-      "C": 42,
-      "D": 39
+      "A": 45,
+      "B": 46,
+      "C": 45,
+      "D": 42
     }
   },
   "review_statement": "Internal AI-assisted first-pass technical review is recorded as passed. Owner approval and independent qualified SME validation remain pending. Do not publish this bank or use it for live examinations.",
@@ -3518,6 +3518,258 @@
       "sme_review_reference": null,
       "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending.",
       "answer_key": "D"
+    },
+    {
+      "id": "00000167-f10c-4a01-9a01-000000000167",
+      "prompt": "Which design choice best supports separation between two customer organisations using a shared Flock service?",
+      "options": [
+        "Enforce tenant-scoped authorisation on every data access and verify organisation ownership server-side",
+        "Use different colours for each organisation in the dashboard",
+        "Hide one organisation’s devices with frontend filtering only",
+        "Store all devices under one shared administrator account"
+      ],
+      "answer_key": "A",
+      "explanation": "Tenant isolation must be enforced at the service and data-access layers; visual filtering alone does not prevent cross-tenant access.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000168-f10c-4a01-9a01-000000000168",
+      "prompt": "A customer requires its endpoint records to remain in its own environment. Which deployment discussion is most relevant?",
+      "options": [
+        "Whether a customer-managed or private deployment model meets the data-residency and operational requirements",
+        "Whether the dashboard supports dark mode",
+        "Whether the agent icon can be customised",
+        "Whether users can export their browser bookmarks"
+      ],
+      "answer_key": "B",
+      "explanation": "A customer-managed or private deployment may address data control and residency, subject to validated product support and operational responsibilities.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000169-f10c-4a01-9a01-000000000169",
+      "prompt": "What is the most appropriate role for a central licensing service in a customer-managed Flock deployment?",
+      "options": [
+        "Replace the customer’s endpoint management and security controls",
+        "Validate entitlement and deployment authorisation without requiring unnecessary customer telemetry",
+        "Collect all endpoint user documents",
+        "Allow every customer administrator to view every other tenant"
+      ],
+      "answer_key": "C",
+      "explanation": "Central licensing should establish entitlement while preserving tenant boundaries and minimising data transferred from customer environments.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000170-f10c-4a01-9a01-000000000170",
+      "prompt": "Which architecture principle best supports reliable endpoint policy rollout across a large fleet?",
+      "options": [
+        "Let each endpoint invent its own policy version",
+        "Disable rollback to prevent configuration drift",
+        "Use staged deployment, versioning, health monitoring and a controlled rollback path",
+        "Apply every change to every endpoint simultaneously without monitoring"
+      ],
+      "answer_key": "D",
+      "explanation": "Staged rollout and observable versions reduce blast radius and make failures recoverable.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000171-f10c-4a01-9a01-000000000171",
+      "prompt": "Why should the endpoint identity lifecycle include revocation as well as enrolment?",
+      "options": [
+        "A lost, retired or compromised device must no longer authenticate as an active managed endpoint",
+        "Revocation makes endpoint inventory unnecessary",
+        "It guarantees that the device has been securely erased",
+        "It removes the need for administrator approvals"
+      ],
+      "answer_key": "A",
+      "explanation": "A complete lifecycle must disable credentials when trust is withdrawn, preventing retired or compromised devices from continuing to authenticate.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000172-f10c-4a01-9a01-000000000172",
+      "prompt": "Which design most effectively prevents an administrator in one organisation from managing another organisation’s devices?",
+      "options": [
+        "Bind administrator permissions to an organisation and enforce the scope on every management operation",
+        "Use a shared password for all customer administrators",
+        "Rely on the organisation name in the URL",
+        "Allow the browser to submit an arbitrary tenant identifier without checking it"
+      ],
+      "answer_key": "B",
+      "explanation": "Server-side tenant-scoped authorisation must be applied to each action; URL structure is not an access control.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000173-f10c-4a01-9a01-000000000173",
+      "prompt": "A customer asks for high availability for its Flock management plane. What should be designed first?",
+      "options": [
+        "A longer device hostname",
+        "Failure domains, service dependencies, recovery objectives and tested failover procedures",
+        "A larger logo for the management portal",
+        "A policy that disables all endpoint reporting during maintenance"
+      ],
+      "answer_key": "C",
+      "explanation": "High availability depends on understanding dependencies, failure domains and recovery requirements, then validating failover and restoration.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000174-f10c-4a01-9a01-000000000174",
+      "prompt": "Which data-flow principle is most appropriate when an organisation uses a customer-managed deployment?",
+      "options": [
+        "Share all customer records with every partner",
+        "Make data residency solely a frontend setting",
+        "Document and minimise outbound data flows, with customer control and explicit purposes",
+        "Send a full copy of all endpoint telemetry to the vendor by default"
+      ],
+      "answer_key": "D",
+      "explanation": "Customer-managed deployments require transparent data-flow boundaries and minimised, purpose-limited outbound telemetry.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000175-f10c-4a01-9a01-000000000175",
+      "prompt": "What is the strongest reason to separate administrative roles for policy management and audit review?",
+      "options": [
+        "It supports separation of duties and reduces the risk of one person changing controls and concealing the evidence",
+        "It makes every user a super administrator",
+        "It removes the need for access reviews",
+        "It prevents administrators from seeing their own assigned tasks"
+      ],
+      "answer_key": "A",
+      "explanation": "Separating policy administration from audit review helps preserve independent oversight and accountability.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000176-f10c-4a01-9a01-000000000176",
+      "prompt": "Which architecture decision most directly supports secure integration with an organisation’s directory service?",
+      "options": [
+        "Use documented protocols, scoped service credentials, least privilege and auditable synchronisation",
+        "Trust every directory attribute without validation",
+        "Store directory passwords in endpoint log files",
+        "Allow unauthenticated directory queries from the internet"
+      ],
+      "answer_key": "B",
+      "explanation": "Documented, scoped integrations reduce credential exposure and ensure directory synchronisation is controlled and auditable.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000177-f10c-4a01-9a01-000000000177",
+      "prompt": "Why should a Flock architecture define retention periods for endpoint telemetry?",
+      "options": [
+        "To avoid recording event timestamps",
+        "To balance investigation needs, storage cost, privacy and regulatory obligations",
+        "To ensure every event is kept forever",
+        "To allow all tenants to inspect one another’s history"
+      ],
+      "answer_key": "C",
+      "explanation": "Retention rules should reflect operational need and legal/privacy obligations, rather than retaining data indefinitely or exposing it across tenants.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000178-f10c-4a01-9a01-000000000178",
+      "prompt": "Which capability is most important for safely expanding a Flock deployment from a pilot to an enterprise fleet?",
+      "options": [
+        "Allowing unreviewed policy changes across the fleet",
+        "Using a single shared enrolment credential for every endpoint",
+        "Capacity planning, staged rollout, tenant-scoped administration and operational monitoring",
+        "Removing all monitoring after pilot completion"
+      ],
+      "answer_key": "D",
+      "explanation": "Enterprise expansion requires scale planning and controlled rollout, with monitoring and access boundaries maintained as fleet size grows.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
