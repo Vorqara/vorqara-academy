@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 36,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Associate-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-121",
+      "prompt": "A business wants to centralise identity management for 20 applications. Which approach is the best starting point?",
+      "options": [
+        "Classify applications by protocol and lifecycle capability, identify authoritative identity data and owners, then prioritise integrations by risk and business value",
+        "Connect every application using the same unverified connector",
+        "Create a separate administrator account for every employee",
+        "Disable local application accounts before testing the integrations"
+      ],
+      "answer_key": "A",
+      "explanation": "An application inventory and capability assessment establish a safe, prioritised integration plan.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-122",
+      "prompt": "Why should identity architecture use stable unique identifiers rather than display names to match accounts?",
+      "options": [
+        "Display names are always encrypted",
+        "Display names can change or be duplicated, while stable identifiers preserve reliable correlation and audit lineage",
+        "Stable identifiers eliminate the need for authentication",
+        "Display names cannot be shown in reports"
+      ],
+      "answer_key": "B",
+      "explanation": "Stable identifiers avoid collisions and preserve continuity when human-readable attributes change.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-123",
+      "prompt": "A company wants to allow each department to manage its own application access requests. What architecture is appropriate?",
+      "options": [
+        "Give every department unrestricted platform administrator access",
+        "Create one shared account per department",
+        "Use delegated approver roles scoped to department or application ownership, with central policy and audit",
+        "Allow employees to approve requests for their own department"
+      ],
+      "answer_key": "C",
+      "explanation": "Scoped delegation supports local decisions without granting broad platform control.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-124",
+      "prompt": "An enterprise plans to deploy identity services across two regions. What should be considered for federation continuity?",
+      "options": [
+        "Only the colour of the regional login page",
+        "Whether both regions have the same building address",
+        "Whether all users have the same job title",
+        "Redundant endpoints and signing-key lifecycle, metadata distribution, failover behaviour and relying-party trust configuration"
+      ],
+      "answer_key": "D",
+      "explanation": "Federation continuity depends on endpoint availability and consistent trust/key handling across regions.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-125",
+      "prompt": "A company wants to enforce consistent access policy for browser and mobile applications. What should be designed?",
+      "options": [
+        "Common policy principles with platform-specific authentication, token storage, session and recovery controls",
+        "One identical cookie configuration for every device",
+        "A policy that ignores mobile clients",
+        "A separate ungoverned identity database for each mobile app"
+      ],
+      "answer_key": "A",
+      "explanation": "Shared policy principles need platform-specific implementation to account for different client security models.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-126",
+      "prompt": "What is the architectural purpose of a central identity directory?",
+      "options": [
+        "To store every application database",
+        "To provide governed identity records and attributes that can support authentication, provisioning and access decisions",
+        "To replace all application business logic",
+        "To let users edit other employees' records"
+      ],
+      "answer_key": "B",
+      "explanation": "A directory provides structured identity information for connected services, subject to appropriate access and governance.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-127",
+      "prompt": "A company has applications that support SAML, OIDC and SCIM. How should the integration architecture treat these protocols?",
+      "options": [
+        "Use them interchangeably for the same function",
+        "Use SCIM for interactive authentication and SAML for file transfer",
+        "Use each according to its purpose: federation authentication/claims for SAML or OIDC and lifecycle provisioning for SCIM",
+        "Avoid protocol documentation because vendors implement them identically"
+      ],
+      "answer_key": "C",
+      "explanation": "These standards serve different roles; selecting them correctly prevents integration and lifecycle design errors.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-128",
+      "prompt": "A company wants a single portal for employees to launch assigned applications. What should determine which tiles are displayed?",
+      "options": [
+        "The employee's browser history",
+        "A random application rotation",
+        "The number of applications owned by IT",
+        "The user's authenticated identity, assigned entitlements, organisational scope and application availability policy"
+      ],
+      "answer_key": "D",
+      "explanation": "Portal visibility should reflect governed assignments and availability, not arbitrary or user-controlled display rules.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-129",
+      "prompt": "A business wants to support emergency access during an identity provider outage. Which architectural safeguard is essential?",
+      "options": [
+        "A controlled break-glass account or process with protected custody, monitoring, limited scope and post-use review",
+        "A shared password posted in the server room",
+        "A permanent global administrator account for every manager",
+        "A bypass that disables all access checks"
+      ],
+      "answer_key": "A",
+      "explanation": "Emergency access should restore critical operations without creating an unmonitored permanent bypass.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-130",
+      "prompt": "An organisation wants identity lifecycle automation but some legacy applications cannot accept automated provisioning. What should the architecture include?",
+      "options": [
+        "Pretend the legacy applications are automatically integrated",
+        "Document manual or connector-assisted fulfilment, assign accountable owners, track completion and review exceptions",
+        "Ignore those applications because they are old",
+        "Give users local administrator rights to create their own accounts"
+      ],
+      "answer_key": "B",
+      "explanation": "Legacy gaps require explicit exception workflows and accountability rather than hidden manual access.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-131",
+      "prompt": "A company wants to use role-based access for employees with multiple responsibilities. What should the architecture support?",
+      "options": [
+        "Only one role per employee with no exceptions",
+        "A universal role for all employees",
+        "Multiple approved roles or scoped entitlements with conflict checks, ownership and periodic review",
+        "Self-assignment of any role by the user"
+      ],
+      "answer_key": "C",
+      "explanation": "Multiple duties may require multiple entitlements, but their combination must remain governed and reviewed.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veica-assoc-132",
+      "prompt": "A business needs to separate identity administration from application data ownership. What design is appropriate?",
+      "options": [
+        "Allow identity administrators to access all application data by default",
+        "Use one shared account for identity and application owners",
+        "Remove application owners from access decisions",
+        "Keep identity lifecycle and federation administration separate from application-level data authorization and assign clear owners for each"
+      ],
+      "answer_key": "D",
+      "explanation": "Identity proves and provisions users; each application still controls its data and business permissions under defined ownership.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
