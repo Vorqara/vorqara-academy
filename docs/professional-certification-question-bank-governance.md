@@ -37,7 +37,12 @@ The current 151-question Flock Associate draft bank and its review-state metadat
 ## Current state
 
 - 18 professional certification programmes exist; all are unpublished.
-- Flock Associate contains 51 draft questions. None has technical review, owner approval or independent SME validation recorded.
+- Flock Associate contains 151 draft questions. All 151 have passed internal AI-assisted first-pass technical review; owner approval and independent SME validation remain pending.
 - The other 17 programmes contain no questions.
 - No certification programme is eligible for publication.
 - The admin console is available at `/admin/certifications` after administrator sign-in.
+
+
+## Local bank validation utility
+
+Run `npm run validate:certification -- <path-to-bank.json> <associate|professional|expert>` to check a bank before import. The utility checks the 200-question target, exact 60/60/80 domain composition, duplicate prompts, four distinct options, answer keys, explanations, level alignment and review-state counts. It is a structural quality gate, not a substitute for technical review, owner approval or independent SME validation.
