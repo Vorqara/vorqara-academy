@@ -1,0 +1,25 @@
+import { ArrowRight, BookOpen, BriefcaseBusiness, Code2, GraduationCap, ShieldCheck, Users } from "lucide-react";
+
+const productPaths = [
+  { name:"Vorqara Flock", area:"Endpoint security", tracks:["Sales","Sales Technical","Technical"] },
+  { name:"Vorqara Entry", area:"Identity & access management", tracks:["Sales","Sales Technical","Technical"] },
+  { name:"Vorqara Keybox", area:"Privileged access management", tracks:["Sales","Sales Technical","Technical"] },
+  { name:"Vorqara Forge", area:"Application & code security", tracks:["Sales","Sales Technical","Technical"] },
+  { name:"Vorqara Beacon", area:"Detection & security operations", tracks:["Sales","Sales Technical","Technical"] },
+  { name:"Vorqara Spark", area:"AI & security intelligence", tracks:["Sales","Sales Technical","Technical"] },
+];
+const rolePaths = [
+  {icon:BriefcaseBusiness,name:"Sales",desc:"Positioning, discovery, qualification, value propositions, commercial models and objections."},
+  {icon:Users,name:"Sales Technical",desc:"Technical discovery, architecture, demonstrations, integration design and pre-sales delivery."},
+  {icon:Code2,name:"Technical",desc:"Deployment, configuration, administration, troubleshooting and advanced operations."},
+  {icon:GraduationCap,name:"Expert pathways",desc:"Advanced, cross-product architecture and specialist capability development."},
+];
+export default function Catalogue(){
+ return <main className="inner-page"><header className="inner-header"><a className="inner-brand" href="/">VORQARA <span>ACADEMY</span></a><nav><a href="/">Home</a><a href="/partners">Partners & MSPs</a><a href="mailto:academy@vorqara.com">Contact</a></nav></header>
+ <section className="inner-hero"><div className="section-label">LEARNING CATALOGUE</div><h1>Choose what you<br/><em>want to master.</em></h1><p>Explore role-based learning structures across the Vorqara portfolio. Each product curriculum is designed around sales, sales technical and technical responsibilities.</p><div className="catalog-status">CURRICULUM FRAMEWORK · COURSE ENROLMENT AND EXAM PURCHASE ARE NOT YET OPEN</div></section>
+ <section className="catalog-content"><div className="catalog-title"><div><div className="section-label">LEARN BY ROLE</div><h2>Start with your responsibility.</h2></div></div><div className="role-grid">{rolePaths.map(({icon:Icon,name,desc})=><article key={name}><Icon/><h3>{name}</h3><p>{desc}</p><span>Curriculum pathway <ArrowRight size={14}/></span></article>)}</div>
+ <div className="catalog-title product-title"><div><div className="section-label">LEARN BY PRODUCT</div><h2>Six products. Three tracks each.</h2><p>Sales, Sales Technical and Technical learning paths will be maintained independently so credentials reflect the learner's actual role and demonstrated skills.</p></div></div>
+ <div className="catalog-product-grid">{productPaths.map((p,i)=><article key={p.name}><div className="catalog-product-number">0{i+1}</div><h3>{p.name}</h3><p>{p.area}</p><div className="track-list">{p.tracks.map(t=><span key={t}>{t}</span>)}</div></article>)}</div>
+ <div className="credential-note"><ShieldCheck/><div><h3>Credentials are earned, not assumed.</h3><p>Sales, Sales Technical and Technical credentials will have separate learning outcomes and assessments. Technical certification is not automatically awarded for completing a sales pathway. Exam delivery, grading and certificate issuance will be activated after the secure assessment system is implemented.</p></div></div>
+ </section><footer className="inner-footer"><a href="/">Vorqara Academy</a><span>Learn. Enable. Certify.</span><a href="mailto:academy@vorqara.com">academy@vorqara.com</a></footer></main>
+}
