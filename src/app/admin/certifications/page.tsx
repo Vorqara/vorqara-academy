@@ -66,7 +66,7 @@ export default function CertificationReviewPage(){
  }
  async function importQuestions(){
   if(!selected)return;setBusy(true);setError("");setNotice("");
-  try{const parsed=JSON.parse(importJson);if(!Array.isArray(parsed))throw Error("The import file must contain a JSON array.");const r=await fetch("/api/admin/certifications/import",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({program_id:selected,questions:parsed})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice(`${d.result.imported} questions imported as drafts. No review approvals were applied.`);setImportJson("");await refresh()}
+  try{const parsed=JSON.parse(importJson);const batch=Array.isArray(parsed)?parsed:parsed?.questions;if(!Array.isArray(batch))throw Error("The import file must contain a JSON array or a question-bank object with a questions array.");const r=await fetch("/api/admin/certifications/import",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({program_id:selected,questions:batch})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice(`${d.result.imported} questions imported as drafts. No review approvals were applied.`);setImportJson("");await refresh()}
   catch(e){setError(e instanceof Error?e.message:"Unable to import question batch.")}finally{setBusy(false)}
  }
  async function bulkOwnerDecision(status:"approved"|"rejected"){
