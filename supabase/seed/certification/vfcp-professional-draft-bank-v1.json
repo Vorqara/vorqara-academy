@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 168,
+    "total": 180,
     "technical": 60,
-    "architecture": 48,
+    "architecture": 60,
     "scenario": 60,
     "answer_key_distribution": {
-      "A": 43,
-      "B": 42,
-      "C": 42,
-      "D": 41
+      "A": 46,
+      "B": 45,
+      "C": 45,
+      "D": 44
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -3552,6 +3552,258 @@
       "answer_key": "D",
       "explanation": "Detection quality needs evidence-based validation and tuning while avoiding both alert floods and blind suppression.",
       "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000169-f20c-4a01-9a01-000000000169",
+      "prompt": "A customer requires Flock's central service to operate during a prolonged loss of the vendor's licence service. What entitlement architecture should be designed?",
+      "options": [
+        "Signed, bounded entitlements with defined offline grace, expiry, renewal and revocation behaviour, plus auditable validation",
+        "Disable licence validation permanently when the network is unavailable",
+        "Permit endpoints to create their own licence claims",
+        "Require the customer to upload raw endpoint data to the vendor to renew"
+      ],
+      "answer_key": "A",
+      "explanation": "Offline entitlement validation needs cryptographically verifiable claims and explicit limits so availability does not become indefinite unauthorised use.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000170-f20c-4a01-9a01-000000000170",
+      "prompt": "A customer wants to delegate endpoint policy administration to regional teams while retaining central control of high-risk settings. What is the strongest policy architecture?",
+      "options": [
+        "Give all regional administrators full policy control and review changes monthly",
+        "Use centrally enforced guardrails, scoped delegated permissions, policy inheritance/overrides and approval for protected settings",
+        "Allow regions to fork policies without lineage",
+        "Use browser-side controls to hide protected settings"
+      ],
+      "answer_key": "B",
+      "explanation": "Guardrails and server-enforced delegation support local operations without surrendering central governance.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000171-f20c-4a01-9a01-000000000171",
+      "prompt": "A deployment architecture includes a message queue between endpoint ingestion and detection processing. What reliability properties should be specified?",
+      "options": [
+        "Only the queue vendor's advertised throughput",
+        "A maximum queue size and no retry behaviour",
+        "Delivery guarantees, ordering needs, idempotency, dead-letter handling, retention, backpressure and replay controls",
+        "Allow messages to be silently dropped when consumers are unavailable"
+      ],
+      "answer_key": "C",
+      "explanation": "Queue reliability depends on explicit delivery and recovery semantics, not only throughput or capacity.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000172-f20c-4a01-9a01-000000000172",
+      "prompt": "A customer requires cryptographic separation between tenant data at rest. Which design decision is most important?",
+      "options": [
+        "Use one encryption key for every tenant to simplify operations",
+        "Encrypt only database backups",
+        "Store encryption keys in the same unrestricted application table as customer data",
+        "Define tenant key hierarchy and custody, access isolation, rotation, revocation and recovery procedures"
+      ],
+      "answer_key": "D",
+      "explanation": "Tenant-level cryptographic separation depends on a governed key hierarchy and access lifecycle, not just enabling encryption.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000173-f20c-4a01-9a01-000000000173",
+      "prompt": "A customer wants to connect Flock to a data lake but restricts the export to approved security events. Which architecture is appropriate?",
+      "options": [
+        "Use an allowlisted, versioned export schema with scoped credentials, filtering at the trusted service boundary, minimisation and delivery audit",
+        "Provide a direct database replica containing all tenant tables",
+        "Allow the data lake to query endpoints directly",
+        "Export every event and rely on the data lake team to remove prohibited fields"
+      ],
+      "answer_key": "A",
+      "explanation": "Data minimisation and scope enforcement belong at the trusted export boundary, before data leaves the platform.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000174-f20c-4a01-9a01-000000000174",
+      "prompt": "A customer asks for a guarantee that a Flock control-plane backup can be restored to any supported deployment model. What should the team do?",
+      "options": [
+        "Promise portability because all deployments use PostgreSQL",
+        "Define and test model-specific backup compatibility, secrets/key dependencies, storage dependencies, version constraints and restoration procedures",
+        "Copy database files to another platform without validation",
+        "Ignore deployment-specific configuration because it is not customer data"
+      ],
+      "answer_key": "B",
+      "explanation": "Restore portability depends on more than database bytes; keys, secrets, storage and version compatibility must be included and tested.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000175-f20c-4a01-9a01-000000000175",
+      "prompt": "A security architecture review finds that the same service identity can both approve and execute high-impact endpoint actions. What is the preferred correction?",
+      "options": [
+        "Add a warning banner to the admin console",
+        "Require operators to type a reason after execution",
+        "Separate approval and execution authority with policy-enforced workflow, attributable identities and auditable exception handling",
+        "Remove approval records to reduce administrative work"
+      ],
+      "answer_key": "C",
+      "explanation": "Separation of duties must be enforced by distinct permissions and workflow transitions, not warnings or after-the-fact comments.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000176-f20c-4a01-9a01-000000000176",
+      "prompt": "A customer requires endpoint management to remain available during a control-plane database maintenance window. Which architecture concern should be addressed?",
+      "options": [
+        "Let agents accept unsigned policies during maintenance",
+        "Disable all local endpoint controls",
+        "Allow all writes to an unreplicated secondary database",
+        "Define maintenance-mode behaviour, local policy continuity, read/write availability, queued operations and safe reconciliation after service restoration"
+      ],
+      "answer_key": "D",
+      "explanation": "Maintenance continuity must preserve trustworthy local enforcement and define how deferred state is reconciled when the control plane returns.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000177-f20c-4a01-9a01-000000000177",
+      "prompt": "A customer needs an auditable inventory of all software components included in the Flock server release. What should release engineering provide?",
+      "options": [
+        "A versioned software bill of materials linked to signed release artifacts, vulnerability review and provenance evidence",
+        "A list of direct dependencies from a developer's laptop",
+        "A marketing page listing major frameworks",
+        "A checksum without component metadata"
+      ],
+      "answer_key": "A",
+      "explanation": "An SBOM linked to a verifiable release provides component transparency and supports vulnerability response.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000178-f20c-4a01-9a01-000000000178",
+      "prompt": "An enterprise requires a change advisory board to approve production Flock upgrades. Which release workflow is best?",
+      "options": [
+        "Allow engineers to deploy directly and notify the board afterwards",
+        "Use signed artifacts, staged environments, test evidence, change approval, controlled promotion, rollback criteria and audit trail",
+        "Permit the CAB to edit binaries before deployment",
+        "Disable automatic rollback to avoid interruption"
+      ],
+      "answer_key": "B",
+      "explanation": "Controlled promotion links verified artifacts and test evidence to formal approval and operational rollback.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000179-f20c-4a01-9a01-000000000179",
+      "prompt": "A customer asks for a private deployment with no outbound internet connectivity. What should the architecture team document?",
+      "options": [
+        "That all features will behave identically without external services",
+        "Only the firewall rule that blocks outbound traffic",
+        "Offline dependencies, update/import process, licence validation, time synchronisation, support diagnostics, telemetry boundaries and degraded-mode behaviour",
+        "A requirement that administrators temporarily open all outbound ports"
+      ],
+      "answer_key": "C",
+      "explanation": "Disconnected operation changes service dependencies and lifecycle assumptions; these must be explicit and tested.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000180-f20c-4a01-9a01-000000000180",
+      "prompt": "A customer requests that a single global administrator can impersonate any tenant user for troubleshooting. What is the safer alternative?",
+      "options": [
+        "Grant unrestricted impersonation with no audit because the role is trusted",
+        "Create a shared support account in every tenant",
+        "Allow impersonation through a hidden URL",
+        "Use customer-approved, time-bound support access with narrow scope, explicit session indication, audit and prohibition of sensitive actions unless separately authorised"
+      ],
+      "answer_key": "D",
+      "explanation": "Support access should be transparent, bounded and attributable rather than enabling unrestricted covert impersonation.",
+      "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
       "technical_review_status": "passed",
