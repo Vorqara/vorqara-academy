@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 144,
+    "total": 156,
     "technical": 60,
     "architecture": 60,
-    "scenario": 24,
+    "scenario": 36,
     "answer_key_distribution": {
-      "A": 36,
-      "B": 36,
-      "C": 36,
-      "D": 36
+      "A": 39,
+      "B": 39,
+      "C": 39,
+      "D": 39
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -3047,6 +3047,258 @@
       ],
       "answer_key": "D",
       "explanation": "Time differences may be caused by clock skew; correlation should preserve source times and normalise consistently.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-145",
+      "prompt": "A customer reports an alert for a suspicious PowerShell command on a server, but the command was launched by an approved deployment pipeline. What should the analyst verify?",
+      "options": [
+        "Pipeline identity and job, approved change, command arguments, parent process, target scope and whether the activity matches expected deployment behaviour",
+        "Only the command name",
+        "The server's screen size",
+        "The user's office location"
+      ],
+      "answer_key": "A",
+      "explanation": "Approved automation can still be misused; verify the exact job and command context.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-146",
+      "prompt": "A cloud alert shows a new role trust policy allowing an external account to assume a privileged role. What should be checked?",
+      "options": [
+        "Only the role display name",
+        "Change actor and approval, trusted principal, conditions, source account, subsequent role assumptions and resource activity",
+        "The cloud provider logo",
+        "The number of cloud resources"
+      ],
+      "answer_key": "B",
+      "explanation": "External trust changes can create cross-account persistence and require scope and use investigation.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-147",
+      "prompt": "An analyst sees a high volume of alerts from a single endpoint, but no other sources report suspicious activity. What should be considered?",
+      "options": [
+        "Automatically isolate every endpoint",
+        "Close all alerts",
+        "Potential local outbreak, agent/parser issue or noisy rule; inspect raw events, process behaviour and detection version before disposition",
+        "Delete the endpoint"
+      ],
+      "answer_key": "C",
+      "explanation": "A single-host alert spike can have several causes and needs evidence-based triage.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-148",
+      "prompt": "A customer wants to know whether an attacker accessed sensitive files after compromising a user account. What should Beacon correlate?",
+      "options": [
+        "Only the sign-in location",
+        "Only failed login events",
+        "The user's job title",
+        "Identity and session events, file access and export logs, endpoint process activity and network destinations within the relevant time window"
+      ],
+      "answer_key": "D",
+      "explanation": "Impact analysis should trace the compromised identity into actual data access and transfer.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-149",
+      "prompt": "A security team detects a new scheduled task on a domain controller, created by an unfamiliar service account. What should the analyst do?",
+      "options": [
+        "Treat it as high priority, verify service account ownership and expected changes, inspect task action and execution history and correlate domain controller activity",
+        "Ignore it because it is a service account",
+        "Delete the task before preserving evidence",
+        "Change the task name"
+      ],
+      "answer_key": "A",
+      "explanation": "Unexpected persistence on a domain controller can have broad identity infrastructure impact.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-150",
+      "prompt": "A customer reports that an alert's source IP is different from the address shown in the firewall log. What should be checked?",
+      "options": [
+        "Assume one log is wrong",
+        "NAT, proxy and load-balancer translation, event parsing and time alignment, preserving both original and translated addresses",
+        "The analyst's browser",
+        "The source system's colour scheme"
+      ],
+      "answer_key": "B",
+      "explanation": "Network intermediaries can change observed addresses; correlation should account for translation and provenance.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-151",
+      "prompt": "A threat-intelligence indicator is later reclassified as benign. What should Beacon operations do?",
+      "options": [
+        "Delete all historical cases",
+        "Keep all related alerts malicious",
+        "Update the indicator with provenance and effective time, reassess affected alerts and preserve historical decisions and analyst actions",
+        "Disable the feed"
+      ],
+      "answer_key": "C",
+      "explanation": "Intelligence corrections should update current interpretation without erasing historical decision context.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-152",
+      "prompt": "A customer wants to ensure a case cannot be closed while a critical evidence source is still missing. What should Beacon enforce?",
+      "options": [
+        "A warning message",
+        "A longer case title",
+        "A dashboard badge",
+        "Case closure requirements that include evidence-source completeness or an explicitly approved documented gap"
+      ],
+      "answer_key": "D",
+      "explanation": "Cases should not be represented as complete when required evidence is absent without a recorded exception.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-153",
+      "prompt": "A cloud audit source reports an administrator created a new access key, but the event actor field is missing after parsing. What should happen?",
+      "options": [
+        "Treat the event as incomplete, preserve raw payload, correct the parser and reprocess affected events before relying on attribution",
+        "Assume the account owner created it",
+        "Delete the alert",
+        "Mark it low severity"
+      ],
+      "answer_key": "A",
+      "explanation": "Missing actor attribution is a parser/data quality issue that should be corrected from raw evidence.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-154",
+      "prompt": "An analyst sees a suspicious outbound connection from a server that normally communicates with a backup provider. What is the best approach?",
+      "options": [
+        "Block all backup traffic",
+        "Validate destination identity, process, timing, data volume and expected backup job context, then compare with baseline and related events",
+        "Ignore all traffic to the provider",
+        "Delete the event"
+      ],
+      "answer_key": "B",
+      "explanation": "Expected destinations can be abused; process and behaviour context determines whether the connection is legitimate.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-155",
+      "prompt": "A user reports they did not approve an MFA prompt, but Beacon shows a successful login shortly afterward. What should happen?",
+      "options": [
+        "Close the alert because login succeeded",
+        "Ask the user to approve another prompt",
+        "Treat as suspected account compromise, revoke sessions and tokens as appropriate, secure the identity and investigate subsequent activity",
+        "Disable MFA for all users"
+      ],
+      "answer_key": "C",
+      "explanation": "A successful login after an unapproved MFA prompt suggests possible compromise and warrants containment.",
+      "domain": "scenario",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsa-assoc-156",
+      "prompt": "A customer wants to preserve evidence when an endpoint is isolated and later reimaged. What should the analyst collect first?",
+      "options": [
+        "Only the endpoint name",
+        "A screenshot of the desktop",
+        "The user's statement",
+        "Relevant endpoint telemetry, process and file evidence, timestamps, identity and network context, and integrity-protected evidence references before reimage"
+      ],
+      "answer_key": "D",
+      "explanation": "Reimaging can destroy volatile and local evidence; collect relevant records before rebuilding.",
       "domain": "scenario",
       "difficulty": "associate",
       "review_status": "draft",
