@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 84,
+    "total": 96,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 21,
-      "B": 21,
-      "C": 21,
-      "D": 21
+      "A": 24,
+      "B": 24,
+      "C": 24,
+      "D": 24
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1787,6 +1787,258 @@
       ],
       "answer_key": "D",
       "explanation": "Exit planning must preserve the ability to verify historical release decisions after service termination.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-085",
+      "prompt": "A customer requires that a release attestation remain verifiable even if the original Forge SaaS service is unavailable years later. What should the architecture provide?",
+      "options": [
+        "Portable signed attestations, durable verification metadata, trusted key history and offline verification procedures independent of the live service",
+        "A URL to the current dashboard",
+        "A permanent vendor account",
+        "A screenshot of the release"
+      ],
+      "answer_key": "A",
+      "explanation": "Long-term assurance needs portable evidence and key provenance that can be verified without depending on the service remaining online.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-086",
+      "prompt": "A customer wants to support customer-managed scanner workers across multiple cloud accounts without sharing credentials between accounts. What is the strongest model?",
+      "options": [
+        "One global worker identity",
+        "Federated workload identities scoped per account and project, short-lived credentials, isolated execution and central policy verification",
+        "A shared administrator token",
+        "A permanent SSH key"
+      ],
+      "answer_key": "B",
+      "explanation": "Per-account workload identity prevents one worker credential from becoming a cross-account trust path.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-087",
+      "prompt": "A customer requires that a policy engine cannot infer or access source content beyond the finding evidence it needs. What should be implemented?",
+      "options": [
+        "A larger database",
+        "A manual access review",
+        "Data minimisation and field-level capability APIs that expose only authorised evidence, with tenant and project scope enforced at runtime",
+        "A shared admin account"
+      ],
+      "answer_key": "C",
+      "explanation": "Policy evaluation should be given only the information needed for its decision, reducing exposure and accidental data access.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-088",
+      "prompt": "A customer wants to prevent a compromised scanner from issuing a valid release attestation directly. What should the architecture enforce?",
+      "options": [
+        "Give scanners the signing key but rotate it monthly",
+        "Allow scanners to update release status",
+        "Use a shared signing key across all services",
+        "Separate scanner identities from attestation signing authority; require independent policy evaluation and a distinct protected signer"
+      ],
+      "answer_key": "D",
+      "explanation": "Detection engines should not possess the authority to approve the release evidence they generate.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-089",
+      "prompt": "A customer wants to support offline policy evaluation in a restricted network. What should the signed policy package include?",
+      "options": [
+        "Policy version, scope, expiry, trusted issuer, required scanner versions, anti-rollback metadata and integrity protection",
+        "Only a JSON file",
+        "A list of repository names",
+        "A dashboard URL"
+      ],
+      "answer_key": "A",
+      "explanation": "Offline policy needs enough signed metadata to validate scope, freshness and compatibility without central connectivity.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-090",
+      "prompt": "A customer needs to prove that a vulnerable component was absent from a deployed artifact after remediation. What should Forge preserve?",
+      "options": [
+        "Only the current repository branch",
+        "Before-and-after SBOM/component evidence, immutable artifact digests, build provenance and deployment inventory",
+        "A developer statement",
+        "The package's homepage"
+      ],
+      "answer_key": "B",
+      "explanation": "Component absence claims require comparable artifact-level evidence and deployment confirmation.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-091",
+      "prompt": "A customer wants to allow a local team to tune detection rules but not weaken critical global policies. What is the correct architecture?",
+      "options": [
+        "Allow unrestricted local edits",
+        "Use one global rule file",
+        "Scoped local rule overlays with protected global constraints, signed versions, impact simulation and approval",
+        "A shared admin password"
+      ],
+      "answer_key": "C",
+      "explanation": "Local tuning should be constrained by protected policy and made traceable through versioning and approval.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-092",
+      "prompt": "A Forge platform must prevent one tenant's custom scanner from consuming all worker capacity. What should be implemented?",
+      "options": [
+        "Unlimited job execution",
+        "One queue with no limits",
+        "A warning to the tenant",
+        "Tenant-aware quotas, concurrency and resource limits, fair scheduling and monitored priority overrides"
+      ],
+      "answer_key": "D",
+      "explanation": "Resource isolation prevents noisy-neighbour denial of service across tenants.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-093",
+      "prompt": "A customer wants to guarantee that a signed SBOM describes the exact final binary after post-processing. What is required?",
+      "options": [
+        "Generate or validate the SBOM after final packaging and bind it to the final artifact digest with provenance",
+        "Sign the source lockfile only",
+        "Use the same SBOM for every release",
+        "Rely on the image tag"
+      ],
+      "answer_key": "A",
+      "explanation": "Post-processing can change components; the SBOM must be tied to the final immutable artifact.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-094",
+      "prompt": "A customer wants to ensure that a critical scanner rule is not disabled by a compromised project administrator. What should be enforced?",
+      "options": [
+        "A warning in the UI",
+        "Protected rule administration, incompatible duties, signed policy updates and independent approval for critical detection changes",
+        "A longer password",
+        "A monthly reminder"
+      ],
+      "answer_key": "B",
+      "explanation": "Critical detection controls are part of the security policy authority and should not be changed unilaterally.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-095",
+      "prompt": "A customer discovers that Forge's AI assistant summarised a finding using source snippets from another tenant. What is the correct response?",
+      "options": [
+        "Change the summary wording",
+        "Delete the AI assistant",
+        "Contain the retrieval path, assess cross-tenant data exposure, revoke affected context access and test tenant isolation across embeddings, caches and prompts",
+        "Disable all source scanning"
+      ],
+      "answer_key": "C",
+      "explanation": "AI retrieval can create cross-tenant leakage through multiple data stores and must be investigated end-to-end.",
+      "domain": "architecture",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vface-exp-096",
+      "prompt": "A customer wants to prove that a release gate did not use stale vulnerability intelligence during a regional outage. What should be recorded?",
+      "options": [
+        "The dashboard's last refresh time only",
+        "A developer comment",
+        "The release manager's email",
+        "Intelligence bundle version, signature, issue/expiry time, policy freshness threshold, regional cache state and gate evaluation result"
+      ],
+      "answer_key": "D",
+      "explanation": "A freshness claim requires evidence of the exact intelligence data and policy state used at decision time.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
