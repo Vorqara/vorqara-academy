@@ -16,6 +16,7 @@ export const metadata: Metadata = {
     siteName: "Vorqara Academy",
     type: "website",
   },
+  icons: { icon: "/brand/vorqara-favicon.svg", shortcut: "/brand/vorqara-favicon.svg" },
   robots: { index: true, follow: true },
 };
 
