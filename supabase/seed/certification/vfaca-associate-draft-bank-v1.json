@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 24,
-    "technical": 24,
+    "total": 36,
+    "technical": 36,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 6,
-      "B": 6,
-      "C": 6,
-      "D": 6
+      "A": 9,
+      "B": 9,
+      "C": 9,
+      "D": 9
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -527,6 +527,258 @@
       ],
       "answer_key": "D",
       "explanation": "Exceptions must be reviewed at expiry and renewed only with current evidence and accountable risk acceptance.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-025",
+      "prompt": "A web application builds SQL queries by concatenating user input into the query string. Which risk does this create?",
+      "options": [
+        "SQL injection because untrusted input can alter the structure of the database query",
+        "Broken session timeout",
+        "Weak endpoint inventory",
+        "Excessive password rotation"
+      ],
+      "answer_key": "A",
+      "explanation": "String concatenation with untrusted input can let attackers alter SQL syntax; parameterised queries are the safer pattern.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-026",
+      "prompt": "A project uses an open-source library with a known vulnerability. Which information helps determine remediation priority?",
+      "options": [
+        "The library's logo and homepage design",
+        "Affected version, vulnerability severity, exploitability, application exposure, reachability and available fixed versions",
+        "The number of developers on the project",
+        "The repository's star count"
+      ],
+      "answer_key": "B",
+      "explanation": "Prioritisation combines technical severity with actual application context and remediation options.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-027",
+      "prompt": "A developer wants to ensure an API endpoint rejects unauthorised requests. Which test is most relevant?",
+      "options": [
+        "A screenshot of the endpoint",
+        "A test that only checks the HTTP response time",
+        "Authorization tests covering unauthenticated, unauthorised and cross-tenant requests for each sensitive operation",
+        "A test that verifies the page title"
+      ],
+      "answer_key": "C",
+      "explanation": "Authorization testing verifies that identity and permission boundaries are enforced for sensitive API actions.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-028",
+      "prompt": "A CI pipeline downloads a dependency from an unverified package source. What supply-chain risk should Forge surface?",
+      "options": [
+        "Weak password policy",
+        "Expired user accounts",
+        "Missing endpoint heartbeat",
+        "Dependency provenance and integrity risk, including untrusted source or package tampering"
+      ],
+      "answer_key": "D",
+      "explanation": "Package source and integrity are part of software supply-chain assurance.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-029",
+      "prompt": "A source scanner flags a potential command injection where a user input is passed to a shell. What should the developer review?",
+      "options": [
+        "Whether untrusted input reaches command construction and whether safe APIs or strict argument handling can eliminate shell interpretation",
+        "Whether the server has a strong password",
+        "Whether the user has MFA",
+        "Whether the command output is colourful"
+      ],
+      "answer_key": "A",
+      "explanation": "Command injection risk depends on whether attacker-controlled data can become executable shell syntax.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-030",
+      "prompt": "A team wants to reduce false positives in Forge without hiding real vulnerabilities. What should it do?",
+      "options": [
+        "Disable all security rules",
+        "Tune rules with evidence-backed exclusions, contextual validation and regression checks, retaining ownership and review of suppressions",
+        "Set every finding to informational",
+        "Stop scanning pull requests"
+      ],
+      "answer_key": "B",
+      "explanation": "False-positive management should be evidence-based and auditable, not a blanket suppression of security coverage.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-031",
+      "prompt": "A developer adds an insecure deserialization library to a service. What should Forge help assess?",
+      "options": [
+        "The service's branding",
+        "The number of commits",
+        "Whether untrusted serialized data can reach dangerous deserialization paths and what safer formats or validation controls are available",
+        "The age of the developer's laptop"
+      ],
+      "answer_key": "C",
+      "explanation": "Deserialization risk depends on trust boundaries and how untrusted serialized data is processed.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-032",
+      "prompt": "A build artifact is signed, but the signing key is stored as a long-lived CI variable accessible to every project. What is the main issue?",
+      "options": [
+        "The artifact file name is too long",
+        "The signature algorithm is always invalid",
+        "The build process uses too many steps",
+        "Signing authority is over-broad and exposed; isolate signing identity, scope access, protect key custody and audit signing operations"
+      ],
+      "answer_key": "D",
+      "explanation": "Signing keys are high-value trust roots and must be isolated from broad build access.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-033",
+      "prompt": "A team uses a container image tag called latest in production. What is the security concern?",
+      "options": [
+        "The tag is mutable and may resolve to different image content over time; pin immutable digests and verify provenance",
+        "The image cannot run on Linux",
+        "The tag automatically encrypts the image",
+        "The container has no network access"
+      ],
+      "answer_key": "A",
+      "explanation": "Immutable digests provide stable artifact identity and support reproducible, verifiable deployment.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-034",
+      "prompt": "A developer fixes an insecure direct object reference by hiding a record identifier in the UI. Is this sufficient?",
+      "options": [
+        "Yes, because hidden identifiers cannot be guessed",
+        "No; server-side object-level authorization must verify the caller's right to access each requested record",
+        "Yes, if the identifier is long",
+        "Only if the page uses HTTPS"
+      ],
+      "answer_key": "B",
+      "explanation": "UI concealment is not an authorization control; the server must enforce access to each object.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-035",
+      "prompt": "A vulnerability scanner reports an outdated base image in several services. What is the most efficient remediation approach?",
+      "options": [
+        "Patch each running container manually",
+        "Disable image scanning",
+        "Update the maintained base image, rebuild dependent images, validate tests and roll out through the normal release pipeline",
+        "Rename the images"
+      ],
+      "answer_key": "C",
+      "explanation": "Rebuilding from a maintained base image creates a repeatable fix across dependent services.",
+      "domain": "technical",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-036",
+      "prompt": "A team wants to know whether a vulnerability was introduced by a specific pull request. Which Forge capability is useful?",
+      "options": [
+        "Endpoint device inventory",
+        "Identity lifecycle reporting",
+        "Privileged session recording",
+        "Finding history and source-control integration that correlate scan results with commits and pull requests"
+      ],
+      "answer_key": "D",
+      "explanation": "Source-control correlation helps identify when and where a security issue entered the codebase.",
       "domain": "technical",
       "difficulty": "associate",
       "review_status": "draft",
