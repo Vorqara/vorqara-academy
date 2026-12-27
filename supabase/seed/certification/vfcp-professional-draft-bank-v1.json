@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 156,
+    "total": 168,
     "technical": 60,
     "architecture": 48,
-    "scenario": 48,
+    "scenario": 60,
     "answer_key_distribution": {
-      "A": 40,
-      "B": 39,
-      "C": 39,
-      "D": 38
+      "A": 43,
+      "B": 42,
+      "C": 42,
+      "D": 41
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -3300,6 +3300,258 @@
       "answer_key": "D",
       "explanation": "A separated entitlement plane can preserve central licensing while respecting customer-controlled data deployment, subject to explicit trust and availability rules.",
       "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000157-f20c-4a01-9a01-000000000157",
+      "prompt": "A customer reports that several endpoints show healthy status even though their last heartbeat is older than the configured freshness threshold. What should the incident owner do?",
+      "options": [
+        "Treat the status as stale or unknown, investigate the freshness evaluation path and correct the reporting logic before asserting fleet health",
+        "Assume the endpoints are healthy because the last known heartbeat succeeded",
+        "Reset the freshness threshold to a longer value without customer approval",
+        "Delete the stale endpoints from the dashboard"
+      ],
+      "answer_key": "A",
+      "explanation": "A stale heartbeat cannot establish current health. The product must distinguish last-known status from fresh verified status.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000158-f20c-4a01-9a01-000000000158",
+      "prompt": "An attacker is suspected of using a stolen administrator session to alter endpoint policy assignments. What is the most important immediate control action?",
+      "options": [
+        "Wait for the next scheduled access review",
+        "Revoke the suspected session and credentials, restrict affected privileges, preserve audit evidence and review policy changes for impact",
+        "Delete all policy history to prevent further misuse",
+        "Disable authentication for all tenant users"
+      ],
+      "answer_key": "B",
+      "explanation": "Contain the compromised identity while preserving evidence and assessing unauthorised policy changes.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000159-f20c-4a01-9a01-000000000159",
+      "prompt": "A customer finds that an approved policy exception remained active after its business justification expired. Which control failed?",
+      "options": [
+        "Endpoint inventory discovery",
+        "Agent heartbeat delivery",
+        "Exception lifecycle governance, including expiry enforcement, owner review and audit of overdue exceptions",
+        "Certificate verification for installer packages"
+      ],
+      "answer_key": "C",
+      "explanation": "Exceptions require an enforced expiry and review process, not only a recorded justification.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000160-f20c-4a01-9a01-000000000160",
+      "prompt": "A critical endpoint has no network connectivity, but the customer asks whether its isolation action succeeded. What should the responder communicate?",
+      "options": [
+        "Confirm isolation because the request was submitted",
+        "Assume isolation succeeded because the endpoint is offline",
+        "Mark the incident resolved to avoid duplicate alerts",
+        "Report that enforcement is unverified, retain the requested-action state and coordinate an approved out-of-band validation or containment procedure"
+      ],
+      "answer_key": "D",
+      "explanation": "Loss of connectivity prevents confirmation. The responder must not conflate a requested action with verified enforcement.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000161-f20c-4a01-9a01-000000000161",
+      "prompt": "A customer identifies unexpected endpoint agent removal on a group of servers. What should the investigation prioritise?",
+      "options": [
+        "Correlate agent lifecycle events, local administrative activity, deployment tooling, tamper signals and change approvals while preserving evidence",
+        "Immediately reinstall the agent and discard the prior state",
+        "Assume the removal was caused by a normal upgrade",
+        "Disable lifecycle audit events to reduce noise"
+      ],
+      "answer_key": "A",
+      "explanation": "Unexpected removal may be malicious or operational. Correlation and evidence preservation should precede remediation.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000162-f20c-4a01-9a01-000000000162",
+      "prompt": "A security team sees a sudden increase in detections after enabling a new telemetry source. What is the best way to handle the surge?",
+      "options": [
+        "Suppress all alerts from the new source permanently",
+        "Validate event quality and source mapping, tune detection logic with controlled tests, and preserve visibility for potentially real threats",
+        "Lower every alert to informational severity",
+        "Disable the source without documenting the change"
+      ],
+      "answer_key": "B",
+      "explanation": "A new source can change event volume and semantics. Validate data and tune with evidence rather than blanket suppression.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000163-f20c-4a01-9a01-000000000163",
+      "prompt": "An endpoint repeatedly fails a security posture check because its operating system is outside the supported version range. What should the customer-facing report show?",
+      "options": [
+        "Compliant, because the endpoint is still reporting",
+        "Non-compliant without explaining the reason",
+        "Unsupported or out-of-policy with the detected version, policy requirement and remediation guidance",
+        "No result, so the endpoint is excluded from all reporting"
+      ],
+      "answer_key": "C",
+      "explanation": "Unsupported platform state should be explicit and actionable rather than misrepresented as compliant or hidden.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000164-f20c-4a01-9a01-000000000164",
+      "prompt": "A customer requests a forensic export, but the incident case includes records from several tenants due to an earlier aggregation error. What should the response team do?",
+      "options": [
+        "Send the full export and ask the recipient to filter it",
+        "Remove tenant names from the file and send all records",
+        "Share the export through an unrestricted link",
+        "Stop the export, contain the cross-tenant disclosure risk, isolate and validate the authorised tenant scope, and follow the incident/privacy process"
+      ],
+      "answer_key": "D",
+      "explanation": "A potentially cross-tenant export must be halted until scope and authorisation are verified; this may itself require incident handling.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000165-f20c-4a01-9a01-000000000165",
+      "prompt": "A customer experiences repeated policy rollout failures only on endpoints using an older supported agent version. What is the most useful next step?",
+      "options": [
+        "Reproduce against the documented version matrix, identify compatibility or migration requirements and plan a controlled agent upgrade or supported policy adjustment",
+        "Remove the older agents from the compliance denominator",
+        "Force the newest policy format without compatibility testing",
+        "Disable policy acknowledgement for those endpoints"
+      ],
+      "answer_key": "A",
+      "explanation": "Version-specific failures need compatibility analysis and a controlled remediation path, not exclusion or bypass.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000166-f20c-4a01-9a01-000000000166",
+      "prompt": "An MSP customer disputes an incident response action performed by an MSP analyst. Which records should be assembled first?",
+      "options": [
+        "Only the analyst's employment record",
+        "Customer scope and delegation, analyst identity and role, request/approval, action details, timestamps, endpoint acknowledgement and incident communications",
+        "The analyst's personal device inventory",
+        "A screenshot of the alert severity"
+      ],
+      "answer_key": "B",
+      "explanation": "Dispute resolution requires a complete chain of delegated authority, individual attribution, approval and action evidence.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000167-f20c-4a01-9a01-000000000167",
+      "prompt": "A customer reports that a Flock policy change was made during an approved change freeze. What should the service owner do?",
+      "options": [
+        "Delete the change record if the change was successful",
+        "Assume the freeze did not apply to administrators",
+        "Preserve the change and approval evidence, determine whether an authorised exception existed, assess impact and correct the freeze enforcement gap",
+        "Extend the freeze indefinitely"
+      ],
+      "answer_key": "C",
+      "explanation": "A freeze violation requires investigation of authority and enforcement, with evidence retained and control gaps corrected.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored and first-pass reviewed against approved Flock Professional scope; answer-key mapping checked. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000168-f20c-4a01-9a01-000000000168",
+      "prompt": "A fleet-wide detection rule generates a high volume of low-confidence alerts after a threat-intelligence feed update. What should the detection lead do?",
+      "options": [
+        "Disable all threat-intelligence enrichment permanently",
+        "Promote every alert to confirmed incident",
+        "Ignore the alerts until the feed expires",
+        "Validate feed provenance and indicator quality, measure precision and affected scope, tune with controlled validation and maintain escalation for corroborated evidence"
+      ],
+      "answer_key": "D",
+      "explanation": "Detection quality needs evidence-based validation and tuning while avoiding both alert floods and blind suppression.",
+      "domain": "scenario",
       "difficulty": "professional",
       "review_status": "draft",
       "technical_review_status": "passed",
