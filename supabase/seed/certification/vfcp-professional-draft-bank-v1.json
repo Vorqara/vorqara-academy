@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 108,
+    "total": 120,
     "technical": 60,
-    "architecture": 24,
+    "architecture": 36,
     "scenario": 24,
     "answer_key_distribution": {
-      "A": 28,
-      "B": 27,
-      "C": 27,
-      "D": 26
+      "A": 31,
+      "B": 30,
+      "C": 30,
+      "D": 29
     }
   },
   "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
@@ -2300,6 +2300,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Newly authored internal first-pass scenario question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000109-f20c-4a01-9a01-000000000109",
+      "prompt": "A customer requires Flock to support a disconnected environment with periodic controlled updates. Which architecture best addresses the trust model?",
+      "options": [
+        "Use signed offline update bundles, customer-verified provenance, explicit version/expiry policy and auditable import procedures",
+        "Allow administrators to upload any binary and mark it trusted",
+        "Disable agent signature checks while disconnected",
+        "Use a shared online enrolment secret as the update trust anchor"
+      ],
+      "answer_key": "A",
+      "explanation": "Disconnected operation still requires verifiable artifact provenance, bounded policy and auditable update handling.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000110-f20c-4a01-9a01-000000000110",
+      "prompt": "An enterprise wants to use its existing hardware security module for Flock signing keys. What should the architecture team validate?",
+      "options": [
+        "Only whether the HSM vendor appears on a marketing partner list",
+        "Supported cryptographic operations, key custody and access model, availability, backup/recovery, rotation and integration failure handling",
+        "Whether the HSM can store arbitrary documents",
+        "Whether all customer tenants can share one signing key"
+      ],
+      "answer_key": "B",
+      "explanation": "Integration requires a complete key lifecycle and resilience assessment, not merely product compatibility.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000111-f20c-4a01-9a01-000000000111",
+      "prompt": "A customer needs a maintenance window during which policy changes are frozen but monitoring continues. Which design is most appropriate?",
+      "options": [
+        "Disable all telemetry and endpoint heartbeats",
+        "Allow every administrator to bypass the freeze",
+        "Separate change-control state from monitoring/telemetry, enforce policy publication restrictions and audit approved exceptions",
+        "Pause the entire control plane"
+      ],
+      "answer_key": "C",
+      "explanation": "A change freeze should constrain modifications without unnecessarily disabling security visibility.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000112-f20c-4a01-9a01-000000000112",
+      "prompt": "A global enterprise requires local administrators to manage endpoints but central security to define minimum controls. Which governance architecture is strongest?",
+      "options": [
+        "Give every region full independent policy authority",
+        "Centralise every operational task and prohibit regional administration",
+        "Allow regional teams to edit central baselines directly",
+        "Use centrally governed baselines with scoped regional overlays, conflict rules, approval and audit"
+      ],
+      "answer_key": "D",
+      "explanation": "Layered policy governance balances central standards and local operational needs while making precedence explicit.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000113-f20c-4a01-9a01-000000000113",
+      "prompt": "A customer asks for a multi-region active-active control plane. What should be proven before committing to that topology?",
+      "options": [
+        "Consistency and conflict behaviour, regional failure isolation, data replication boundaries, identity/session handling and tested failover",
+        "Only that DNS supports multiple records",
+        "That every write can be accepted in every region without coordination",
+        "That regional databases can be merged manually after an outage"
+      ],
+      "answer_key": "A",
+      "explanation": "Active-active operation requires explicit consistency and conflict semantics plus tested failure handling.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000114-f20c-4a01-9a01-000000000114",
+      "prompt": "A customer needs to separate security administration from billing and licence management. Which architecture supports this cleanly?",
+      "options": [
+        "Use one global role and a policy document",
+        "Separate bounded service permissions and delegated roles, with explicit cross-service workflows and audit",
+        "Share one API key between security and finance teams",
+        "Hide billing pages from security users but leave their API access unchanged"
+      ],
+      "answer_key": "B",
+      "explanation": "Service and role boundaries should be enforced at the API and authorization layers, not only in navigation.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000115-f20c-4a01-9a01-000000000115",
+      "prompt": "A large deployment has 100,000 endpoints and a central control plane. What is the best first architectural scaling exercise?",
+      "options": [
+        "Increase database size without workload analysis",
+        "Assume a single queue will scale automatically",
+        "Model enrollment, heartbeat, policy delivery and event-ingestion workloads separately, then load-test bottlenecks and backpressure",
+        "Disable audit events to reduce database load"
+      ],
+      "answer_key": "C",
+      "explanation": "Workload decomposition and realistic load testing reveal bottlenecks and protect critical control paths.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000116-f20c-4a01-9a01-000000000116",
+      "prompt": "A customer asks whether a private-cloud deployment can be upgraded without vendor remote access. What should the deployment architecture specify?",
+      "options": [
+        "Require permanent inbound remote administration",
+        "Allow upgrades only by replacing the entire database",
+        "Use an undocumented manual patch process",
+        "Provide signed, verifiable release artifacts, customer-controlled promotion, compatibility checks, rollback and optional approved support access"
+      ],
+      "answer_key": "D",
+      "explanation": "Customer-controlled upgrades need trusted artifacts and a repeatable lifecycle without requiring permanent vendor access.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000117-f20c-4a01-9a01-000000000117",
+      "prompt": "A customer wants to archive old endpoint evidence for regulatory retention while keeping operational queries fast. Which design is preferable?",
+      "options": [
+        "Separate hot operational data from governed archival storage with retention, integrity, access and retrieval controls",
+        "Keep every record in the primary operational table indefinitely",
+        "Move records to a public object bucket",
+        "Delete old records without checking retention obligations"
+      ],
+      "answer_key": "A",
+      "explanation": "Tiered storage can balance operational performance and retention, provided archive integrity and access are governed.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000118-f20c-4a01-9a01-000000000118",
+      "prompt": "An MSP wants one dashboard to show service health across its customers while customer administrators see only their own environment. What is the correct architecture?",
+      "options": [
+        "Use a shared global dashboard account for every customer",
+        "Create separate partner-scoped aggregate views and customer-scoped views, enforcing authorisation server-side",
+        "Expose all tenant records and filter them in JavaScript",
+        "Give customer administrators MSP-wide access"
+      ],
+      "answer_key": "B",
+      "explanation": "Different audiences require separate authorised views, with tenant boundaries enforced on the server.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000119-f20c-4a01-9a01-000000000119",
+      "prompt": "A customer needs to prove that a policy change was authorised and reached the intended endpoints. Which evidence model is most complete?",
+      "options": [
+        "A screenshot of the policy editor",
+        "A current endpoint count only",
+        "A linked record of requester, approver, policy version/hash, target scope, rollout events, endpoint acknowledgements and exceptions",
+        "A monthly email stating that deployment completed"
+      ],
+      "answer_key": "C",
+      "explanation": "Traceability must connect governance approval, exact policy artifact, intended targets and verified application outcomes.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "00000120-f20c-4a01-9a01-000000000120",
+      "prompt": "An enterprise requires a controlled exit from Flock after contract termination. Which architecture capability should be designed in advance?",
+      "options": [
+        "A support-only database deletion command",
+        "A guarantee that no customer data can ever be exported",
+        "A process that leaves endpoint credentials active for 90 days",
+        "Documented data export, credential revocation, agent removal or transition, retention/deletion verification and evidence of completion"
+      ],
+      "answer_key": "D",
+      "explanation": "A responsible exit process preserves customer portability while ensuring trust and data are retired securely.",
+      "domain": "architecture",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Newly authored internal first-pass architecture question against the approved Vorqara Flock Professional scope. Answer-key mapping checked against the rationale. Owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
