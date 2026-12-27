@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "programme": {
+    "id": "8f7c26b7-8f93-4f70-84e0-0c7a6506f01d",
+    "code": "VBSP",
+    "product": "Vorqara Beacon",
+    "level": "professional"
+  },
+  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "blueprint": {
+    "required_total": 200,
+    "required_domains": {
+      "technical": 60,
+      "architecture": 60,
+      "scenario": 80
+    },
+    "sitting_questions": 100,
+    "duration_minutes": 80,
+    "pass_mark": 80,
+    "validity_days": 730
+  },
+  "counts": {
+    "total": 12,
+    "technical": 12,
+    "architecture": 0,
+    "scenario": 0,
+    "answer_key_distribution": {
+      "A": 3,
+      "B": 3,
+      "C": 3,
+      "D": 3
+    }
+  },
+  "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
+  "questions": [
+    {
+      "id": "vbsp-prof-001",
+      "prompt": "A global SOC receives high-volume telemetry from endpoint, identity, cloud and network sources. Which detection engineering approach best improves fidelity?",
+      "options": [
+        "Build a canonical entity and event model, preserve source provenance, correlate with asset and identity context and validate rules against representative historical data",
+        "Treat every source event as an independent alert",
+        "Discard source-specific fields during normalisation",
+        "Use only severity values supplied by vendors"
+      ],
+      "answer_key": "A",
+      "explanation": "High-fidelity detection depends on consistent semantics, entity resolution and source-aware evidence.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-002",
+      "prompt": "A customer wants to detect credential abuse across cloud workloads and human identities. What is the strongest correlation model?",
+      "options": [
+        "Use IP address as the only identity key",
+        "Correlate token issuer/subject, workload identity, human session, source environment, role assumption and resource activity",
+        "Treat every cloud API call as malicious",
+        "Ignore non-interactive identities"
+      ],
+      "answer_key": "B",
+      "explanation": "Credential abuse often crosses human and workload identities, so the token and session chain matters.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-003",
+      "prompt": "A detection rule produces a large volume of false positives after a parser upgrade. What should the detection engineer do?",
+      "options": [
+        "Disable the rule globally",
+        "Delete the parser history",
+        "Compare raw and normalised event fields, validate parser version, replay representative events and stage a corrected rule with coverage tests",
+        "Suppress every alert from the source"
+      ],
+      "answer_key": "C",
+      "explanation": "Parser changes can alter detection inputs; verify semantics and regression-test before broad tuning.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-004",
+      "prompt": "A customer wants to correlate endpoint alerts with network and identity telemetry during an incident. What is the key requirement?",
+      "options": [
+        "One dashboard containing all alerts",
+        "A shared administrator account",
+        "A list of hostnames",
+        "Stable asset and identity resolution with event-time normalisation, source provenance and correlation windows"
+      ],
+      "answer_key": "D",
+      "explanation": "Cross-domain correlation requires reliable entity mapping and temporal semantics.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-005",
+      "prompt": "A cloud audit collector loses permissions after an IAM policy update. What should Beacon do?",
+      "options": [
+        "Detect ingestion degradation, preserve source checkpoints, alert on missing coverage and recover using least-privilege permissions with replay validation",
+        "Mark the source healthy because the collector is online",
+        "Delete the source",
+        "Ignore missing events"
+      ],
+      "answer_key": "A",
+      "explanation": "Collector health is not the same as event coverage; permission loss must be visible and reconciled.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-006",
+      "prompt": "A customer requires a detection rule to distinguish authorised vulnerability scans from hostile reconnaissance. What should be used?",
+      "options": [
+        "Suppress all port scans",
+        "Known scanner identities, approved schedules and target scope combined with behavioural deviation detection and audit",
+        "Block all scanning traffic",
+        "Trust any source using a scanner user agent"
+      ],
+      "answer_key": "B",
+      "explanation": "Allowlisting should be contextual and narrow so deviations remain detectable.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-007",
+      "prompt": "A security team wants to detect possible lateral movement across Windows servers. Which event relationships are most useful?",
+      "options": [
+        "Only firewall deny events",
+        "Only endpoint malware alerts",
+        "Authentication and remote service events, process lineage, account privilege, source/target host relationships and timing",
+        "The servers' purchase dates"
+      ],
+      "answer_key": "C",
+      "explanation": "Lateral movement is a sequence across identities, processes and hosts, not a single indicator.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-008",
+      "prompt": "A customer wants to run custom detection logic without exposing the Beacon control plane to arbitrary code. What architecture is best?",
+      "options": [
+        "Run scripts inside the API server",
+        "Give rules database administrator access",
+        "Allow unrestricted outbound network access",
+        "Use a constrained rule language or isolated sandbox with scoped read-only data and resource limits"
+      ],
+      "answer_key": "D",
+      "explanation": "Custom detections should not become privileged code execution in core services.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-009",
+      "prompt": "A threat-intelligence provider retracts an indicator after it was used to generate alerts. What should Beacon preserve?",
+      "options": [
+        "Versioned indicator provenance and effective time, prior enrichment decisions and affected cases, while recalculating current risk transparently",
+        "Delete all historical alerts",
+        "Keep the indicator active forever",
+        "Overwrite old intelligence without history"
+      ],
+      "answer_key": "A",
+      "explanation": "Historical context is essential to explain prior decisions even when current intelligence changes.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-010",
+      "prompt": "A customer needs to ensure that an alert cannot be closed while a required evidence source is unavailable. What is the strongest case workflow?",
+      "options": [
+        "Allow closure if an analyst enters a comment",
+        "Track evidence coverage and gaps, require a documented exception and independent review before closure when critical sources are missing",
+        "Delete the case",
+        "Automatically mark the case resolved"
+      ],
+      "answer_key": "B",
+      "explanation": "Case completion should reflect evidence completeness and make gaps explicit.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-011",
+      "prompt": "A customer wants to measure detection quality beyond alert volume. Which metrics are useful?",
+      "options": [
+        "Number of rules only",
+        "Number of analysts only",
+        "Precision/false-positive rate, detection coverage, time to detect, time to triage, case outcomes and recurrence",
+        "Dashboard page views"
+      ],
+      "answer_key": "C",
+      "explanation": "Detection effectiveness is measured through quality, coverage and response outcomes.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbsp-prof-012",
+      "prompt": "A Beacon integration with SOAR can isolate endpoints. What should be enforced before action?",
+      "options": [
+        "A shared global token",
+        "Any alert can execute the action",
+        "A warning to the analyst",
+        "Authenticated alert provenance, tenant/asset binding, approved playbook, action scope and required human approval"
+      ],
+      "answer_key": "D",
+      "explanation": "Response actions require validated context and scoped authority.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    }
+  ]
+}
