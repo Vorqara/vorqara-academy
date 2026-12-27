@@ -1,4 +1,32 @@
-import {NextRequest,NextResponse} from "next/server";
-const URL=process.env.NEXT_PUBLIC_SUPABASE_URL!,KEY=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
-async function query(path:string){const r=await fetch(URL+"/rest/v1/"+path,{headers:{apikey:KEY,Authorization:"Bearer "+KEY},cache:"no-store"});if(!r.ok)throw new Error("Course catalogue unavailable");return r.json();}
-export async function GET(_req:NextRequest,{params}:{params:Promise<{slug:string}>}){const {slug}=await params;const rows=await query("courses?select=id,slug,title,summary,track,level,estimated_minutes,products(name,slug),course_modules(id,title,description,sort_order,lessons(id,title,content_md,sort_order,estimated_minutes,is_preview))&slug=eq."+encodeURIComponent(slug)+"&status=eq.published");if(!rows.length)return NextResponse.json({error:"Course not found or not yet published."},{status:404});return NextResponse.json({course:rows[0]});}
+import { NextRequest, NextResponse } from "next/server";
+import { getSession, supabaseFetch } from "@/lib/supabase-server";
+const URL = process.env.NEXT_PUBLIC_SUPABASE_URL!;
+const KEY = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
+
+export async function GET(_req: NextRequest, { params }: { params: Promise<{ slug: string }> }) {
+  const { slug } = await params;
+  const session = await getSession();
+  if (!session) return NextResponse.json({ error: "Sign in to access course lessons." }, { status: 401 });
+
+  const courseRes = await fetch(
+    URL + "/rest/v1/courses?select=id,slug,title,summary,track,level,estimated_minutes,products(name,slug),course_modules(id,title,description,sort_order,lessons(id,title,content_md,sort_order,estimated_minutes,is_preview))&slug=eq." + encodeURIComponent(slug) + "&status=eq.published",
+    { headers: { apikey: KEY, Authorization: "Bearer " + session.access_token }, cache: "no-store" }
+  );
+  if (!courseRes.ok) return NextResponse.json({ error: "Course catalogue unavailable." }, { status: 502 });
+  const rows = await courseRes.json();
+  if (!rows.length) return NextResponse.json({ error: "Course not found or not yet published." }, { status: 404 });
+  const course = rows[0];
+
+  const enrollmentRes = await supabaseFetch("enrollments?select=id,status,progress_percent&course_id=eq." + encodeURIComponent(course.id) + "&learner_id=eq." + encodeURIComponent(session.user.id));
+  const enrollments = enrollmentRes?.ok ? await enrollmentRes.json() : [];
+  const enrolled = enrollments.length > 0;
+  const progressRes = await supabaseFetch("lesson_progress?select=lesson_id,completed_at&learner_id=eq." + encodeURIComponent(session.user.id));
+  const progress = progressRes?.ok ? await progressRes.json() : [];
+  const completed = progress.filter((p: { completed_at: string | null }) => !!p.completed_at).map((p: { lesson_id: string }) => p.lesson_id);
+
+  course.course_modules = (course.course_modules || []).map((module: { lessons: Array<{ is_preview: boolean }> }) => ({
+    ...module,
+    lessons: (module.lessons || []).filter((lesson) => enrolled || lesson.is_preview)
+  }));
+  return NextResponse.json({ course, enrolled, progress_percent: enrollments[0]?.progress_percent || 0, completed_lesson_ids: completed });
+}
