@@ -1,0 +1,2 @@
+import {NextResponse} from "next/server";import {clearSessionCookie,getSession} from "@/lib/supabase-server";
+export async function POST(){const s=await getSession();if(s)await fetch(process.env.NEXT_PUBLIC_SUPABASE_URL+"/auth/v1/logout",{method:"POST",headers:{apikey:process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,Authorization:"Bearer "+s.access_token},cache:"no-store"});const r=NextResponse.json({ok:true});clearSessionCookie(r);return r;}
