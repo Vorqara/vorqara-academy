@@ -17,8 +17,8 @@ export async function GET(req:NextRequest){
     const foundations=Array.isArray(data)?data:[];
     return NextResponse.json({
       foundations,
-      all_exemptions_eligible:foundations.length>0&&foundations.every((item:any)=>!item.is_required||item.exemption_eligible),
-      note:"Readiness results are advisory until course progression enforcement is enabled. A qualifying result records eligibility to bypass the mapped foundation pathway."
+      recommended_for_review:foundations.filter((item:any)=>item.readiness_status==="recommended"||item.readiness_status==="foundation_required").map((item:any)=>item.foundation_slug),
+      note:"Foundation pathways are optional. Readiness results are recommendations only and never gate course enrolment, lesson access, course assessments or professional certification."
     });
   }catch{
     return NextResponse.json({error:"Unable to load foundation readiness."},{status:500});
