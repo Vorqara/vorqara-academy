@@ -62,7 +62,11 @@ Every programme bank must contain 200 approved items with approximately 60 techn
 
 ## Current database baseline at 27 December 2026
 
-A live count query found 18 programme records, all unpublished. Flock Associate contains 51 draft questions and zero approved questions. The other 17 programmes contain zero questions. Consequently, no professional certification examination is ready for publication. This document defines the complete bank blueprint; it does not claim that 3,600 questions have been authored or reviewed.
+A live count query found 18 programme records, all unpublished. Flock Associate now contains 151 draft questions. All 151 have passed an internal AI-assisted first-pass technical review against the approved Flock scope; owner approval and independent qualified SME validation remain pending for every item. The other 17 programmes still contain zero questions.
+
+Flock Associate domain counts are 45 technical, 48 architecture and 58 scenario questions. The final 49-item batch must add 15 technical, 12 architecture and 22 scenario questions to reach the 60/60/80 blueprint. Correct-answer positions were balanced across A/B/C/D (38/38/38/37) while preserving the correct option and reordering distractors.
+
+Structural validation passed for all 151: unique prompts, exactly four distinct options, valid answer key, explanations of at least 20 characters, valid domain, and difficulty matching Associate. Zero questions are exam-approved because owner approval and independent SME validation have not been recorded. The other 17 banks remain empty, so no professional certification examination is ready for publication. This document does not claim that 3,600 questions have been authored or reviewed.
 
 ## Approval boundary
 
