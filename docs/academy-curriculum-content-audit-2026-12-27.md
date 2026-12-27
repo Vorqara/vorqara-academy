@@ -29,8 +29,9 @@ Every product/track combination has five modules and ten lessons. No published l
 
 - Optional foundation pathways: 3 published.
 - Professional certification programmes: 18 configured, 0 published.
-- Professional certification questions: 151 draft records in the database; 0 approved for candidate examination use.
-- Flock Associate question bank: 151/200 target. Owner approval and independent SME validation remain pending for all 151.
+- Professional certification questions: 151 draft records in Supabase; 0 approved for candidate examination use.
+- Flock Associate GitHub seed snapshot: 166/200 questions (60 technical, 48 architecture, 58 scenario); 15 new technical questions are committed but not yet imported into Supabase.
+- All 166 seed questions remain owner-pending and independent-SME-pending; the 15-question addition passed structural checks and internal AI-assisted first-pass review only.
 
 ## QA still required
 
