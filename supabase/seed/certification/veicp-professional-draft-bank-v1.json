@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 196,
+    "total": 200,
     "technical": 60,
     "architecture": 60,
-    "scenario": 76,
+    "scenario": 80,
     "answer_key_distribution": {
-      "A": 49,
-      "B": 49,
-      "C": 49,
-      "D": 49
+      "A": 50,
+      "B": 50,
+      "C": 50,
+      "D": 50
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -4139,6 +4139,90 @@
       ],
       "answer_key": "D",
       "explanation": "Terminating a partner relationship must revoke trust and existing access paths, not just remove the partner from a list.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-197",
+      "prompt": "A customer discovers that a policy change to block a terminated user's access was deployed to the identity provider but not to a legacy application connector. What is the correct response?",
+      "options": [
+        "Treat the connector as an incomplete enforcement path, contain remaining access, reconcile the target state and add coverage monitoring for policy deployment",
+        "Assume the identity provider change applies to every application automatically",
+        "Close the incident because the policy was saved",
+        "Delete the legacy application from the inventory"
+      ],
+      "answer_key": "A",
+      "explanation": "Policy configuration is not proof of enforcement; every connected target and exception path must be reconciled.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-198",
+      "prompt": "A customer needs to establish whether an identity access decision was made using current device posture. Which evidence is most important?",
+      "options": [
+        "The user's current job title",
+        "The posture signal timestamp, source, device binding, freshness policy and decision record at the time of access",
+        "The current portal theme",
+        "The number of devices in the tenant"
+      ],
+      "answer_key": "B",
+      "explanation": "Historical signal provenance and freshness are needed to explain the decision at the time it occurred.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-199",
+      "prompt": "An MSP's delegated administrator leaves the provider, but their customer-tenant sessions remain active. What should the customer and provider do?",
+      "options": [
+        "Wait for the sessions to expire naturally",
+        "Remove the person from the MSP's public website",
+        "Revoke the identity's delegated roles, active sessions and tokens across all tenant scopes, then verify and audit the revocation",
+        "Change the customer's tenant name"
+      ],
+      "answer_key": "C",
+      "explanation": "Personnel departure must trigger complete delegated-access revocation across every customer scope.",
+      "domain": "scenario",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional-level scenario draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veicp-prof-200",
+      "prompt": "A customer requests a post-incident review after a compromised identity account changed application permissions. What should the report include?",
+      "options": [
+        "Only the account's final status",
+        "Only a list of affected applications",
+        "A statement that the password was reset",
+        "A timeline of identity and entitlement changes, affected applications and users, access actually exercised, containment, root cause and verified corrective actions"
+      ],
+      "answer_key": "D",
+      "explanation": "The report should distinguish changed permissions from access actually exercised and document evidence-backed remediation.",
       "domain": "scenario",
       "difficulty": "professional",
       "review_status": "draft",
