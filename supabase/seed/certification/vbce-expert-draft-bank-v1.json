@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 132,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 12,
     "answer_key_distribution": {
-      "A": 30,
-      "B": 30,
-      "C": 30,
-      "D": 30
+      "A": 33,
+      "B": 33,
+      "C": 33,
+      "D": 33
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -2552,6 +2552,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Expert-level architecture draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-121",
+      "prompt": "A coordinated attack compromises a regional identity provider and uses federated roles to access cloud resources across several jurisdictions. What should the global incident commander prioritise?",
+      "options": [
+        "Contain the issuer and downstream tokens, coordinate region-scoped response, preserve local evidence and map all assumed roles and resource actions across regions",
+        "Disable only the first compromised user",
+        "Move all raw logs to one region",
+        "Wait for each region to finish its own investigation"
+      ],
+      "answer_key": "A",
+      "explanation": "Federation compromise has cross-region blast radius; coordinate containment while preserving regional evidence custody.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-122",
+      "prompt": "A Beacon control-plane compromise may have altered rules and suppressed alerts for several days. What is the correct recovery?",
+      "options": [
+        "Restore the database and trust current case state",
+        "Revoke control-plane signing authority, validate trusted rules and parsers, reconstruct coverage, replay retained raw events and reassess affected incidents and response decisions",
+        "Delete all alerts from the period",
+        "Disable detection globally"
+      ],
+      "answer_key": "B",
+      "explanation": "Detection authority compromise requires trust restoration and retrospective reprocessing.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-123",
+      "prompt": "A threat-intelligence feed triggers automated isolation of hundreds of endpoints, but the provider later confirms its signing key was compromised. What should happen?",
+      "options": [
+        "Automatically unisolate every endpoint",
+        "Delete the intelligence feed",
+        "Stop further automated actions, preserve feed and action evidence, assess affected hosts and cases, validate current state and authorise controlled recovery",
+        "Ignore the provider notice"
+      ],
+      "answer_key": "C",
+      "explanation": "Compromised intelligence can cause harmful actions; recovery must be based on current host and incident evidence.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-124",
+      "prompt": "A customer reports that a privileged response action was executed in a different tenant due to an asset ID collision. What should the incident commander do?",
+      "options": [
+        "Change the asset display name",
+        "Close the case",
+        "Delete the response record",
+        "Contain the action path, assess cross-tenant impact, validate stable tenant-bound asset identity and rebuild action authorization with negative tests"
+      ],
+      "answer_key": "D",
+      "explanation": "Tenant-bound stable asset identity is essential to prevent cross-tenant response.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-125",
+      "prompt": "A regional collector fleet is compromised, but local event buffers may contain evidence from before compromise. What is the safest handling?",
+      "options": [
+        "Quarantine the fleet and buffers, preserve signed sequence/integrity metadata, validate against independent source checkpoints and replay only verified batches",
+        "Replay all buffered events immediately",
+        "Delete all local buffers",
+        "Trust collector status"
+      ],
+      "answer_key": "A",
+      "explanation": "Evidence from a compromised collector must be validated before it is trusted or ingested.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-126",
+      "prompt": "A customer discovers that a SOAR integration's credential was used to disable identities and isolate endpoints across tenants. What should be investigated?",
+      "options": [
+        "Only the integration's login",
+        "All action requests and acknowledgements, tenant scopes, identity and endpoint state, approvals, credential exposure and residual access across every tenant",
+        "The SOAR dashboard design",
+        "The number of playbooks"
+      ],
+      "answer_key": "B",
+      "explanation": "Automation credentials can affect many customers; scope and actual action state must be reconstructed.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-127",
+      "prompt": "An AI incident assistant used an event payload prompt injection to retrieve raw evidence from a different region. What is the correct response?",
+      "options": [
+        "Rewrite the system prompt only",
+        "Delete the summary",
+        "Contain retrieval and context stores, assess regional data exposure, revoke affected capabilities and test isolation at vector, cache, API and tool layers",
+        "Disable all detection rules"
+      ],
+      "answer_key": "C",
+      "explanation": "Cross-region AI leakage is a data-boundary incident requiring end-to-end containment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-128",
+      "prompt": "A customer wants to prove that an endpoint was fully isolated after a ransomware alert, despite a network interface failover. What should be verified?",
+      "options": [
+        "Only the case status",
+        "The endpoint's hostname",
+        "The alert severity",
+        "Enforcement acknowledgement across all interfaces/routes, endpoint identity, residual network traffic and independent network controls"
+      ],
+      "answer_key": "D",
+      "explanation": "Isolation must be validated against actual network paths, not a single endpoint status flag.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-129",
+      "prompt": "A customer reports that a high-severity alert was suppressed by a regional override during a partition. What should Beacon do?",
+      "options": [
+        "Preserve the override and policy versions, identify affected raw events and replay them under trusted rules, then reassess incident and response coverage",
+        "Accept the override because the region was offline",
+        "Delete the suppressed events",
+        "Disable all regional autonomy"
+      ],
+      "answer_key": "A",
+      "explanation": "Suppression during a partition can create blind spots and requires retrospective evaluation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-130",
+      "prompt": "A compromised workload identity created a new service principal and then used it to access sensitive storage. What should the response team correlate?",
+      "options": [
+        "Only the service principal name",
+        "Workload identity and token provenance, principal creation, permission grants, object access and export activity",
+        "The cloud provider's logo",
+        "The user's department"
+      ],
+      "answer_key": "B",
+      "explanation": "The chain from workload compromise to persistence and data access must be reconstructed.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-131",
+      "prompt": "A customer requires that emergency response remain possible during a complete identity and WAN outage. What is the strongest design?",
+      "options": [
+        "A shared root password",
+        "Unrestricted local administrator access",
+        "Customer-controlled offline authority with dual approval, bounded action scope, trusted local evidence and post-recovery reconciliation",
+        "Disable audit"
+      ],
+      "answer_key": "C",
+      "explanation": "Emergency response needs customer authority and verifiable evidence even without central services.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vbce-exp-132",
+      "prompt": "A customer wants to determine whether a multi-region incident was fully contained after identity revocation and endpoint isolation. What evidence is required?",
+      "options": [
+        "A final case status",
+        "A list of disabled users",
+        "A dashboard screenshot",
+        "Revocation acknowledgements, active session/token state, endpoint enforcement, target-side activity, telemetry completeness and independent verification"
+      ],
+      "answer_key": "D",
+      "explanation": "Containment assurance requires verification of every identity and endpoint enforcement path.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level scenario draft against approved Vorqara Beacon scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
