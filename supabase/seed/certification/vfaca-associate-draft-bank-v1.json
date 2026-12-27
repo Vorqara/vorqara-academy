@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 60,
+    "total": 72,
     "technical": 60,
-    "architecture": 0,
+    "architecture": 12,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 15,
-      "B": 15,
-      "C": 15,
-      "D": 15
+      "A": 18,
+      "B": 18,
+      "C": 18,
+      "D": 18
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1292,6 +1292,258 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Associate-level draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-061",
+      "prompt": "A company wants Forge to scan repositories, container images and infrastructure definitions across multiple business units. Which architecture best supports this?",
+      "options": [
+        "A multi-tenant scanning service with isolated project scopes, reusable policy baselines, connector identities and auditable result ownership",
+        "A single shared administrator token for all repositories",
+        "A desktop scanner that stores all source code centrally",
+        "A public upload endpoint with no tenant identity"
+      ],
+      "answer_key": "A",
+      "explanation": "Multi-tenant scanning needs isolation and scoped connectors while allowing governed policy reuse and central reporting.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-062",
+      "prompt": "A customer requires source code to remain inside its own network while still using Forge policy management. Which deployment model should be considered?",
+      "options": [
+        "Copy all source code to a public scanning service",
+        "Customer-managed scanning workers or private deployment that execute analysis locally and exchange only approved findings and metadata",
+        "Disable all scanning",
+        "Allow the vendor to connect permanently to every developer workstation"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer-managed analysis can preserve source confidentiality while returning controlled results to a central governance layer.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-063",
+      "prompt": "Forge needs to scan pull requests without delaying developers excessively. What architecture is appropriate?",
+      "options": [
+        "Run every scan synchronously with no timeout",
+        "Disable scans for large repositories",
+        "Use incremental and parallel analysis, caching, prioritised checks and clear asynchronous feedback while preserving required release gates",
+        "Scan only after production deployment"
+      ],
+      "answer_key": "C",
+      "explanation": "Incremental analysis and parallelism reduce developer feedback time without removing policy enforcement.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-064",
+      "prompt": "An enterprise wants to combine SAST, SCA, secrets scanning and IaC findings in one risk view. What data model is needed?",
+      "options": [
+        "A single free-text field for every finding",
+        "A table with only finding titles",
+        "A dashboard that merges screenshots",
+        "A normalised finding model with source, component, location, rule, severity, evidence, owner, lifecycle and artifact context"
+      ],
+      "answer_key": "D",
+      "explanation": "A consistent finding schema supports correlation, ownership and lifecycle management across different analysis engines.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-065",
+      "prompt": "Forge must support private package registries and internal dependencies. What connector design is safest?",
+      "options": [
+        "Scoped read-only registry identities, secret protection, egress controls, rate limits and auditable access per project",
+        "One global registry administrator credential",
+        "Allow scanning workers to bypass registry authentication",
+        "Embed registry passwords in repository files"
+      ],
+      "answer_key": "A",
+      "explanation": "Registry connectors need least privilege and protected credentials to avoid turning scanning into a supply-chain exposure path.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-066",
+      "prompt": "A customer wants to block releases based on security findings but allow business-approved exceptions. What architecture should support this?",
+      "options": [
+        "A hardcoded rule that blocks every finding forever",
+        "Policy-as-code gates with severity and context criteria, approval workflow, expiry, rationale and audit for exceptions",
+        "A manual email sent after every release",
+        "A developer-controlled toggle with no record"
+      ],
+      "answer_key": "B",
+      "explanation": "Release governance must be repeatable and allow controlled, time-bound risk acceptance.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-067",
+      "prompt": "Forge needs to correlate vulnerabilities across many repositories that use the same vulnerable library. What capability is useful?",
+      "options": [
+        "A list of developer names",
+        "A single repository dashboard",
+        "Component identity and version inventory linked to projects and artifacts, enabling deduplicated risk and remediation campaigns",
+        "A shared source-code password"
+      ],
+      "answer_key": "C",
+      "explanation": "Component-level inventory enables enterprise-wide visibility into repeated dependency exposure.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-068",
+      "prompt": "A customer wants to prove which security checks were applied to a production artifact. What should Forge retain?",
+      "options": [
+        "Only the final build status",
+        "Only the developer's name",
+        "A screenshot of the pipeline",
+        "Build and scan provenance linking source revision, tool and rule versions, configuration, results, artifact digest and approval/exception decisions"
+      ],
+      "answer_key": "D",
+      "explanation": "Release assurance depends on traceable evidence of exactly what was scanned and what artifact was released.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-069",
+      "prompt": "A multi-tenant Forge platform stores findings and source locations. Which isolation control is essential?",
+      "options": [
+        "Server-side tenant and project authorization on every query and object access, with cross-tenant negative tests",
+        "Tenant filtering only in the frontend",
+        "A unique colour per tenant",
+        "A shared administrator login"
+      ],
+      "answer_key": "A",
+      "explanation": "Finding and source metadata can be sensitive; isolation must be enforced server-side at every access boundary.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-070",
+      "prompt": "Forge scans are performed by workers that execute build tools. What is the most important sandboxing requirement?",
+      "options": [
+        "Run every build as a platform administrator",
+        "Isolate untrusted repository code with ephemeral workers, least privilege, restricted network access, resource limits and clean teardown",
+        "Allow build scripts to access platform secrets",
+        "Reuse one worker indefinitely across tenants"
+      ],
+      "answer_key": "B",
+      "explanation": "Repository code is untrusted and must be executed in isolated, disposable environments with constrained authority.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-071",
+      "prompt": "A customer wants to run a private custom security rule set. What should Forge provide?",
+      "options": [
+        "Allow rules to execute arbitrary code in the control plane",
+        "Store rules as unvalidated SQL",
+        "Versioned and reviewed policy packs with controlled execution, compatibility checks, testing and scoped assignment",
+        "Share the rule pack across all tenants automatically"
+      ],
+      "answer_key": "C",
+      "explanation": "Custom rules need a governed lifecycle and constrained execution to avoid introducing unsafe logic.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vfaca-assoc-072",
+      "prompt": "Forge must support both cloud-hosted and customer-managed scanning. Which architecture principle is important?",
+      "options": [
+        "Use different finding formats for each deployment",
+        "Allow customer-managed scanners to bypass authentication",
+        "Store customer source in the vendor's shared bucket",
+        "Keep policy, finding and artifact contracts consistent while adapting execution location, data residency, update and support boundaries"
+      ],
+      "answer_key": "D",
+      "explanation": "Consistent contracts allow different execution models without fragmenting governance or weakening deployment-specific controls.",
+      "domain": "architecture",
+      "difficulty": "associate",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Associate-level architecture draft against approved Vorqara Forge scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
