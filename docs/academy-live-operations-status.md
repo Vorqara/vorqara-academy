@@ -1,0 +1,40 @@
+# Academy Live administration — implementation note
+
+**Date:** 27 December 2026  
+**Branch:** `academy/expanded-ecosystem-rollout`
+
+## Delivered in this implementation
+
+- Staff-only Academy Live event administration at `/admin/events`.
+- Create and edit webinar, live class, workshop, certification-preparation and product-demo records.
+- Draft, publish, complete and cancel event states.
+- Free-event capacity management.
+- Meeting provider and HTTPS meeting URL fields, returned only by staff RPCs and excluded from the public event listing.
+- Registration register with learner name/email, registration state and attendance timestamps.
+- Staff attendance actions: attended, no-show and cancelled.
+- Database-side staff authorization using the existing `private.academy_staff` admin record; client-supplied role values are not trusted.
+- Event and registration changes written to the existing audit log through private-schema trigger functions.
+- Paid events may be saved as drafts, but cannot be published or registered until Paystack checkout is implemented.
+
+## Security and validation
+
+- Admin API routes require an authenticated session and successful `academy_is_staff` check.
+- Database RPCs independently check the Academy staff-admin record.
+- Admin RPC execution is revoked from `anon` and granted only to `authenticated`; functions still enforce the admin check internally.
+- Event fields are validated server-side and again in Postgres.
+- Meeting URLs must use HTTPS and are not returned from the learner-facing public events endpoint.
+- Registration capacity and duplicate-registration checks remain database-side under the event row lock.
+- Audit trigger helpers are in the non-exposed `private` schema.
+
+## Not yet delivered
+
+- Calendar invitations and automated reminders.
+- Zoom/Teams/Google Meet API provisioning.
+- Paid-event checkout and refunds.
+- Attendance import from meeting providers.
+- Recording upload, signed playback and replay library.
+- Event Q&A, feedback surveys and certificates of attendance.
+
+## Release status
+
+Database migrations were applied and RPC grants were checked. The GitHub changes are on the Academy feature branch. This work has not been production-deployed or end-to-end tested against a live event. Do not announce Academy Live as fully operational until the consolidated release has passed build, application and role-based QA.
