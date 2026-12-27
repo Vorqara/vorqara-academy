@@ -1022,15 +1022,15 @@
     },
     {
       "id": "00000048-f20c-4a01-9a01-000000000048",
-      "prompt": "A",
+      "prompt": "A multinational enterprise requires separate control planes for regulated subsidiaries but wants consolidated licensing. Which architecture best addresses both needs?",
       "options": [
-        "A multinational enterprise requires separate control planes for regulated subsidiaries but wants consolidated licensing. Which architecture best addresses both needs?",
         "Deploy isolated customer environments with scoped administration and data boundaries, while a central licensing control plane validates entitlements using minimal metadata",
         "Place every subsidiary’s endpoint data in one shared tenant and rely on dashboard filters",
-        "Share one administrator account across subsidiaries and separate access through naming conventions"
+        "Share one administrator account across subsidiaries and separate access through naming conventions",
+        "Replicate all endpoint telemetry to the licensing service so it can make operational decisions"
       ],
       "answer_key": "A",
-      "explanation": "Replicate all endpoint telemetry to the licensing service so it can make operational decisions",
+      "explanation": "Separate data/control-plane boundaries can coexist with central entitlement validation when licensing exchanges only the minimum required metadata.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1043,15 +1043,15 @@
     },
     {
       "id": "00000049-f20c-4a01-9a01-000000000049",
-      "prompt": "B",
+      "prompt": "An enterprise is evaluating SaaS, dedicated cloud and customer-managed deployment for Flock. Which decision framework is most defensible?",
       "options": [
         "Choose the cheapest hosting option before documenting requirements",
-        "An enterprise is evaluating SaaS, dedicated cloud and customer-managed deployment for Flock. Which decision framework is most defensible?",
         "Map data residency, control ownership, connectivity, availability, operations, upgrade responsibilities and supportability to validated deployment capabilities",
-        "Assume every deployment model offers identical integrations and operational responsibilities"
+        "Assume every deployment model offers identical integrations and operational responsibilities",
+        "Let each business unit select a model without considering shared identity or licensing"
       ],
       "answer_key": "B",
-      "explanation": "Let each business unit select a model without considering shared identity or licensing",
+      "explanation": "Deployment selection must balance customer obligations and operational realities against capabilities that have actually been validated for each model.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1064,15 +1064,15 @@
     },
     {
       "id": "00000050-f20c-4a01-9a01-000000000050",
-      "prompt": "C",
+      "prompt": "A customer-managed deployment must continue enforcing its last approved endpoint policy during a temporary loss of connectivity to the central licensing service. What should the architecture define?",
       "options": [
         "Disable endpoint policy enforcement whenever licensing cannot be reached",
         "Treat all endpoints as permanently licensed after the first successful check",
-        "A customer-managed deployment must continue enforcing its last approved endpoint policy during a temporary loss of connectivity to the central licensing service. What should the architecture define?",
-        "Define bounded entitlement-cache behaviour, signed policy validity, expiry handling and clear degraded-state operations"
+        "Define bounded entitlement-cache behaviour, signed policy validity, expiry handling and clear degraded-state operations",
+        "Permit each endpoint to extend its own licence indefinitely"
       ],
       "answer_key": "C",
-      "explanation": "Permit each endpoint to extend its own licence indefinitely",
+      "explanation": "A defined, bounded offline model can preserve safe operations without creating indefinite entitlement or policy validity.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1085,15 +1085,15 @@
     },
     {
       "id": "00000051-f20c-4a01-9a01-000000000051",
-      "prompt": "D",
+      "prompt": "A global organisation needs regional administrators to manage their own endpoints while headquarters retains oversight. Which architecture is strongest?",
       "options": [
         "Create separate global superuser credentials for each region",
         "Use region names in URLs as the sole access control",
         "Allow regional teams to query all device records and filter locally",
-        "A global organisation needs regional administrators to manage their own endpoints while headquarters retains oversight. Which architecture is strongest?"
+        "Enforce hierarchical, tenant-scoped RBAC with region/group constraints, central audit and explicit escalation paths"
       ],
       "answer_key": "D",
-      "explanation": "Enforce hierarchical, tenant-scoped RBAC with region/group constraints, central audit and explicit escalation paths",
+      "explanation": "Server-side scoped authorisation and central audit provide delegated control without relying on client-side filtering.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1106,15 +1106,15 @@
     },
     {
       "id": "00000052-f20c-4a01-9a01-000000000052",
-      "prompt": "A",
+      "prompt": "An enterprise wants disaster recovery for a customer-managed Flock deployment. Which design consideration is most important before selecting a replication strategy?",
       "options": [
-        "An enterprise wants disaster recovery for a customer-managed Flock deployment. Which design consideration is most important before selecting a replication strategy?",
         "Define recovery time and recovery point objectives, consistency requirements, dependency inventory, key recovery and tested failover/failback procedures",
         "Replicate only the dashboard frontend and assume the service is recovered",
-        "Keep an undocumented copy of the production database on an administrator laptop"
+        "Keep an undocumented copy of the production database on an administrator laptop",
+        "Fail over automatically without validating identity, licensing or agent connectivity"
       ],
       "answer_key": "A",
-      "explanation": "Fail over automatically without validating identity, licensing or agent connectivity",
+      "explanation": "Disaster recovery must restore the full service and its trust dependencies to agreed objectives, with rehearsed failover and failback.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1127,15 +1127,15 @@
     },
     {
       "id": "00000053-f20c-4a01-9a01-000000000053",
-      "prompt": "B",
+      "prompt": "A customer requests that endpoint telemetry remain inside its private environment, while still receiving vendor support. What is the best architectural response?",
       "options": [
         "Promise support without defining what information support personnel can access",
-        "A customer requests that endpoint telemetry remain inside its private environment, while still receiving vendor support. What is the best architectural response?",
         "Define a customer-controlled support boundary, redacted diagnostics, explicit consent and audited time-bound access where remote support is required",
-        "Copy all raw telemetry to a vendor support bucket by default"
+        "Copy all raw telemetry to a vendor support bucket by default",
+        "Give vendor support permanent tenant-owner privileges"
       ],
       "answer_key": "B",
-      "explanation": "Give vendor support permanent tenant-owner privileges",
+      "explanation": "A clear support boundary can enable troubleshooting while preserving customer control, data minimisation and accountability.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1148,15 +1148,15 @@
     },
     {
       "id": "00000054-f20c-4a01-9a01-000000000054",
-      "prompt": "C",
+      "prompt": "A large enterprise needs a common endpoint baseline with controlled exceptions for sensitive server groups. Which policy architecture is most maintainable?",
       "options": [
         "Allow each endpoint to maintain an independent local policy",
         "Create a single global policy with no exceptions or inheritance",
-        "A large enterprise needs a common endpoint baseline with controlled exceptions for sensitive server groups. Which policy architecture is most maintainable?",
-        "Use versioned policy objects, explicit scope and precedence, bounded exceptions, approvals and audit history"
+        "Use versioned policy objects, explicit scope and precedence, bounded exceptions, approvals and audit history",
+        "Resolve conflicts by applying whichever policy arrives last"
       ],
       "answer_key": "C",
-      "explanation": "Resolve conflicts by applying whichever policy arrives last",
+      "explanation": "Versioned policies with explicit precedence and governed exceptions make effective configuration explainable and reviewable.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1169,15 +1169,15 @@
     },
     {
       "id": "00000055-f20c-4a01-9a01-000000000055",
-      "prompt": "D",
+      "prompt": "An enterprise wants to integrate Flock with identity, ticketing and SIEM platforms. Which integration architecture best reduces coupling?",
       "options": [
         "Use one shared database schema that all integrations can modify directly",
         "Allow integrations to impersonate users with broad administrator credentials",
         "Create undocumented point-to-point scripts with no retry or audit controls",
-        "An enterprise wants to integrate Flock with identity, ticketing and SIEM platforms. Which integration architecture best reduces coupling?"
+        "Provide documented, versioned APIs/events with scoped credentials, stable schemas, idempotency, rate limits and auditable failures"
       ],
       "answer_key": "D",
-      "explanation": "Provide documented, versioned APIs/events with scoped credentials, stable schemas, idempotency, rate limits and auditable failures",
+      "explanation": "Versioned interfaces and constrained credentials make integrations maintainable, secure and resilient to independent system changes.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1190,15 +1190,15 @@
     },
     {
       "id": "00000056-f20c-4a01-9a01-000000000056",
-      "prompt": "A",
+      "prompt": "A customer is concerned that a central management plane could become a single point of failure for endpoint protection. Which architectural principle best addresses the concern?",
       "options": [
-        "A customer is concerned that a central management plane could become a single point of failure for endpoint protection. Which architectural principle best addresses the concern?",
         "Define safe endpoint-side behaviour and policy freshness semantics during control-plane outages, alongside resilient management services",
         "Make endpoint protection depend on continuous dashboard availability",
-        "Allow endpoints to accept unsigned policies while disconnected"
+        "Allow endpoints to accept unsigned policies while disconnected",
+        "Disable local enforcement whenever the management plane is unavailable"
       ],
       "answer_key": "A",
-      "explanation": "Disable local enforcement whenever the management plane is unavailable",
+      "explanation": "The agent should retain safe, bounded local behaviour when central services are unavailable, while making stale state visible and recoverable.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1211,15 +1211,15 @@
     },
     {
       "id": "00000057-f20c-4a01-9a01-000000000057",
-      "prompt": "B",
+      "prompt": "An organisation wants to consolidate endpoint inventory across subsidiaries without exposing each subsidiary’s detailed telemetry to others. What is the best data architecture?",
       "options": [
         "Give every subsidiary read access to the shared raw telemetry store",
-        "An organisation wants to consolidate endpoint inventory across subsidiaries without exposing each subsidiary’s detailed telemetry to others. What is the best data architecture?",
         "Use tenant-isolated source records and publish only explicitly authorised, minimised aggregate views to the central reporting layer",
-        "Copy all records into a common table and hide columns in the user interface"
+        "Copy all records into a common table and hide columns in the user interface",
+        "Allow subsidiaries to choose arbitrary tenant identifiers in report queries"
       ],
       "answer_key": "B",
-      "explanation": "Allow subsidiaries to choose arbitrary tenant identifiers in report queries",
+      "explanation": "Tenant isolation at source with carefully scoped aggregate reporting supports central oversight without cross-subsidiary disclosure.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1232,15 +1232,15 @@
     },
     {
       "id": "00000058-f20c-4a01-9a01-000000000058",
-      "prompt": "C",
+      "prompt": "A customer requires cryptographic separation of customer-managed deployment data. Which design question should be resolved first?",
       "options": [
         "Whether the product logo should vary by customer",
         "Whether database tables should be named after the customer",
-        "A customer requires cryptographic separation of customer-managed deployment data. Which design question should be resolved first?",
-        "Who controls key generation, storage, access, rotation, backup and recovery, and how keys are isolated between environments"
+        "Who controls key generation, storage, access, rotation, backup and recovery, and how keys are isolated between environments",
+        "Whether all customers can use one shared encryption key for easier operations"
       ],
       "answer_key": "C",
-      "explanation": "Whether all customers can use one shared encryption key for easier operations",
+      "explanation": "Key custody and lifecycle determine whether cryptographic separation is meaningful and operationally recoverable.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
@@ -1253,15 +1253,15 @@
     },
     {
       "id": "00000059-f20c-4a01-9a01-000000000059",
-      "prompt": "D",
+      "prompt": "An enterprise is planning to migrate from a dedicated Flock deployment to customer-managed infrastructure. Which migration architecture is safest?",
       "options": [
         "Move the database and retain all old credentials and network trust indefinitely",
         "Change DNS first and assume agents will automatically trust the new service",
         "Copy data without verifying tenant ownership or integrity",
-        "An enterprise is planning to migrate from a dedicated Flock deployment to customer-managed infrastructure. Which migration architecture is safest?"
+        "Plan a controlled data transfer, identity and credential re-binding, agent endpoint transition, validation, rollback and old-environment decommissioning"
       ],
       "answer_key": "D",
-      "explanation": "Plan a controlled data transfer, identity and credential re-binding, agent endpoint transition, validation, rollback and old-environment decommissioning",
+      "explanation": "A migration must preserve data integrity and trust boundaries, coordinate agent connectivity, and explicitly retire the old environment.",
       "domain": "architecture",
       "difficulty": "professional",
       "review_status": "draft",
