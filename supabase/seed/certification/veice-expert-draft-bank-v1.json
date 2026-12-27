@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 48,
-    "technical": 48,
+    "total": 60,
+    "technical": 60,
     "architecture": 0,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 12,
-      "B": 12,
-      "C": 12,
-      "D": 12
+      "A": 15,
+      "B": 15,
+      "C": 15,
+      "D": 15
     }
   },
   "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
@@ -1031,6 +1031,258 @@
       ],
       "answer_key": "D",
       "explanation": "External dependencies should be bounded and degrade predictably rather than cascading failures into identity decisions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-049",
+      "prompt": "A customer requires identity platform operations to remain available when the canonical identity database is under maintenance, but no stale privilege changes may be applied. What is the correct design?",
+      "options": [
+        "Separate read/decision availability from authoritative mutation, use versioned signed policy/identity snapshots with bounded validity and block high-risk stale writes",
+        "Allow every connector to update cached identities",
+        "Permit administrators to edit cached role data locally",
+        "Disable all authorization checks"
+      ],
+      "answer_key": "A",
+      "explanation": "Bounded snapshots can support continuity while preventing stale data from becoming authority for high-risk mutations.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-050",
+      "prompt": "A customer finds that a service identity can call an API to grant itself broader permissions. What should the security team change?",
+      "options": [
+        "Rename the service identity",
+        "Enforce server-side authorization so the service can manage only its assigned scope and cannot elevate its own privileges",
+        "Give it a longer secret",
+        "Hide the API documentation"
+      ],
+      "answer_key": "B",
+      "explanation": "Service identities must be constrained by server-side permissions and cannot self-elevate through their own API access.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-051",
+      "prompt": "A large enterprise needs a point-in-time reconstruction of effective access for an identity across multiple applications. Which data model is most useful?",
+      "options": [
+        "A current user profile table only",
+        "A list of application names",
+        "Versioned entitlement and group state with provenance, policy decisions, target-side grants and timestamps",
+        "A report of the user's last login"
+      ],
+      "answer_key": "C",
+      "explanation": "Point-in-time access reconstruction requires historical state and provenance across all grant sources.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-052",
+      "prompt": "A customer wants to ensure that an identity policy update is not deployed to applications until it has been validated against critical user populations. What should the platform support?",
+      "options": [
+        "Direct production updates with no testing",
+        "A manual email to application owners",
+        "An automatic rollout to every application",
+        "Policy simulation using representative identities and entitlements, impact analysis, approval gates and staged rollout with rollback"
+      ],
+      "answer_key": "D",
+      "explanation": "Simulation and staged promotion reduce the risk of unintended access changes at enterprise scale.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-053",
+      "prompt": "An enterprise's identity platform has multiple internal services with access to personal data. Which security architecture best reduces lateral movement?",
+      "options": [
+        "Per-service workload identity, least-privilege data scopes, network segmentation, short-lived credentials and service-level audit",
+        "A single shared service account",
+        "Trust all services on the private network",
+        "Allow all services to query every tenant"
+      ],
+      "answer_key": "A",
+      "explanation": "Service isolation and scoped identity limit lateral movement and data exposure after a component compromise.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-054",
+      "prompt": "A customer requires a verifiable audit trail for identity policy changes, including emergency changes. What should be retained?",
+      "options": [
+        "Only the latest policy file",
+        "Actor, approver, authority, change request, policy artifact/version, scope, deployment result, exception expiry and tamper-evident audit linkage",
+        "A screenshot of the settings page",
+        "An email subject line"
+      ],
+      "answer_key": "B",
+      "explanation": "A complete policy change record connects intent, authority, exact artifact and deployment outcome.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-055",
+      "prompt": "A customer uses a legacy application whose account identifier cannot be changed. The user's email address changes. What should Entry do?",
+      "options": [
+        "Create a new account and discard the old one",
+        "Use the new email as a second identity",
+        "Maintain a stable identity-to-target account mapping and update mutable attributes separately without breaking the immutable target identifier",
+        "Disable the account permanently"
+      ],
+      "answer_key": "C",
+      "explanation": "Stable mapping preserves target account continuity when mutable attributes such as email change.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-056",
+      "prompt": "An enterprise wants to ensure that regional administrators cannot export identity records outside their region. What is required?",
+      "options": [
+        "A policy statement alone",
+        "A hidden export button",
+        "A warning banner before export",
+        "Server-side regional authorization, data-location-aware export controls, protected storage and audit of export destinations and approvals"
+      ],
+      "answer_key": "D",
+      "explanation": "Data residency constraints must be enforced at the service and export layers, not just communicated.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-057",
+      "prompt": "A customer needs to recover federation after compromise while some relying parties are offline. What should the recovery plan include?",
+      "options": [
+        "Trust transition and revocation procedures that account for offline relying parties, bounded old-key acceptance, staged metadata update and post-reconnect validation",
+        "Accept the compromised key indefinitely for offline apps",
+        "Disable all signature validation",
+        "Generate unrelated keys without recording them"
+      ],
+      "answer_key": "A",
+      "explanation": "Offline relying parties create a residual trust window that must be bounded and addressed through a coordinated recovery plan.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-058",
+      "prompt": "A customer wants to ensure that application owners cannot silently change entitlement mappings outside change control. What should Entry implement?",
+      "options": [
+        "Allow unrestricted direct database edits",
+        "Versioned mapping configuration, approval and promotion workflow, role separation, change audit and drift detection",
+        "Store mappings in a shared spreadsheet",
+        "Rely on quarterly password changes"
+      ],
+      "answer_key": "B",
+      "explanation": "Entitlement mappings are security policy and should be versioned, reviewed and monitored for drift.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-059",
+      "prompt": "A customer reports that risk-based access decisions differ across regions because signal timestamps use inconsistent time sources. What should be fixed?",
+      "options": [
+        "Use the local browser clock",
+        "Ignore timestamps",
+        "Standardise trusted time handling, validate signal freshness and define clock-skew tolerance in the policy contract",
+        "Allow each region to choose its own freshness rule"
+      ],
+      "answer_key": "C",
+      "explanation": "Consistent time semantics are necessary for reliable freshness evaluation and reproducible access decisions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert-level technical draft against approved Vorqara Entry scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "veice-exp-060",
+      "prompt": "An enterprise wants to support secure identity federation with a partner whose signing keys rotate frequently. What is the most appropriate design?",
+      "options": [
+        "Trust any key published by the partner without validation",
+        "Hard-code one key forever",
+        "Allow the partner to choose its own tenant mapping",
+        "Use authenticated metadata/JWKS discovery, controlled key rollover, issuer pinning/allowlisting, cache freshness and revocation monitoring"
+      ],
+      "answer_key": "D",
+      "explanation": "Dynamic key discovery must be anchored to a trusted issuer and governed rollover process.",
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
