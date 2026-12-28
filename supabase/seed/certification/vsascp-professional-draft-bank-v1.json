@@ -20,15 +20,15 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 201,
+    "total": 200,
     "technical": 60,
     "architecture": 60,
-    "scenario": 81,
+    "scenario": 80,
     "answer_key_distribution": {
       "A": 51,
       "B": 51,
       "C": 50,
-      "D": 49
+      "D": 48
     }
   },
   "review_statement": "200-question Spark Professional draft bank assembled: 60 technical, 60 architecture and 80 scenario questions. Structural validation and full semantic answer-key audit remain separate review gates. Not imported, owner-approved, independently SME-validated or available for live examination.",
@@ -4223,27 +4223,6 @@
       ],
       "answer_key": "C",
       "explanation": "Product-aware grounding must account for the customer's actual licensed and deployed capabilities.",
-      "domain": "scenario",
-      "difficulty": "professional",
-      "review_status": "draft",
-      "technical_review_status": "passed",
-      "owner_approval_status": "pending",
-      "sme_validation_status": "pending",
-      "sme_reviewer_name": null,
-      "sme_review_reference": null,
-      "review_notes": "Internally authored first-pass Professional scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
-    },
-    {
-      "id": "vsascp-pro-scn-081",
-      "prompt": "A model-generated incident report is ready, but the analyst has not reviewed its citations or coverage caveats. What is the correct publication state?",
-      "options": [
-        "Published automatically after generation",
-        "Approved because the model has a high score",
-        "Sent to external stakeholders as a draft",
-        "Remain pending human review and approval before external release"
-      ],
-      "answer_key": "D",
-      "explanation": "Generation and approval are distinct states for consequential customer-facing reports.",
       "domain": "scenario",
       "difficulty": "professional",
       "review_status": "draft",
