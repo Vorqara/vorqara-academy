@@ -315,3 +315,62 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The trigger function has no direct execute grants to anon/authenticated; it runs through the enrollment trigger. Learners see these badges in the existing dashboard badge section.
 - Course-completion badges are learning achievements, not professional certifications. Professional exam certificates remain a separate credential type.
 - A transaction-only database test confirmed a completed Flock course enrollment awards its matching badge; the transaction was rolled back and no test enrollment or badge remains.
+
+
+## Consolidated status refresh — 28 December 2026 (latest source and live checks)
+
+### Source and CI
+
+- Latest feature-branch head inspected: `49bf258fcaa415d0b8be8f3993930b7de1b7923c`.
+- GitHub Actions Academy CI run **#176** completed successfully for this head. The build job passed dependency installation, the complete 18-programme catalogue validator, every individual certification-bank validator and `npm run build`.
+- This confirms the current feature-branch source compiles and the certification-bank files pass the repository's structural validator. It does not replace semantic review, SME validation, owner approval or browser/end-to-end testing.
+- The combined GitHub status still reports a Vercel failure associated with the account's build/deployment rate limit.
+- The latest READY preview deployment currently surfaced by Vercel is `dpl_9bExiq7oDJsFPg8HKaBzDdWRuzLe`, built from commit `1442201827396029c72434320bfd25b343981584` (foundation progress). It is **not** the latest branch head above. Therefore the latest source has no matching current preview deployment and has not received browser smoke tests.
+- Production remains on the earlier deployment. No production release is claimed.
+
+### Live Academy database snapshot
+
+The live Academy Supabase project was queried on 28 December 2026:
+
+| Area | Live result |
+|---|---:|
+| Published courses | 18 |
+| Course modules | 90 |
+| Lessons | 180 |
+| Published practical labs | 6 |
+| Published optional foundation pathways | 3 |
+| Foundation units | 12 |
+| Badge definitions | 24 (6 practical-skills + 18 course-completion) |
+| Learner badge awards | 0 |
+| Certification programmes | 18 |
+| Certification questions imported into Supabase | 151 |
+| Published certification programmes | 0 |
+| Organisation records | 0 |
+| Published Academy Live events | 0 |
+| Instructor resource uploads | 0 |
+
+The 151 live certification questions are a partial draft import, not a complete set of approved exam questions. The repository contains 18 structurally validated draft banks of 200 questions each (3,600 total). All questions remain unpublished; owner approval and independent SME validation remain pending. Full question-by-question semantic answer-key review remains outstanding.
+
+The zero counts for organisations, live events, instructor uploads and learner badge awards mean those workflows have not yet been exercised with real production records. The database functions, guards and UI paths exist, but authenticated end-to-end verification remains outstanding.
+
+### Source-branch reconciliation
+
+- The feature branch is 550 commits ahead of and 2 commits behind `main`; the branches have diverged substantially.
+- The current `main` snapshot of `VFCP` contains 108 questions, while the feature branch contains the complete 200-question bank with the approved 60/60/80 domain composition.
+- Do not overwrite the feature-branch bank with the shorter main-branch snapshot. Reconcile the two commits deliberately and preserve the 200-question feature-branch version.
+- The draft PR remains the review/release vehicle. No merge or production deployment is implied by this status update.
+
+### Remaining release gates
+
+1. Complete the full semantic audit of all 3,600 question prompts, options, answer keys, explanations and product-scope alignment.
+2. Obtain the founder's explicit question-bank approval and independent qualified SME validation. These approvals must remain distinct and recorded.
+3. Keep all certification programmes unpublished until each programme has 200 approved questions and satisfies the domain blueprint and governance rules.
+4. Complete authenticated end-to-end tests for learner enrolment, lesson progress, practical submission/review/badge award, instructor application and resource upload/review/playback, event registration/attendance/recording playback, organisation assignment and certification exam integrity.
+5. Complete the Vorqara One subscription-entitlement integration. Academy currently has no authoritative One API/service identity; partner/MSP product-subscription training access is not yet enforced.
+6. Build and verify isolated executable practical lab infrastructure. Current labs are guided synthetic exercises, not executable sandboxes.
+7. Configure and test a live meeting provider and actual recording upload/playback.
+8. Configure branded Academy email and Paystack/FX checkout when the user provisions the required accounts and credentials. Payment remains disabled.
+9. Complete responsive/browser QA on a preview built from the latest feature-branch head.
+10. Reconcile the branch divergence without losing the complete VFCP bank, then complete the consolidated production release after the Vercel quota permits deployment.
+
+**Release decision remains NO-GO for claiming the expanded Academy is fully production-ready, for advertising accredited certifications, or for opening paid professional examinations.** The source build is green; operational, governance, integration and release gates remain open.
