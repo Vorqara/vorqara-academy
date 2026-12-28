@@ -919,10 +919,10 @@
       "id": "vfaca-assoc-043",
       "prompt": "A scanner identifies an exposed management endpoint in an infrastructure definition. What should the engineer check?",
       "options": [
-        "The application's font size",
-        "Whether the repository is public",
+        "Whether the IaC template references an approved module version",
+        "Whether the management endpoint is required by the deployment design",
         "Network exposure, authentication, allowed sources and whether the endpoint is required, then correct the IaC policy",
-        "Whether the endpoint has a friendly name"
+        "Whether the scanner policy pack is current and correctly configured"
       ],
       "answer_key": "C",
       "explanation": "Management interfaces should be restricted and strongly authenticated; IaC findings need deployment context.",
@@ -3796,10 +3796,10 @@
       "id": "vfaca-assoc-180",
       "prompt": "A developer uses a third-party library that downloads executable code at application runtime. What supply-chain risk should be assessed?",
       "options": [
-        "Only the package's display name",
+        "Whether the package publisher and release provenance are trusted",
         "Runtime code integrity and provenance, update trust, network destinations and whether downloaded code is verified before execution",
-        "The number of source files",
-        "The developer's workstation wallpaper"
+        "Whether the downloaded artifact is pinned to an immutable version",
+        "Whether the application records the runtime dependency and its source"
       ],
       "answer_key": "B",
       "explanation": "Runtime downloads extend the software supply chain beyond the build artifact and need integrity and trust controls.",
