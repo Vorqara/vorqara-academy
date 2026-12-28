@@ -205,3 +205,13 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The 16 previously authored banks carry an internal first-pass technical-review metadata state of `passed`; this does not certify that a full independent semantic audit of every answer key has been completed.
 - The newly completed Spark Professional and Spark Expert banks remain `technical_review_status=pending` pending their full technical/content review.
 - All 3,600 questions remain owner-pending and independent-SME-pending. The certification engine must continue to serve no draft questions and no programme is publishable.
+
+
+## Update — 28 December 2026 (Academy Live recording workflow)
+
+- Added secure manual event recording upload for administrators (MP4/WebM, 250 MB maximum) using resumable private Storage uploads.
+- Added event attachment validation and attendee-only signed playback. A learner must be marked attended and the event must be completed before a 15-minute signed playback URL can be issued.
+- Added storage RLS policies for admin upload and attendee playback. The attendee policy uses a private authorization helper to avoid bypassing or being blocked by the underlying event/registration table RLS policies.
+- Admin event listing exposes only whether a recording exists; storage paths remain private. Public event listings do not disclose meeting URLs or recording object paths.
+- Database function privileges and storage policy definitions were verified. No anonymous execute permission is granted to the recording functions or private helper.
+- The manual recording workflow has not yet been exercised with a real upload and authenticated attendee playback. Live meeting provider integration and automatic recording ingestion remain outstanding.
