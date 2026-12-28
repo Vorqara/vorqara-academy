@@ -26,8 +26,8 @@
     "scenario": 80,
     "answer_key_distribution": {
       "A": 50,
-      "B": 52,
-      "C": 51,
+      "B": 53,
+      "C": 50,
       "D": 47
     }
   },
@@ -1339,10 +1339,10 @@
       "id": "3cde4bf2-2ccf-40f9-869f-64f56d482099",
       "prompt": "When an endpoint policy is updated, which detail helps an administrator determine whether the device has received the intended configuration?",
       "options": [
-        "The endpoint wallpaper",
+        "The endpoint's last successful check-in timestamp",
         "The agent's current policy version or acknowledgement state",
-        "The user's department name",
-        "The number of browser tabs open"
+        "The policy assignment scope for that endpoint group",
+        "The audit record for the administrator's policy change"
       ],
       "answer_key": "B",
       "explanation": "Policy version and acknowledgement data provide evidence that the intended configuration reached the agent and was processed.",
@@ -1970,9 +1970,9 @@
       "prompt": "After an endpoint has been isolated, what should be checked before an administrator restores normal connectivity?",
       "options": [
         "That the approved recovery conditions have been met and the restore action is authorized",
-        "That all audit records have been removed",
-        "That the device owner has changed the wallpaper",
-        "That the endpoint has been assigned a different tenant"
+        "Whether the endpoint has completed its defined containment period",
+        "Whether the incident owner has approved the recovery plan",
+        "Whether the endpoint has successfully re-enrolled after remediation"
       ],
       "answer_key": "A",
       "explanation": "Restore should follow verified recovery criteria and authorization. Removing audit records or changing tenant assignment is not a recovery control.",
@@ -2431,10 +2431,10 @@
       "id": "41afae7d-2dcb-400f-bb9a-b96b53785689",
       "prompt": "Which record should an administrator consult to confirm the software version currently reported by a managed endpoint agent?",
       "options": [
-        "The user's browser history",
+        "The endpoint's last check-in timestamp",
         "The agent's authenticated inventory or health report",
-        "A manually typed hostname suffix",
-        "The device wallpaper metadata"
+        "The installer package version used during deployment",
+        "The central management service's supported release version"
       ],
       "answer_key": "B",
       "explanation": "The authenticated agent inventory or health report is the relevant source for the version currently reported by that endpoint.",
@@ -2725,10 +2725,10 @@
       "id": "808a01c2-3e6b-4eb1-ad30-08fa6813fff9",
       "prompt": "An endpoint agent reports an operating-system update. What should an administrator verify before changing its support status?",
       "options": [
-        "The user's job title",
+        "Whether the operating system is still receiving vendor security updates",
         "The reported operating-system version and the product's current support matrix",
-        "The endpoint's display resolution",
-        "The number of installed fonts"
+        "Whether the endpoint is assigned to a supported device group",
+        "Whether the installed agent version is compatible with the operating system"
       ],
       "answer_key": "B",
       "explanation": "Support status should be based on the verified operating-system version and the agent release's supported platform matrix.",
@@ -3271,10 +3271,10 @@
       "id": "00000155-f10c-4a01-9a01-000000000155",
       "prompt": "Which record is most useful for tracing a policy change made by an administrator?",
       "options": [
-        "A device’s processor model",
+        "A configuration snapshot showing the previous and current policy versions",
         "An audit event with actor, timestamp, target and change details",
-        "A screenshot of the desktop wallpaper",
-        "A generic monthly device count"
+        "A deployment status report showing policy delivery to endpoints",
+        "An endpoint inventory record showing agent health"
       ],
       "explanation": "An attributable audit event provides the who, when, what and target needed to reconstruct an administrative change.",
       "domain": "technical",
@@ -3286,7 +3286,7 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internal AI-assisted first-pass review against the approved Vorqara Flock Associate scope. Owner approval and independent qualified SME validation remain pending.",
-      "answer_key": "C"
+      "answer_key": "B"
     },
     {
       "id": "00000156-f10c-4a01-9a01-000000000156",
@@ -4090,10 +4090,10 @@
       "id": "00000194-f10c-4a01-9a01-000000000194",
       "prompt": "A group of endpoints fails to receive a new policy after a network outage. What should the administrator verify?",
       "options": [
-        "Whether users have changed their desktop wallpaper",
-        "Whether the organisation should delete its tenant",
-        "Whether the endpoints can authenticate and retrieve the current authorised policy after connectivity returns",
-        "Whether audit records can be removed"
+        "Whether an administrator paused the policy rollout",
+        "Whether the affected endpoints are assigned to the intended policy group",
+        "Whether endpoints can authenticate and retrieve the current authorised policy after connectivity returns",
+        "Whether a new policy version has been published"
       ],
       "answer_key": "C",
       "explanation": "After connectivity returns, verify authenticated communication, policy version and successful application rather than assuming delivery.",
