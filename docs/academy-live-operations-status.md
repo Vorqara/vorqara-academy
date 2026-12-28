@@ -38,3 +38,15 @@
 ## Release status
 
 Database migrations were applied and RPC grants were checked. The GitHub changes are on the Academy feature branch. This work has not been production-deployed or end-to-end tested against a live event. Do not announce Academy Live as fully operational until the consolidated release has passed build, application and role-based QA.
+
+
+## Update — 28 December 2026 (private event recording workflow)
+
+- Added administrator-only MP4/WebM recording upload to the private `academy-instructor-content` bucket, using resumable uploads and a 250 MB limit.
+- Added an admin-only database operation to attach an uploaded recording to its event. The RPC verifies administrator identity, event-specific storage path and uploaded video MIME type.
+- Added learner recording catalogue and short-lived signed playback URLs. Only learners whose registration is marked `attended` can obtain playback, and only after the event status is `completed`.
+- Storage policies enforce administrator upload and attendee-only playback. The attendee policy delegates to a private SECURITY DEFINER helper that checks the current authenticated user, event, exact object path, completion state and attendance status; anonymous execution is revoked.
+- The administrator event list exposes only a `has_recording` boolean, not the private storage path. Public upcoming-event listings do not expose recording paths or meeting URLs.
+- Database functions and storage policy grants were inspected after migration. Anonymous execution of recording RPCs/helper is false; authenticated execution is granted only where required.
+- No real recording has been uploaded and no authenticated learner/admin browser end-to-end playback test has been completed. The workflow is implemented but remains unverified end-to-end.
+- Live meeting provider configuration and automatic meeting-platform recording ingestion remain future integration work. This workflow is for manually uploaded recordings.
