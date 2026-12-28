@@ -97,3 +97,13 @@ Webhook security requirements:
 ## Release gate
 
 Partner/MSP subscription-based free training remains a release gate until the authoritative One API contract is approved, the service-to-service identity is provisioned, the entitlement mirror/webhook is implemented, and authenticated end-to-end tests prove activation, renewal, suspension, expiry, replay rejection and tenant isolation.
+
+
+## Fail-closed implementation update — 28 December 2026
+
+- Academy now has an RLS-protected academy_learning_entitlements mirror table with minimal user/organisation/product/course scope, source, status, effective dates and source reference.
+- Direct client writes are not granted. Authenticated users can read only entitlements associated with themselves or their organisation membership; privileged server-side service operations are required to provision entitlement records.
+- The organisation course-assignment RPC now rejects partner/MSP organisation assignments until the authoritative Vorqara One product-training entitlement integration is connected. This prevents accidental free access from being granted based only on a partner/MSP organisation profile.
+- Individual free training is unchanged. Corporate organisation course assignment remains available under the existing role/membership checks.
+- No One API, service identity, webhook signing secret or active entitlement record is connected yet. This is a fail-closed safety control, not a completed integration. Partner/MSP subscription-based training remains unavailable until One's canonical contract and service credentials are provisioned and end-to-end tests pass.
+- Source migration: supabase/migrations/20261228012306_academy_partner_msp_entitlement_fail_closed_v1.sql.
