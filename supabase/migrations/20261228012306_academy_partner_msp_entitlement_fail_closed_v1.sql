@@ -157,3 +157,57 @@ $function$;
 
 revoke all on function public.academy_org_assign_free_course(uuid,uuid,uuid[],timestamptz,boolean) from public, anon;
 grant execute on function public.academy_org_assign_free_course(uuid,uuid,uuid[],timestamptz,boolean) to authenticated;
+
+
+create or replace function public.academy_org_assignable_courses(p_organization_id uuid)
+returns jsonb
+language plpgsql
+stable
+security definer
+set search_path = ''
+as $function$
+declare
+  v_kind public.org_kind;
+begin
+  if auth.uid() is null or not private.is_org_member(p_organization_id) then
+    raise exception 'Organisation membership required';
+  end if;
+
+  if not private.has_org_role(
+    p_organization_id,
+    array['owner'::public.org_role,'org_admin'::public.org_role,'training_admin'::public.org_role,'auditor'::public.org_role]
+  ) then
+    raise exception 'Organisation reporting access required';
+  end if;
+
+  select o.kind into v_kind
+  from public.organizations o
+  where o.id = p_organization_id;
+
+  if v_kind in ('partner','msp') then
+    return '[]'::jsonb;
+  end if;
+
+  return coalesce((
+    select jsonb_agg(
+      jsonb_build_object(
+        'id',c.id,
+        'slug',c.slug,
+        'title',c.title,
+        'track',c.track,
+        'level',c.level,
+        'product_name',p.name,
+        'product_slug',p.slug,
+        'estimated_minutes',c.estimated_minutes
+      )
+      order by p.name,c.track,c.title
+    )
+    from public.courses c
+    left join public.products p on p.id=c.product_id
+    where c.status='published' and c.is_free=true
+  ),'[]'::jsonb);
+end
+$function$;
+
+revoke all on function public.academy_org_assignable_courses(uuid) from public, anon;
+grant execute on function public.academy_org_assignable_courses(uuid) to authenticated, service_role;
