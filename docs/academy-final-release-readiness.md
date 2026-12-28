@@ -263,3 +263,11 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - Passed steps: dependency installation, repository-wide 18-programme certification catalogue validation, individual validation of every certification draft bank, and Next.js production build.
 - The combined commit status still reports Vercel failure due the account's deployment/build-rate limit. This is a platform quota failure, not a source-build failure.
 - Therefore the latest feature-branch source is CI/build-green, but there is no current preview deployment for this exact commit and no production deployment. Browser smoke tests and responsive QA remain pending until a preview can be created after the Vercel limit resets.
+
+
+## Final CI verification — 28 December 2026
+
+- GitHub Actions Academy CI run **#151** for feature-branch commit `3ba94f2f6e8189a7618b7b380ab31714d78bf308` completed successfully.
+- The run passed dependency installation, full 18-programme catalogue validation, every individual bank validator and the Next.js production build.
+- No source changes have been made after this commit at the time of this record.
+- Vercel still reports a deployment-rate-limit failure for the feature branch. The latest source is CI-green but has not been preview-deployed or production-deployed.
