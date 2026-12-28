@@ -288,3 +288,11 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The live Supabase certification catalogue was queried for all 18 programme UUIDs, product names, codes and levels.
 - All 18 seed snapshots now match the authoritative programme UUID, credential code, product and level exactly. Three stale/missing programme UUIDs were corrected in the Beacon Professional, Beacon Expert and Flock Expert snapshots.
 - The repository-wide validator now checks the programme UUID against the canonical 18-programme mapping, and the admin JSON import flow checks the file UUID against the selected live catalogue record before importing.
+
+
+## Superseding CI status — 28 December 2026
+
+- The latest feature-branch head at this point, `71d1b96b16dd6d32091166d375158610ad2031b4`, passed GitHub Actions Academy CI run **#167**.
+- The run passed dependency installation, full 18-programme catalogue validation (including canonical Supabase programme UUIDs), all individual bank validators and the Next.js production build.
+- This supersedes the earlier run #151 note above.
+- Vercel deployment remains blocked by the account's deployment/build-rate limit. The latest source is CI-green but still requires a new preview deployment and browser QA.
