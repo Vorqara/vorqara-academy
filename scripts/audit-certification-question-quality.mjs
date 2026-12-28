@@ -39,6 +39,9 @@ for (const filename of files) {
     }
 
     const prompt = normalise(question.prompt);
+    if (typeof question.prompt !== "string" || question.prompt.trim().length < 40) {
+      errors.push(`${label}: prompt must be at least 40 characters to match the database constraint`);
+    }
     if (!prompt) {
       errors.push(`${label}: empty prompt`);
     } else if (prompts.has(prompt)) {
