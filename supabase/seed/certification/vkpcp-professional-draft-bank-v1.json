@@ -2851,10 +2851,10 @@
       "id": "vkpcp-prof-135",
       "prompt": "A customer reports that a privileged session was recorded, but the recording is linked to the wrong change ticket. What should be investigated?",
       "options": [
-        "Only the recording file size",
-        "Whether the user has a current password",
+        "Whether the recording metadata contains a stale ticket reference",
+        "Whether the ticket was changed after the session was recorded",
         "Correlation logic and identifiers linking request, approval, gateway session and ticket version, then preserve corrected provenance",
-        "The gateway's screen resolution"
+        "Whether the recording service clock differs materially from the ticketing system"
       ],
       "answer_key": "C",
       "explanation": "Evidence linkage must be reliable; a wrong ticket reference can invalidate the audit trail even when the recording exists.",
