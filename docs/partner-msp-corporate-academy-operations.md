@@ -38,3 +38,14 @@ A database guard now rejects organisation-managed course assignment for partner 
 The Academy entitlement mirror table is present with RLS and restricted direct access, but no authoritative Vorqara One event/API integration or service credential is connected and no entitlement records have been provisioned. Individual free training remains unaffected. Corporate organisation learning assignments remain available for published free courses subject to the existing organisation role and membership checks.
 
 The source migration for this live guard is committed at supabase/migrations/20261228012306_academy_partner_msp_entitlement_fail_closed_v1.sql. This guard closes the unsafe grant path; it does not complete the subscription integration.
+
+
+### Fail-closed verification
+
+A transaction-only live database test created temporary partner and corporate organisations and rolled back all test data. It verified that:
+- Partner/MSP assignable-course discovery returns an empty catalogue before One entitlement integration.
+- The corporate free-course catalogue remains available.
+- A partner organisation assignment attempt is rejected with the explicit Vorqara One entitlement requirement before any assignment/enrolment write.
+- The test left zero temporary organisation or assignment rows.
+
+The corresponding migration also updates both catalogue discovery and assignment RPCs, so the UI does not offer partner/MSP product courses that the server would later reject.
