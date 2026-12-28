@@ -107,3 +107,8 @@ Partner/MSP subscription-based free training remains a release gate until the au
 - Individual free training is unchanged. Corporate organisation course assignment remains available under the existing role/membership checks.
 - No One API, service identity, webhook signing secret or active entitlement record is connected yet. This is a fail-closed safety control, not a completed integration. Partner/MSP subscription-based training remains unavailable until One's canonical contract and service credentials are provisioned and end-to-end tests pass.
 - Source migration: supabase/migrations/20261228012306_academy_partner_msp_entitlement_fail_closed_v1.sql.
+
+
+### Fail-closed test evidence
+
+A transaction-only live database test verified that partner/MSP organisation course discovery returns an empty catalogue and assignment attempts are rejected before writes when no authoritative One entitlement integration exists. Corporate free-course assignment discovery remains available. All test organisations and assignment rows were rolled back; no test data remains.
