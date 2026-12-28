@@ -135,3 +135,15 @@ Immediately notify Academy administration if:
 - A certification question or answer key may have been exposed.
 
 Administrators should restrict access, preserve relevant audit evidence, correct or remove the affected content, and document the resolution. Do not silently overwrite examination material or certification records.
+
+
+## Practical lab catalogue mapping
+
+Each of the 18 published courses has one linked practical exercise:
+- Six Sales Academy discovery simulations.
+- Six Sales Technical Academy solution-design simulations.
+- Six Technical Academy guided exercises.
+
+The exercise catalogue displays the linked course and learning track. A passing instructor review awards the badge mapped to that exact exercise. Practical badges and course-completion badges remain distinct from professional certification.
+
+All current exercises are synthetic guided simulations. They are not executable sandboxes and do not connect to customer systems. Executable labs require a separately provisioned isolated environment with learner separation, reset, quotas, audit and teardown.
