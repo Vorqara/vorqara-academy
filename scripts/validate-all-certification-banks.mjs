@@ -52,7 +52,7 @@ for (const [code, filename, product, level] of programmes) {
     const label = `Q${i + 1}`;
     if (!q.id || ids.has(q.id)) errors.push(`${label}: missing/duplicate id`);
     ids.add(q.id);
-    const prompt = (q.prompt || "").trim().toLowerCase().replace(/\\s+/g, " ");
+    const prompt = (q.prompt || "").trim().toLowerCase().replace(/\s+/g, " ");
     if (prompt.length < 15 || prompts.has(prompt)) errors.push(`${label}: missing/duplicate prompt`);
     prompts.add(prompt);
     if (!Array.isArray(q.options) || q.options.length !== 4 || q.options.some(v => typeof v !== "string" || !v.trim()) || new Set((q.options || []).map(v => String(v).trim().toLowerCase())).size !== 4) errors.push(`${label}: requires four distinct non-empty options`);
