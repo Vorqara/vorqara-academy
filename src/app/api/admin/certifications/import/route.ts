@@ -12,7 +12,7 @@ export async function POST(req:NextRequest){
    if(typeof b.programme.code!=="string"||typeof b.programme.level!=="string"||typeof b.programme.product!=="string")return NextResponse.json({error:"Certification bank programme metadata is incomplete."},{status:400});
    const catalogue=await supabaseFetch("rpc/academy_admin_certification_programs",{method:"POST",body:"{}"});
    const programmes=catalogue?.ok?await catalogue.json():null;
-   const target=Array.isArray(programmes)?programmes.find((p:any)=>p.id===b.program_id):null;
+   const target=Array.isArray(programmes)?programmes.find((p:{id:string;credential_code:string;level:string;product:string})=>p.id===b.program_id):null;
    if(!target)return NextResponse.json({error:"The selected certification programme could not be verified."},{status:400});
    if(target.credential_code!==b.programme.code||target.level!==b.programme.level||target.product!==b.programme.product)return NextResponse.json({error:"The selected JSON bank does not match the selected certification programme."},{status:400});
   }
