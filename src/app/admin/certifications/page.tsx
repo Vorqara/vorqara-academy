@@ -74,6 +74,7 @@ export default function CertificationReviewPage(){
    if(!Array.isArray(batch)||batch.length<1||batch.length>200)throw Error("The selected file must contain between 1 and 200 questions.");
    if(!Array.isArray(parsed)&&parsed?.programme){
     if(parsed.programme.code!==selectedProgramme?.credential_code)throw Error("This file is for "+parsed.programme.code+"; select the matching programme before importing.");
+    if(parsed.programme.id&&parsed.programme.id!==selectedProgramme?.id)throw Error("The JSON bank programme ID does not match the selected catalogue record.");
     if(parsed.programme.level!==selectedProgramme?.level)throw Error("The bank difficulty does not match the selected programme.");
     if(parsed.programme.product!==selectedProgramme?.product)throw Error("The bank product does not match the selected programme.");
    }
