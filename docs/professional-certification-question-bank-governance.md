@@ -71,3 +71,11 @@ The Entry Associate seed snapshot now contains 200 draft questions: 60 technical
 ### Repository-wide validation
 
 A new npm run validate:certification:all command checks all 18 canonical programme filenames, programme codes, products, levels, question counts, domain composition, duplicate IDs/prompts, options, answer keys, explanations and draft governance state. It is intentionally expected to fail while either Spark Professional or Spark Expert bank is missing. The validator is a structural gate only; it does not perform semantic answer-key verification or independent SME review.
+
+
+## Spark Professional authoring progress — 28 December 2026
+
+- The Spark Professional (VSASCP) bank has been started at `supabase/seed/certification/vsascp-professional-draft-bank-v1.json`.
+- Current count: 90 draft questions — 30 technical, 30 architecture and 30 scenario. The remaining target is 30 technical, 30 architecture and 50 scenario questions.
+- The current 90-question snapshot has unique IDs and prompts, four distinct options per question, valid answer-key labels and explanations meeting the minimum length. All items remain draft, owner-pending and SME-pending.
+- This is an incomplete working bank and must not be imported for examination or represented as a completed programme. The repository-wide validator is expected to fail until the 200-question blueprint is met for all 18 programmes.
