@@ -4067,12 +4067,12 @@
     },
     {
       "id": "vsasca-assoc-193",
-      "prompt": "An alert's source timestamp is missing.",
+      "prompt": "An alert's source timestamp is missing from the event record. What should Spark do before placing it in an investigation timeline?",
       "options": [
         "Identify the missing timestamp and avoid assigning an exact event time without corroboration.",
-        "Use the time the analyst opened the alert.",
-        "Copy a timestamp from another event.",
-        "Invent an approximate time."
+        "Use the ingestion timestamp as the event time without labelling the difference.",
+        "Infer an exact event time from the nearest alert even when the source relationship is unverified.",
+        "Use the time the analyst opened the alert as if it were the original event time."
       ],
       "answer_key": "A",
       "explanation": "Missing temporal evidence must not be fabricated.",
