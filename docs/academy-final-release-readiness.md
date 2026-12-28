@@ -434,3 +434,12 @@ The practical badge catalogue now contains 18 published practical-skill badges (
 Live database verification on 28 December 2026 confirmed: 18/18 labs published, 18/18 linked to a course, all six products represented, 18 practical-skill badge definitions, 18 course-completion badge definitions, and zero published courses without a linked practical lab.
 
 All 18 are synthetic, guided simulations. They do not provision isolated executable infrastructure, run arbitrary commands or connect to customer systems. A separately provisioned isolated sandbox platform remains an infrastructure workstream before executable labs can be offered.
+
+
+### Practical lab database verification evidence
+
+- New live migrations: `academy_track_aligned_sales_labs_v1`, `academy_sales_labs_badges_v1`, and `academy_link_technical_labs_to_courses_v1`.
+- Live checks confirm 18 published labs, each linked to one of the 18 published courses across all six products.
+- A transaction-only anonymous-role query confirmed that the public lab catalogue can read the published lab rows and safely join the related course title, track and product name.
+- A transaction-only workflow test submitted a synthetic response for the Beacon Sales discovery lab, reviewed it as passed through the guarded admin RPC and confirmed the exact-lab practical badge was awarded. The transaction was rolled back; follow-up checks confirmed zero test submissions and zero test badges remain.
+- GitHub Actions Academy CI run #203 passed the complete 18-programme catalogue validator, cross-bank quality gate, all 18 bank validators and Next.js production build for the updated lab API/UI source.
