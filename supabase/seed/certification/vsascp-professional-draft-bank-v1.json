@@ -20,18 +20,18 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 90,
-    "technical": 30,
+    "total": 120,
+    "technical": 60,
     "architecture": 30,
     "scenario": 30,
     "answer_key_distribution": {
-      "A": 23,
-      "B": 23,
-      "C": 22,
-      "D": 22
+      "A": 31,
+      "B": 31,
+      "C": 29,
+      "D": 29
     }
   },
-  "review_statement": "90-question Professional draft in progress: 30 technical, 30 architecture and 30 of 80 scenario questions. Remaining 30 technical, 30 architecture and 50 scenario questions are outstanding. Not imported, approved or available for live examination.",
+  "review_statement": "120-question Professional draft in progress: 60 technical, 30 architecture and 30 scenario questions. Remaining 30 architecture and 50 scenario questions are outstanding. Not imported, approved or available for live examination.",
   "questions": [
     {
       "id": "vsascp-pro-001",
@@ -1922,6 +1922,636 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Professional scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-031",
+      "prompt": "A connector exposes a cursor that expires during a large evidence sync. What should the ingestion worker do?",
+      "options": [
+        "Persist a checkpoint and resume with an idempotent cursor-refresh strategy while recording gaps",
+        "Restart from the beginning and duplicate every event",
+        "Skip the remaining page without recording a gap",
+        "Reuse the expired cursor indefinitely"
+      ],
+      "answer_key": "A",
+      "explanation": "Checkpointed, idempotent resumption limits duplication and makes incomplete coverage visible.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-032",
+      "prompt": "A document parser extracts text but loses table relationships. What should Spark retain to preserve analytical meaning?",
+      "options": [
+        "Only the flattened text",
+        "Structured table cells, headers, row/column relationships and source coordinates",
+        "A screenshot without extracted values",
+        "A generated summary instead of source data"
+      ],
+      "answer_key": "B",
+      "explanation": "Structured extraction preserves relationships needed to interpret tabular evidence.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-033",
+      "prompt": "A retrieval service caches results across users. Which cache key design is safest?",
+      "options": [
+        "Query text only",
+        "Model name and query text",
+        "Tenant, principal or entitlement context, policy version and normalized query",
+        "A global hash of document titles"
+      ],
+      "answer_key": "C",
+      "explanation": "Authorization context must partition cached results to prevent cross-user disclosure.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-034",
+      "prompt": "An AI evaluation set contains production incident records. What is the appropriate handling?",
+      "options": [
+        "Copy records to a public benchmark repository",
+        "Remove only customer names and retain all identifiers",
+        "Allow every evaluator to download the raw set",
+        "Use approved minimised or de-identified data, restricted access and retention controls"
+      ],
+      "answer_key": "D",
+      "explanation": "Evaluation data remains sensitive even after superficial name removal.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-035",
+      "prompt": "A prompt template is changed to add an instruction that may alter tool use. What control should precede release?",
+      "options": [
+        "Version the template and run regression, abuse and permission-boundary evaluations",
+        "Deploy directly because the model is unchanged",
+        "Test only response latency",
+        "Let the model approve its own template"
+      ],
+      "answer_key": "A",
+      "explanation": "Prompt changes can affect behavior and must be evaluated as controlled changes.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-036",
+      "prompt": "A source system sends the same event with revised content under the same event ID. How should Spark handle it?",
+      "options": [
+        "Discard the revision as a duplicate",
+        "Overwrite silently",
+        "Use source version or update semantics, preserve lineage and reconcile the revision",
+        "Create a new unrelated incident automatically"
+      ],
+      "answer_key": "C",
+      "explanation": "Event identity and revision semantics should be preserved for traceability.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-037",
+      "prompt": "A customer wants a retention policy for embeddings. What must the policy cover?",
+      "options": [
+        "Only the source file retention period",
+        "Embedding records, indexes, replicas, caches, backups and deletion evidence",
+        "Only the vector database primary node",
+        "Only model provider logs"
+      ],
+      "answer_key": "B",
+      "explanation": "Derived representations and copies need lifecycle controls aligned with source retention.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-038",
+      "prompt": "A model response contains a source citation that does not support the claim. Which validation is most useful?",
+      "options": [
+        "Check that the URL is syntactically valid",
+        "Check only whether the model is highly confident",
+        "Remove all citations from future answers",
+        "Verify claim-to-span support and source version, then flag unsupported claims"
+      ],
+      "answer_key": "D",
+      "explanation": "Citation quality requires evidence-level support, not merely a valid reference.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-039",
+      "prompt": "A tenant requests a dedicated model provider endpoint. What should the control plane verify?",
+      "options": [
+        "Tenant entitlement, approved region, data policy, credentials isolation and auditability",
+        "Only that the endpoint responds",
+        "That all tenants can share the same credential",
+        "That the model can choose its own region"
+      ],
+      "answer_key": "A",
+      "explanation": "Provider configuration is a governed tenant resource with data and credential boundaries.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-040",
+      "prompt": "A connector's API rate limit is reached. What is the safest ingestion behavior?",
+      "options": [
+        "Increase concurrency until the API responds",
+        "Drop all queued events",
+        "Apply bounded backoff, queue limits and visible lag/coverage metrics",
+        "Disable audit logging"
+      ],
+      "answer_key": "C",
+      "explanation": "Backoff and bounded queues protect source systems while exposing ingestion delay.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-041",
+      "prompt": "A retrieved source is later marked malicious. What should happen to derived Spark artifacts?",
+      "options": [
+        "Keep them because they were already indexed",
+        "Invalidate affected chunks and cached outputs, mark dependent artifacts and trigger review",
+        "Only rename the source document",
+        "Increase its retrieval rank to investigate"
+      ],
+      "answer_key": "B",
+      "explanation": "Source trust changes should propagate to dependent retrieval and generated artifacts.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-042",
+      "prompt": "A user asks Spark to summarise a case outside their assigned business unit. Which check is decisive?",
+      "options": [
+        "Whether the user knows the case number",
+        "Whether the user has used Spark before",
+        "Whether the case title is non-sensitive",
+        "Server-side case authorization evaluated for that user and action"
+      ],
+      "answer_key": "D",
+      "explanation": "Access must be enforced against authoritative case permissions, not user knowledge.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-043",
+      "prompt": "An evaluation metric improves while harmful tool calls also increase. How should release readiness be assessed?",
+      "options": [
+        "Use a balanced release gate with safety, authorization and task-quality thresholds",
+        "Average every metric into one score",
+        "Ignore rare but high-impact failures",
+        "Release if latency improves"
+      ],
+      "answer_key": "A",
+      "explanation": "A strong aggregate score must not conceal critical safety regressions.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-044",
+      "prompt": "A model provider returns an unexpected schema. What should the adapter do?",
+      "options": [
+        "Coerce arbitrary values into executable actions",
+        "Pass the response directly to the browser",
+        "Validate against a strict schema and reject or quarantine invalid output",
+        "Ask the model to retry forever"
+      ],
+      "answer_key": "C",
+      "explanation": "Strict schema validation prevents malformed model output from crossing trust boundaries.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-045",
+      "prompt": "A tenant exports investigation summaries. What metadata should accompany the export?",
+      "options": [
+        "Only the generated narrative",
+        "Source references, timestamps, coverage limitations, model provenance and approval status",
+        "The model's hidden reasoning",
+        "Other tenants' matching indicators"
+      ],
+      "answer_key": "B",
+      "explanation": "Export provenance allows recipients to assess completeness and origin.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-046",
+      "prompt": "A data-loss rule blocks a document from indexing. What should operators be able to inspect?",
+      "options": [
+        "The full secret value in an unrestricted log",
+        "Nothing, including a decision code",
+        "Only the model response",
+        "A minimised policy decision, category, source reference and authorised review path"
+      ],
+      "answer_key": "D",
+      "explanation": "Operational transparency should not re-expose the sensitive content that was blocked.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-047",
+      "prompt": "A connector credential is rotated. Which sequence is safest?",
+      "options": [
+        "Create new scoped credential, validate it, switch atomically, then revoke old credential and audit",
+        "Revoke old credential before preparing replacement",
+        "Copy the credential into application logs",
+        "Reuse a personal administrator token"
+      ],
+      "answer_key": "A",
+      "explanation": "A controlled overlap and atomic switch reduce downtime while preserving least privilege.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-048",
+      "prompt": "A model endpoint is unavailable during an investigation. What should Spark communicate?",
+      "options": [
+        "Invent likely results from previous cases",
+        "Report source coverage and model unavailability, preserve queued work and offer approved fallback only",
+        "Mark the investigation complete",
+        "Route data to any reachable public model"
+      ],
+      "answer_key": "B",
+      "explanation": "The user must see service limitations and any policy-compliant fallback.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-049",
+      "prompt": "A retrieval corpus contains conflicting versions of a policy. What should ranking consider?",
+      "options": [
+        "Document length only",
+        "The number of times each document was retrieved",
+        "Authority, effective dates, version status and scope applicability",
+        "Alphabetical filename order"
+      ],
+      "answer_key": "C",
+      "explanation": "Policy answers require authoritative and temporally applicable sources.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-050",
+      "prompt": "A generated query is proposed for a production security data store. What is the minimum safe execution pattern?",
+      "options": [
+        "Execute with a global administrator account",
+        "Allow write statements if the model explains them",
+        "Run without limits to avoid truncation",
+        "Use read-only scoped credentials, query validation, resource limits and approval where required"
+      ],
+      "answer_key": "D",
+      "explanation": "Generated queries must be constrained independently of the model.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-051",
+      "prompt": "A tenant disables an AI feature. What should happen to queued requests?",
+      "options": [
+        "Cancel or hold them according to policy and prevent dispatch until re-enabled",
+        "Continue processing because they were queued earlier",
+        "Move them to another tenant's provider",
+        "Delete the audit trail"
+      ],
+      "answer_key": "A",
+      "explanation": "Consent and tenant policy must be checked at execution time, not only enqueue time.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-052",
+      "prompt": "A model-generated threat-intelligence summary includes an unverified indicator. How should it be represented?",
+      "options": [
+        "As a confirmed detection",
+        "As an indicator with source, confidence context and explicit verification status",
+        "As a production block recommendation",
+        "Without any provenance"
+      ],
+      "answer_key": "B",
+      "explanation": "Unverified intelligence must remain distinguishable from validated evidence.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-053",
+      "prompt": "A Spark plugin requests broader scopes after an update. What is the correct response?",
+      "options": [
+        "Grant all scopes automatically",
+        "Reuse another plugin's token",
+        "Review the scope delta, require authorised consent and issue a least-privilege credential",
+        "Allow the plugin to self-approve"
+      ],
+      "answer_key": "C",
+      "explanation": "Scope expansion is a privilege change and requires explicit governance.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-054",
+      "prompt": "A customer requests deletion of a source record. What should the deletion workflow verify?",
+      "options": [
+        "Only that the source row is removed",
+        "Only that the UI no longer displays it",
+        "Only that the vector count decreases",
+        "Propagation to derived indexes, caches, exports and retention exceptions with auditable completion"
+      ],
+      "answer_key": "D",
+      "explanation": "Deletion must account for derived and downstream copies, not just the source row.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-055",
+      "prompt": "A model output is streamed before final policy checks finish. What is the safer design?",
+      "options": [
+        "Buffer or gate consequential content/actions until required validation completes",
+        "Stream every token to every user",
+        "Disable authorization for streaming requests",
+        "Trust the model to retract unsafe text"
+      ],
+      "answer_key": "A",
+      "explanation": "Streaming must not bypass policy checks or expose content before authorization.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-056",
+      "prompt": "A customer uses regional data residency. Which components must be assessed?",
+      "options": [
+        "Only the primary database",
+        "Only the model endpoint",
+        "Storage, backups, telemetry, embeddings, logs, provider processing and support access",
+        "Only the web application region"
+      ],
+      "answer_key": "C",
+      "explanation": "Residency applies across the full processing chain and operational copies.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-057",
+      "prompt": "An analyst disputes an AI-generated conclusion. What capability best supports review?",
+      "options": [
+        "Delete the original prompt",
+        "Reconstruct inputs, source versions, model and prompt versions, output and human changes",
+        "Show only a confidence percentage",
+        "Ask a second model to vote without evidence"
+      ],
+      "answer_key": "B",
+      "explanation": "Reproducible provenance lets reviewers identify the basis of the conclusion.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-058",
+      "prompt": "A connector is reconfigured to include a new data category. What should happen before ingestion begins?",
+      "options": [
+        "Start ingestion and inspect later",
+        "Assume existing permissions cover the new category",
+        "Disable tenant audit",
+        "Reassess classification, purpose, access scope, retention and provider compatibility"
+      ],
+      "answer_key": "D",
+      "explanation": "A data-scope change requires renewed governance before processing.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-059",
+      "prompt": "A model returns a valid JSON object containing an unauthorised action name. What should the action broker do?",
+      "options": [
+        "Check the action against an independent allowlist and caller permissions, then deny if not authorised",
+        "Execute because JSON validation passed",
+        "Ask the model whether the action is safe",
+        "Convert the action to a shell command"
+      ],
+      "answer_key": "A",
+      "explanation": "Schema validity does not establish authority; action authorization is separate.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsascp-pro-tech-060",
+      "prompt": "A customer asks for a reproducible benchmark across model versions. Which design is strongest?",
+      "options": [
+        "Change prompts and datasets between runs",
+        "Use a versioned, access-controlled dataset, fixed evaluation protocol and recorded model/configuration metadata",
+        "Compare only anecdotal user feedback",
+        "Publish raw customer evidence"
+      ],
+      "answer_key": "B",
+      "explanation": "Controlled datasets and protocol versions make comparisons meaningful and repeatable.",
+      "domain": "technical",
+      "difficulty": "professional",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Professional draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
