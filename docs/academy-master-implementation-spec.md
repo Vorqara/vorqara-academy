@@ -393,3 +393,8 @@ The source-of-truth scope above remains the target. The following status disting
 - Final CI/build confirmation, feature-branch reconciliation with the two commits on main, responsive/browser QA and production deployment.
 
 No item in the outstanding list should be described as live or complete until the implementation and verification evidence exists.
+
+
+### Academy Live recording workflow implementation note — 28 December 2026
+
+Manual event recording upload and attendee-only playback foundations are now implemented on the feature branch. Administrators can upload private MP4/WebM recordings (250 MB maximum), attach them to an event, and learners marked attended can obtain a short-lived playback link after the event is completed. Storage policies and private authorization checks enforce this boundary. This does not configure a live meeting provider or automatically import meeting recordings, and authenticated end-to-end verification remains outstanding.
