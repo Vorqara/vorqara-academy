@@ -50,3 +50,5 @@ Database migrations were applied and RPC grants were checked. The GitHub changes
 - Database functions and storage policy grants were inspected after migration. Anonymous execution of recording RPCs/helper is false; authenticated execution is granted only where required.
 - No real recording has been uploaded and no authenticated learner/admin browser end-to-end playback test has been completed. The workflow is implemented but remains unverified end-to-end.
 - Live meeting provider configuration and automatic meeting-platform recording ingestion remain future integration work. This workflow is for manually uploaded recordings.
+
+- Additional database policy test: a transaction-only synthetic event/registration confirmed access is allowed for an attended learner after event completion, denied when attendance is only registered, and denied when the event is not completed. The transaction was rolled back; the live event and registration tables remain empty.
