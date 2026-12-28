@@ -74,3 +74,37 @@
 .cert-review-actions{display:flex;gap:9px;align-items:center;flex-wrap:wrap}.cert-review-actions a{text-decoration:none;font-size:10px}
 
 .cert-owner-bulk{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px;margin:12px 0;background:#eff5ff;border:1px solid #d4e3fa;border-radius:8px}.cert-owner-bulk b{font:800 12px Manrope}.cert-owner-bulk p{font-size:10px;line-height:1.6;color:#63758a;margin:5px 0 0}@media(max-width:700px){.cert-owner-bulk{align-items:flex-start;flex-direction:column}}
+
+
+/* Professional lesson units and formative assessments */
+.lesson-units{display:grid;gap:16px;margin:24px 0}.lesson-units>h3{font:800 20px Manrope;margin:0;color:#10243a}
+.lesson-unit{padding:22px;border:1px solid #dfe8f0;border-radius:12px;background:#fff;box-shadow:0 5px 18px rgba(18,42,68,.035)}
+.lesson-unit-heading{display:flex;justify-content:space-between;align-items:center;color:#2864dc;font:800 10px Manrope;letter-spacing:.1em}
+.lesson-unit-heading small{color:#718196;font:700 10px 'DM Sans'}
+.lesson-unit>h4{font:800 17px Manrope;color:#10243a;margin:10px 0 16px}
+.lesson-unit .lesson-markdown{font-size:13px;line-height:1.85;color:#344a60}
+.lesson-unit .lesson-markdown h3,.lesson-unit .lesson-markdown h4{font:800 14px Manrope;color:#16314d;margin:20px 0 8px}
+.unit-objectives{padding:13px 15px;background:#f2f6fc;border:1px solid #e1eaf4;border-radius:8px;font-size:11px;color:#344a60}
+.unit-objectives ul{margin:7px 0 0;padding-left:18px}.unit-objectives li{margin:5px 0;line-height:1.6}
+.unit-sources{margin-top:18px;padding:14px;background:#f8fafc;border:1px solid #e5ebf1;border-radius:8px}
+.unit-sources h5,.unit-assessment h5{font:800 12px Manrope;color:#16314d;margin:0 0 9px}
+.unit-sources ul{margin:0;padding-left:17px}.unit-sources li{font-size:10px;line-height:1.7;margin:5px 0;color:#63758a}.unit-sources a{color:#2864dc;font-weight:700}
+.unit-assessment{margin-top:18px;padding:16px;background:#f8fafc;border:1px solid #e3eaf1;border-radius:9px}
+.unit-assessment>p{font-size:10px;color:#718196;line-height:1.6;margin:0 0 12px}
+.unit-assessment fieldset{border:1px solid #e1e8ef;border-radius:8px;background:#fff;padding:13px;margin:10px 0;min-width:0}
+.unit-assessment legend{font-size:11px;font-weight:800;color:#203a54;line-height:1.6;padding:0 4px}
+.unit-assessment fieldset label{display:flex;align-items:flex-start;gap:8px;padding:8px 6px;border-radius:5px;font-size:11px;color:#42566b;line-height:1.6;cursor:pointer}
+.unit-assessment fieldset label:hover{background:#f4f7fb}.unit-assessment fieldset input{margin-top:3px;accent-color:#2864dc}
+.unit-answer-correct,.unit-answer-incorrect{margin-top:9px;padding:10px;border-radius:6px;font-size:10px;font-weight:800}
+.unit-answer-correct{background:#eaf7ef;color:#17663b}.unit-answer-incorrect{background:#fff2ed;color:#9a3e27}
+.unit-answer-correct p,.unit-answer-incorrect p{font-size:10px;font-weight:400;line-height:1.6;margin:5px 0 0}
+.unit-assessment-result{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:12px;padding:12px;background:#edf4ff;border-radius:7px;color:#234b86;font-size:11px}
+.unit-assessment-result strong{font:800 20px Manrope}.unit-framework-pending{margin:22px 0;padding:17px;border:1px dashed #b8c9dc;border-radius:9px;background:#f7f9fc}
+.unit-framework-pending h3{font:800 13px Manrope;color:#24415f;margin:0 0 6px}.unit-framework-pending p{font-size:11px;line-height:1.7;color:#63758a;margin:0}
+.admin-unit-form{margin-top:22px;padding:22px;border:1px solid #dfe7ef;border-radius:11px;background:#fff}
+.admin-unit-form>h2{font:800 19px Manrope;margin:0 0 14px}.admin-unit-form>h3{font:800 14px Manrope;margin:22px 0 8px;color:#193652}
+.admin-unit-form>label{display:grid;gap:7px;margin:13px 0;font-size:10px;font-weight:700;color:#344b63}
+.admin-unit-form input,.admin-unit-form textarea,.admin-unit-form select,.admin-editor select{width:100%;border:1px solid #d9e3ec;border-radius:7px;padding:10px;background:#fff;color:#102033;font:11px 'DM Sans'}
+.admin-unit-form textarea{line-height:1.7}.admin-unit-form .admin-question-editor{margin:14px 0}
+.admin-unit-form>p{font-size:10px;line-height:1.6;color:#718196}
+@media(max-width:720px){.lesson-unit{padding:15px}.unit-assessment{padding:11px}.admin-unit-form{padding:14px}.lesson-unit>h4{font-size:15px}}
