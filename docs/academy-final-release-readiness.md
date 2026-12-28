@@ -271,3 +271,13 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The run passed dependency installation, full 18-programme catalogue validation, every individual bank validator and the Next.js production build.
 - No source changes have been made after this commit at the time of this record.
 - Vercel still reports a deployment-rate-limit failure for the feature branch. The latest source is CI-green but has not been preview-deployed or production-deployed.
+
+
+## Optional foundation progress tracking update — 28 December 2026
+
+- Added account-bound progress tracking for the four units in each published foundation pathway.
+- Learners can mark a unit complete; the backend validates published pathway and unit index, records completion idempotently and writes an audit event on first completion.
+- The learner page shows per-pathway completion counts and unit status. Signed-out learners can still read the content but must sign in to save progress.
+- The progress table has RLS enabled and no direct client table privileges. Only authenticated guarded RPCs can read/write the current user's progress.
+- Transaction-only database test verified completion, readback and idempotency; transaction rollback confirmed no persistent test progress rows.
+- Foundation progress remains optional and advisory. It does not gate any course, assessment, exam or certification. No foundation certificate is issued. Browser E2E remains pending.
