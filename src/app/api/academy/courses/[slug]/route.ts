@@ -9,7 +9,7 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ slu
   if (!session) return NextResponse.json({ error: "Sign in to access course lessons." }, { status: 401 });
 
   const courseRes = await fetch(
-    URL + "/rest/v1/courses?select=id,slug,title,summary,track,level,estimated_minutes,products(name,slug),course_modules(id,title,description,sort_order,lessons(id,title,content_md,sort_order,estimated_minutes,is_preview,academy_lesson_units(id,title,unit_order,learning_objectives,content_md,estimated_minutes,academy_unit_questions(id,question_order,prompt,options,difficulty))))&slug=eq." + encodeURIComponent(slug) + "&status=eq.published",
+    URL + "/rest/v1/courses?select=id,slug,title,summary,track,level,estimated_minutes,products(name,slug),course_modules(id,title,description,sort_order,lessons(id,title,content_md,sort_order,estimated_minutes,is_preview,academy_lesson_units(id,title,unit_order,learning_objectives,content_md,sources,estimated_minutes,academy_unit_questions(id,question_order,prompt,options,difficulty))))&slug=eq." + encodeURIComponent(slug) + "&status=eq.published",
     { headers: { apikey: KEY, Authorization: "Bearer " + session.access_token }, cache: "no-store" }
   );
   if (!courseRes.ok) return NextResponse.json({ error: "Course catalogue unavailable." }, { status: 502 });
