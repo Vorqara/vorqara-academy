@@ -306,3 +306,12 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The learner dashboard already displays badges and now receives these product practical-skills badges through its existing RLS-protected learner badge query.
 - Badge wording explicitly distinguishes a practical-skills badge from a professional certification. It does not grant or imply an exam credential.
 - A transaction-only database test confirmed a passing Flock lab review creates one practical-skills badge; the transaction was rolled back and no test badge or submission remains. Browser E2E remains pending.
+
+
+### Course-completion badges — 28 December 2026
+
+- Added 18 published course-completion badge definitions, one for every published course across the six products and three learning tracks.
+- Existing course-completion trigger now uses an empty search path, awards the matching badge when an enrollment reaches completed/100%, and writes an audit event for each new award.
+- The trigger function has no direct execute grants to anon/authenticated; it runs through the enrollment trigger. Learners see these badges in the existing dashboard badge section.
+- Course-completion badges are learning achievements, not professional certifications. Professional exam certificates remain a separate credential type.
+- A transaction-only database test confirmed a completed Flock course enrollment awards its matching badge; the transaction was rolled back and no test enrollment or badge remains.
