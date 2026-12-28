@@ -6,7 +6,7 @@
     "product": "Vorqara Flock",
     "level": "professional"
   },
-  "status": "draft_bank_authoring_internal_review_owner_and_sme_approval_pending",
+  "status": "draft_bank_imported_internal_first_pass_technical_review_passed_owner_and_sme_pending",
   "blueprint": {
     "required_total": 200,
     "required_domains": {
@@ -31,7 +31,7 @@
       "D": 49
     }
   },
-  "review_statement": "Partial professional bank. Internal AI-assisted first-pass review is not independent SME validation or owner approval. Do not import for live examination or publish.",
+  "review_statement": "200-question draft bank imported into the Academy review workspace. Internal AI-assisted first-pass technical review passed. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending. The programme remains unpublished and unavailable for live examination.",
   "questions": [
     {
       "id": "00000001-f20c-4a01-9a01-000000000001",
