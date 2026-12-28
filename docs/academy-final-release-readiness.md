@@ -198,3 +198,10 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 9. Complete responsive UI/browser QA, merge reconciliation and final production deployment after the Vercel daily deployment limit resets.
 
 **Release decision: NO-GO for describing the Academy as fully production-ready or opening professional certification sales/exams. The feature branch contains a substantially expanded implementation and all 18 structurally complete draft banks, but the release gates above remain outstanding.**
+
+
+### Certification review-state precision — 28 December 2026
+
+- The 16 previously authored banks carry an internal first-pass technical-review metadata state of `passed`; this does not certify that a full independent semantic audit of every answer key has been completed.
+- The newly completed Spark Professional and Spark Expert banks remain `technical_review_status=pending` pending their full technical/content review.
+- All 3,600 questions remain owner-pending and independent-SME-pending. The certification engine must continue to serve no draft questions and no programme is publishable.
