@@ -443,3 +443,10 @@ All 18 are synthetic, guided simulations. They do not provision isolated executa
 - A transaction-only anonymous-role query confirmed that the public lab catalogue can read the published lab rows and safely join the related course title, track and product name.
 - A transaction-only workflow test submitted a synthetic response for the Beacon Sales discovery lab, reviewed it as passed through the guarded admin RPC and confirmed the exact-lab practical badge was awarded. The transaction was rolled back; follow-up checks confirmed zero test submissions and zero test badges remain.
 - GitHub Actions Academy CI run #203 passed the complete 18-programme catalogue validator, cross-bank quality gate, all 18 bank validators and Next.js production build for the updated lab API/UI source.
+
+
+## Certification question quality correction pass — 28 December 2026
+
+The cross-bank quality gate on CI run #203 reported 26 human-review warnings (25 questions with implausible/gimmick distractors and one unusually short prompt). I reviewed and revised all 26 flagged questions across the affected draft banks. During that review, I also found and corrected one answer-key mismatch in VFCA Associate question `00000155-f10c-4a01-9a01-000000000155` (correct answer is option B, not C).
+
+The corrections are itemised in `docs/certification-question-bank-quality-corrections-2026-12-28.md`. Draft, owner-pending and SME-pending governance states were preserved. These edits are an internal focused correction pass, not a full semantic audit of all 3,600 questions and not independent SME approval.
