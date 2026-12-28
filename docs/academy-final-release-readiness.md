@@ -193,7 +193,7 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 4. End-to-end learner/instructor/admin testing for authentication, course access, practical submissions and reviews, event registration/attendance, instructor resource upload/review/playback, organization assignments and certification exam integrity.
 5. Integrate Partner/MSP product-subscription entitlements with authoritative Vorqara One APIs. Current Academy organisation course assignment supports published free courses but does not yet verify active Vorqara product subscriptions.
 6. Build or connect isolated executable lab infrastructure. Current six labs are guided synthetic exercises with written reflections and admin review; they are not isolated executable sandboxes.
-7. Complete event recording ingestion/replay and meeting-provider integration. Current Instructor Learning Studio supports manual resource uploads, but no verified event-specific recording ingestion pipeline or configured live meeting provider is in place.
+7. Configure a live meeting provider and verify the manual event-recording upload and attendee-only playback workflow end-to-end with a real recording. Automatic meeting-platform recording ingestion remains outstanding.
 8. Configure branded email delivery and Paystack/FX checkout after the user's planned next-week setup. Payment remains disabled.
 9. Complete responsive UI/browser QA, merge reconciliation and final production deployment after the Vercel daily deployment limit resets.
 
