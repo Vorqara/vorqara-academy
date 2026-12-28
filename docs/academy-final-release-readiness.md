@@ -471,3 +471,21 @@ A transaction-only live database test completed a free enrolment for a synthetic
 ### Final focused CI verification — run #224
 
 Run #224 passed the newly added targeted ESLint check for the updated practical-lab and organisation workspace surfaces, the complete certification catalogue validator, cross-bank question quality gate, all 18 bank validators and the Next.js production build. The organisation workspace's initial data-loading effect was adjusted to avoid synchronous state updates from the effect body. The full repository-wide lint backlog remains separately documented and is not claimed as cleared.
+
+
+## All certification draft banks imported into the live Academy review workspace — 28 December 2026
+
+All 18 programme banks have now been imported into the dedicated Academy Supabase project through the guarded staff-admin import RPC. The previous 151 VFCA Associate draft records were preserved; only the 49 missing seed questions were imported for that programme. The remaining 17 programmes received 200 questions each.
+
+Live database verification confirms:
+- 18 certification programmes × 200 questions = **3,600 draft questions**.
+- 3,600/3,600 remain `review_status=draft`.
+- 16 programmes (3,200 questions) carry the recorded internal first-pass technical-review status `passed`.
+- Spark Professional and Spark Expert (400 questions) remain `technical_review_status=pending`.
+- 3,600/3,600 have owner approval pending.
+- 3,600/3,600 have independent SME validation pending.
+- 0/18 certification programmes are published.
+
+The import RPC now preserves only the internal technical-review status and review notes supplied in the controlled seed bank. It always forces owner approval and SME validation to `pending`, keeps the review status at `draft`, and writes an audit event with the imported and internal-review counts. A transaction-only test verified this behavior before the full imports.
+
+The live database constraint requires question prompts to contain at least 40 characters. The import RPC, question editor RPC, individual bank validator and cross-bank quality gate have been aligned to that same minimum. Spark Associate question 193 was expanded to satisfy it. This prevents an administrator from receiving a misleading validation pass followed by a database constraint failure.
