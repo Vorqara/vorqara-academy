@@ -418,3 +418,19 @@ A fresh Supabase advisor run and targeted SQL checks were completed after the re
 - The practical-lab learner copy now accurately states that a passing instructor review awards the relevant practical-skills badge; it no longer says badges are not enabled.
 - The partner/MSP organisation workspace now explains that product course assignment remains unavailable until Vorqara One verifies an active subscription entitlement.
 - These additions improve release controls and operational clarity; they do not close the external integration, SME, owner-approval, browser-QA or production-deployment gates.
+
+
+## Track-aligned practical lab coverage — 28 December 2026
+
+The practical exercise catalogue has been expanded from six product exercises to **18 published labs**:
+- One Sales Academy discovery simulation for each of the six products.
+- One Sales Technical Academy solution-design simulation for each of the six products.
+- One Technical Academy practical exercise for each of the six products.
+
+All 18 published courses now have one linked published practical exercise. The lab catalogue API and learner UI now expose the linked course and track so learners can see whether an exercise belongs to Sales, Sales Technical or Technical learning.
+
+The practical badge catalogue now contains 18 published practical-skill badges (one per lab) and 18 published course-completion badges. A passing instructor review awards the badge mapped to that exact lab. These are learning achievements, not professional certifications.
+
+Live database verification on 28 December 2026 confirmed: 18/18 labs published, 18/18 linked to a course, all six products represented, 18 practical-skill badge definitions, 18 course-completion badge definitions, and zero published courses without a linked practical lab.
+
+All 18 are synthetic, guided simulations. They do not provision isolated executable infrastructure, run arbitrary commands or connect to customer systems. A separately provisioned isolated sandbox platform remains an infrastructure workstream before executable labs can be offered.
