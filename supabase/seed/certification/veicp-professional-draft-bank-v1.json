@@ -2956,9 +2956,9 @@
       "id": "veicp-prof-140",
       "prompt": "A user authenticates through a partner identity provider, but the resulting identity is mapped to the wrong customer tenant. What should be investigated?",
       "options": [
-        "The user's preferred language",
-        "The browser's font settings",
-        "Whether the user has a company laptop",
+        "The identity provider's group-to-role mapping for the affected user",
+        "Whether the partner account uses a verified email domain",
+        "Whether the application maintains a separate local user directory",
         "Issuer-to-tenant mapping, stable subject correlation, partner sponsorship and server-side tenant authorization"
       ],
       "answer_key": "D",
