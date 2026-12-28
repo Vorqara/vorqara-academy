@@ -47,6 +47,7 @@ for (const [code, filename, product, level] of programmes) {
   }
   const ids = new Set(), prompts = new Set();
   const domains = { technical: 0, architecture: 0, scenario: 0 };
+  const technicalReview = { pending: 0, passed: 0, needs_revision: 0 };
   const answers = { A: 0, B: 0, C: 0, D: 0 };
   questions.forEach((q, i) => {
     const label = `Q${i + 1}`;
@@ -62,6 +63,8 @@ for (const [code, filename, product, level] of programmes) {
     if (!Object.hasOwn(domains, q.domain)) errors.push(`${label}: invalid domain`);
     else domains[q.domain]++;
     if (q.difficulty !== level) errors.push(`${label}: difficulty must be ${level}`);
+    if (!Object.hasOwn(technicalReview, q.technical_review_status)) errors.push(`${label}: invalid technical review status`);
+    else technicalReview[q.technical_review_status]++;
     if (q.review_status !== "draft" || q.owner_approval_status !== "pending" || q.sme_validation_status !== "pending") errors.push(`${label}: draft/owner/SME governance state changed`);
   });
   if (questions.length !== 200) errors.push(`expected 200 questions; found ${questions.length}`);
@@ -71,7 +74,7 @@ for (const [code, filename, product, level] of programmes) {
   for (const [key, count] of Object.entries(answers)) {
     if (count < 35 || count > 65) errors.push(`answer key ${key} distribution out of range: ${count}`);
   }
-  report.push({ code, filename, total: questions.length, domains, answers, errors });
+  report.push({ code, filename, total: questions.length, domains, technical_review: technicalReview, answers, errors });
 }
 const complete = report.filter(item => item.total === 200 && item.errors.length === 0).length;
 const missing = report.filter(item => item.errors.includes("missing bank file")).length;
