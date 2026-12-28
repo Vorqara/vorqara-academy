@@ -296,3 +296,13 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The run passed dependency installation, full 18-programme catalogue validation (including canonical Supabase programme UUIDs), all individual bank validators and the Next.js production build.
 - This supersedes the earlier run #151 note above.
 - Vercel deployment remains blocked by the account's deployment/build-rate limit. The latest source is CI-green but still requires a new preview deployment and browser QA.
+
+
+## Practical skills badges — 28 December 2026
+
+- Added six published practical-skills badge definitions, one for each Vorqara product lab.
+- A passing instructor review of a learner's practical lab submission now awards the corresponding product badge automatically. The award is idempotent and audited.
+- The trigger function uses an empty search path and has no direct execute grants to anon/authenticated; it runs only through the database trigger. The admin review RPC reports whether a badge was awarded.
+- The learner dashboard already displays badges and now receives these product practical-skills badges through its existing RLS-protected learner badge query.
+- Badge wording explicitly distinguishes a practical-skills badge from a professional certification. It does not grant or imply an exam credential.
+- A transaction-only database test confirmed a passing Flock lab review creates one practical-skills badge; the transaction was rolled back and no test badge or submission remains. Browser E2E remains pending.
