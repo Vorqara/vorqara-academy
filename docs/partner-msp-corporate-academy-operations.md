@@ -24,3 +24,8 @@ This implementation assigns only courses already marked free in the Academy cata
 - XLSX reporting export and scheduled corporate learning reports (CSV export is available).
 - Organisation-level learning plans with due dates and mandatory course assignments.
 - Authenticated end-to-end tests with separate owner, admin, training-admin, auditor and learner accounts.
+
+
+## Vorqara One product subscription integration status
+
+Partner/MSP product-subscription-based free training is not yet enforced. The current Academy organisation assignment workflow supports published free course assignment but does not validate active product subscription status. The proposed server-to-server entitlement contract, required fields, webhook security, enforcement points and open policy decisions are documented in `docs/vorqara-one-academy-entitlement-integration-contract.md`. Integration remains blocked until the authoritative Vorqara One API and service identity are available.
