@@ -54,3 +54,20 @@ Run `npm run validate:certification -- <path-to-bank.json> <associate|profession
 ## Vorqara Entry Associate (VEICA) draft bank — 27 December 2026
 
 The Entry Associate seed snapshot now contains 200 draft questions: 60 technical, 60 architecture and 80 scenario-based. Structural checks found unique IDs and prompts, four distinct options per question, valid answer-key labels, explanations meeting the minimum length and the expected Associate difficulty/review-state fields. Answer-key positions are balanced at A50/B50/C50/D50. The bank is a draft artefact only: it has not been imported into Supabase, no owner approvals or independent qualified SME validations have been recorded, and it is not eligible for examination publication. A full semantic review of every answer-key mapping and question quality remains a required gate.
+
+
+## Consolidated bank inventory — 28 December 2026
+
+- The canonical programme catalogue contains 18 programmes: six products multiplied by Associate, Professional and Expert.
+- Sixteen canonical draft-bank snapshots are now present on the feature branch, each with 200 questions and the 60 technical / 60 architecture / 80 scenario composition (3,200 draft questions total).
+- The 16 files cover all three levels for Beacon, Entry, Flock, Forge and Keybox, plus Spark Associate.
+- The remaining two missing snapshots are Vorqara Spark Professional (VSASCP) and Vorqara Spark Expert (VSASCE).
+- The Spark Associate bank was completed in this workstream: 200 total, 60 technical, 60 architecture and 80 scenario questions. The final assembled file has unique IDs and prompts, four distinct options per question, valid A–D keys, explanations of at least 20 characters, and a balanced A50/B50/C50/D50 answer-key distribution.
+- The Beacon Expert snapshot's programme code and filename were corrected to the canonical catalogue code VBSE (vbse-expert-draft-bank-v1.json). The former VBCE code/file was not a valid catalogue programme identifier.
+- Entry Associate, Entry Professional and Flock Expert bank metadata were corrected to reflect that their 200-question snapshots are structurally complete; this does not mean their questions have passed semantic review.
+- All 16 banks remain draft artefacts. No new owner approvals or independent SME validations have been recorded. Structural validation does not prove that every answer key is technically correct or that the question is unambiguous.
+- The live Supabase question table remains a separate import state. A complete GitHub seed file is not automatically imported into Supabase, and no certification programme is eligible for publication until all three review gates are satisfied for at least 200 questions.
+
+### Repository-wide validation
+
+A new npm run validate:certification:all command checks all 18 canonical programme filenames, programme codes, products, levels, question counts, domain composition, duplicate IDs/prompts, options, answer keys, explanations and draft governance state. It is intentionally expected to fail while either Spark Professional or Spark Expert bank is missing. The validator is a structural gate only; it does not perform semantic answer-key verification or independent SME review.
