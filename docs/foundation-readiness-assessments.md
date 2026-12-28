@@ -57,3 +57,14 @@ Published product courses are now mapped to two relevant foundation pathways:
 The mapping is stored in `academy_course_foundation_requirements`. Learners can retrieve their own latest assessment outcome for each mapped pathway through the authenticated `academy_course_foundation_readiness` RPC and `GET /api/academy/courses/foundation-readiness?course_id=...`. The response distinguishes `not_assessed`, `recommended`, `foundation_required`, and `exemption_eligible`.
 
 This is an optional readiness/advisory layer and must remain non-blocking. Each foundation pathway now contains four authored learning units. Each unit includes an overview, learning outcomes, three explanatory lesson sections and a practical activity. Content is stored in `academy_foundation_paths.modules` and versioned in `supabase/seed/academy-foundation-content-v1.json`; the learner page renders each unit as expandable content. Per-unit progress tracking, bookmarks and foundation-specific certificates are not implemented. Product-course enrolment, lesson access, course assessments, professional certification eligibility and checkout must remain available regardless of foundation completion or assessment score. Future progress tracking may improve recommendations, but must not introduce prerequisite enforcement.
+
+
+## Optional foundation unit progress tracking — 28 December 2026
+
+- Learners can now mark each of the four authored units in a published foundation pathway complete.
+- Progress is account-bound and stored per learner/pathway/unit. Completion is idempotent and creates an audit event only on the first completion.
+- The progress API returns only the signed-in learner's completed unit indexes and counts. Direct client table access is revoked; authenticated users can call only the guarded progress RPCs.
+- The Foundation page shows completed-unit counts and per-unit completion status. Signed-out learners can still read the optional foundation content but must sign in to save progress.
+- Progress is advisory only. It does not block enrolment, lessons, course assessments, certification or any other Academy feature. Foundation pathways remain optional.
+- A transaction-only database test verified completion, readback and idempotency; the transaction was rolled back and the live progress table remains empty.
+- No foundation completion certificate is issued. A real authenticated browser test remains pending.
