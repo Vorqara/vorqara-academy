@@ -59,9 +59,9 @@ The Entry Associate seed snapshot now contains 200 draft questions: 60 technical
 ## Consolidated bank inventory — 28 December 2026
 
 - The canonical programme catalogue contains 18 programmes: six products multiplied by Associate, Professional and Expert.
-- Seventeen canonical draft-bank snapshots are now present on the feature branch, each with 200 questions and the 60 technical / 60 architecture / 80 scenario composition (3,400 draft questions total).
-- The 17 files cover all three levels for Beacon, Entry, Flock, Forge and Keybox, plus Spark Associate and Spark Professional.
-- The remaining missing snapshot is Vorqara Spark Expert (VSASCE).
+- Eighteen canonical draft-bank snapshots are now present on the feature branch, each with 200 questions and the 60 technical / 60 architecture / 80 scenario composition (3,600 draft questions total).
+- All 18 files cover all three levels for Beacon, Entry, Flock, Forge, Keybox and Spark.
+- All 18 canonical programme snapshots are now present.
 - The Spark Associate bank was completed in this workstream: 200 total, 60 technical, 60 architecture and 80 scenario questions. The final assembled file has unique IDs and prompts, four distinct options per question, valid A–D keys, explanations of at least 20 characters, and a balanced A50/B50/C50/D50 answer-key distribution.
 - The Beacon Expert snapshot's programme code and filename were corrected to the canonical catalogue code VBSE (vbse-expert-draft-bank-v1.json). The former VBCE code/file was not a valid catalogue programme identifier.
 - Entry Associate, Entry Professional and Flock Expert bank metadata were corrected to reflect that their 200-question snapshots are structurally complete; this does not mean their questions have passed semantic review.
@@ -80,3 +80,13 @@ A new npm run validate:certification:all command checks all 18 canonical program
 - The bank has not been imported into Supabase, owner-approved, independently validated by a qualified SME or published for examination. Structural checks do not establish semantic correctness of every answer key; full-bank content review remains required.
 - The only missing canonical snapshot is Vorqara Spark Expert (VSASCE). The repository-wide validator is expected to fail until that final bank is completed.
 
+
+
+## Final 18-bank structural validation — 28 December 2026
+
+- The Spark Professional (VSASCP) and Spark Expert (VSASCE) snapshots are now complete at 200 questions each, with 60 technical, 60 architecture and 80 scenario questions.
+- Repository-wide validation was run against all 18 canonical seed files on the feature branch. Result: **18 of 18 structurally complete; 3,600 draft questions; zero structural errors**.
+- Checks included programme code/product/level, 200-question count, unique IDs and prompts, four distinct non-empty options, A–D answer keys, explanation minimum length, exact domain composition, level alignment, answer-key distribution and draft/owner-pending/SME-pending governance state.
+- Every question in the two newly completed Spark banks remains a draft. The Spark Professional answer-key distribution is A51/B51/C50/D48; Spark Expert is A51/B51/C51/D47. Both are within the validator's accepted balance range.
+- No new questions were imported into Supabase. No owner approval, independent qualified SME validation or programme publication has been recorded. Structural validation does not replace a full semantic review of every question and answer-key mapping.
+- The repository-wide validator's passing result is an internal structural check performed against the committed feature-branch file contents. The npm script still needs to be run in CI or a local build environment as a separate reproducibility check.
