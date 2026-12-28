@@ -1,4 +1,4 @@
-name: Academy CI
+name: Vorqara Academy CI
 on:
   push:
     branches: [main, academy/expanded-ecosystem-rollout]
