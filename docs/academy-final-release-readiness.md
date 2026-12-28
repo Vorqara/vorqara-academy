@@ -255,3 +255,11 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - Future functions/tables/sequences created by `postgres` in the private schema also default to owner-only access.
 - A transaction-only probe confirmed a newly created private function is executable by its owner but not by anon or authenticated; the probe was rolled back.
 - These default-privilege changes apply to objects created by the Academy migration owner. Supabase-managed objects owned by platform roles remain under Supabase's own privilege lifecycle.
+
+
+## Latest source CI verification — 28 December 2026
+
+- GitHub Actions Academy CI run **#147** for feature-branch head `b7c230ddfe0f1c5a286f83dfae57c8242364500e` completed successfully.
+- Passed steps: dependency installation, repository-wide 18-programme certification catalogue validation, individual validation of every certification draft bank, and Next.js production build.
+- The combined commit status still reports Vercel failure due the account's deployment/build-rate limit. This is a platform quota failure, not a source-build failure.
+- Therefore the latest feature-branch source is CI/build-green, but there is no current preview deployment for this exact commit and no production deployment. Browser smoke tests and responsive QA remain pending until a preview can be created after the Vercel limit resets.
