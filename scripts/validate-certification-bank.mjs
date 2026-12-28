@@ -26,7 +26,7 @@ questions.forEach((q, i) => {
   if (typeof q.id !== "string" || !q.id.trim()) errors.push(`${label}: stable id missing`);
   else if (ids.has(q.id)) errors.push(`${label}: duplicate id ${q.id}`);
   else ids.add(q.id);
-  if (typeof q.prompt !== "string" || q.prompt.trim().length < 15) errors.push(`${label}: prompt missing or too short`);
+  if (typeof q.prompt !== "string" || q.prompt.trim().length < 40) errors.push(`${label}: prompt must be at least 40 characters`);
   const normalised = (q.prompt || "").trim().toLowerCase().replace(/\s+/g, " ");
   if (prompts.has(normalised)) errors.push(`${label}: duplicate prompt`);
   prompts.add(normalised);
