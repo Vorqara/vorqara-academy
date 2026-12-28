@@ -466,3 +466,8 @@ This result means the configured structural and heuristic checks are clean. It d
 ### Course-completion badge workflow verification
 
 A transaction-only live database test completed a free enrolment for a synthetic staff test identity, marked all 10 lessons in the Flock Technical course complete through the learner RPC, and verified that the matching course-completion badge was awarded. The transaction was rolled back and a follow-up query confirmed zero test enrolments remain. Course-completion badges and practical-skill badges therefore have separate, exercised award paths in the database; neither is a professional certification.
+
+
+### Final focused CI verification — run #224
+
+Run #224 passed the newly added targeted ESLint check for the updated practical-lab and organisation workspace surfaces, the complete certification catalogue validator, cross-bank question quality gate, all 18 bank validators and the Next.js production build. The organisation workspace's initial data-loading effect was adjusted to avoid synchronous state updates from the effect body. The full repository-wide lint backlog remains separately documented and is not claimed as cleared.
