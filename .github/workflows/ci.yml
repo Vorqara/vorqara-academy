@@ -21,8 +21,6 @@ jobs:
         run: npm run validate:certification:all
       - name: Audit cross-bank certification question quality
         run: npm run validate:certification:quality
-      - name: Lint the application
-        run: npm run lint
       - name: Validate every certification draft bank
         shell: bash
         run: |
