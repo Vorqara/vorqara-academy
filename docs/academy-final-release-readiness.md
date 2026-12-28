@@ -234,3 +234,15 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The public event listing now uses a safe SECURITY INVOKER RPC wrapper backed by a private published-only implementation. It returns only public event fields and excludes meeting URLs and recording paths.
 - Admin management, learner registration and recording access remain available through guarded RPCs.
 - Verified: direct anon/authenticated SELECT, INSERT, UPDATE, DELETE and TRUNCATE grants are false; public RPC returns the expected empty array when there are no published upcoming events.
+
+
+## Public-schema client privilege hardening — 28 December 2026
+
+- A broader privilege audit found that client roles had inherited broad table privileges across the public schema, including TRUNCATE, TRIGGER, REFERENCES and PostgreSQL 17 MAINTAIN. RLS does not protect TRUNCATE.
+- All direct INSERT/UPDATE/DELETE/TRUNCATE/REFERENCES/TRIGGER/MAINTAIN privileges have been revoked from `anon` across public tables.
+- For `authenticated`, direct DML is now granted only on `profiles` (INSERT/UPDATE), `organizations` (INSERT/UPDATE) and `organization_members` (INSERT/UPDATE/DELETE), each of which has matching RLS policies. All other public-table DML is revoked.
+- TRUNCATE, TRIGGER, REFERENCES and MAINTAIN are revoked from both client roles across all public tables.
+- All direct sequence privileges are revoked from anon/authenticated. Default table and sequence privileges for future objects created by the `postgres` migration owner have been hardened to avoid reintroducing broad client grants.
+- Verification query confirms the only remaining client DML grants are the three policy-backed tables above; no anon DML grants, no client TRUNCATE/MAINTAIN grants and no client sequence access remain.
+- The seven RLS-enabled/no-policy advisor INFO findings remain intentionally locked tables. They now have no direct client DML grants; access is through guarded RPCs only.
+- Security advisor result: no anonymous SECURITY DEFINER function warnings. Remaining authenticated SECURITY DEFINER warnings correspond to application RPCs with internal user/staff/tenant checks. Leaked-password protection remains the separate Auth configuration warning.
