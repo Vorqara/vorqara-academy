@@ -23,6 +23,26 @@ const programmes = [
   ["VSASCP", "vsascp-professional-draft-bank-v1.json", "Vorqara Spark", "professional"],
   ["VSASCE", "vsasce-expert-draft-bank-v1.json", "Vorqara Spark", "expert"]
 ];
+const programmeIds = {
+  VBSA: "e42d333a-ac51-47e5-bc64-69ea8cd9d695",
+  VBSP: "d5671020-ecca-4578-a16a-e539d8f70f1c",
+  VBSE: "a6f3ef69-6468-4bae-8097-4e08e8b40f9c",
+  VEICA: "65f46508-6de6-41f3-a9e6-387c6791dc94",
+  VEICP: "dbc6594f-1931-4153-b060-f617c2edb80f",
+  VEICE: "476a684c-0f62-4c91-a7da-b679a5c37610",
+  VFCA: "4e3b971f-bc6b-4594-822e-2b6eb1e1bd26",
+  VFCP: "e0a6a203-6a92-4d45-8444-097d16eeecf9",
+  VFCE: "da9411fd-adb4-4205-980b-39dfc16577c8",
+  VFACA: "5c8ee127-d01a-4a06-9081-281a9fda8b25",
+  VFACP: "0daf5248-9573-4854-ac8d-22dbee472fa4",
+  VFACE: "ed595e4a-6bb5-4e68-b8fe-a685a19ae4d3",
+  VKPCA: "cc87f19f-a5a7-4919-a802-5403413ba99f",
+  VKPCP: "606fb0c2-1339-4d15-beb3-12aa7f3d7e7b",
+  VKPCE: "888131db-8b9f-4f9c-9182-6c8a21294340",
+  VSASCA: "94e6b6f8-32cf-40dd-be8c-cd7c3ccaf36d",
+  VSASCP: "1c2307ee-fba3-4d08-be41-3d73c59014c3",
+  VSASCE: "871c8741-ff6e-4d2d-a5b6-bc428be535b5"
+};
 const report = [];
 for (const [code, filename, product, level] of programmes) {
   const file = path.join(root, filename);
@@ -39,6 +59,7 @@ for (const [code, filename, product, level] of programmes) {
   }
   const questions = bank.questions;
   if (bank.programme?.code !== code) errors.push(`programme code must be ${code}`);
+  if (bank.programme?.id !== programmeIds[code]) errors.push(`programme id must match Supabase catalogue for ${code}`);
   if (bank.programme?.product !== product) errors.push(`product must be ${product}`);
   if (bank.programme?.level !== level) errors.push(`level must be ${level}`);
   if (!Array.isArray(questions)) {
