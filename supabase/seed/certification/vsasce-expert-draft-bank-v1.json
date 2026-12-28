@@ -6,7 +6,7 @@
     "product": "Vorqara Spark",
     "level": "expert"
   },
-  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "status": "draft_bank_imported_internal_first_pass_technical_review_complete_owner_and_sme_pending",
   "blueprint": {
     "required_total": 200,
     "required_domains": {
@@ -31,7 +31,7 @@
       "D": 47
     }
   },
-  "review_statement": "200-question draft bank structurally assembled to the approved 60/60/80 blueprint. Full technical and semantic review, owner approval and independent qualified SME validation remain pending. Not imported, approved or available for live examination.",
+  "review_statement": "200-question draft bank imported into the Academy review workspace and internally first-pass technically reviewed against the approved Vorqara Spark scope. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending. The programme remains unpublished and unavailable for live examination.",
   "questions": [
     {
       "id": "vsasce-exp-tech-001",
@@ -47,12 +47,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-002",
@@ -68,12 +68,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-003",
@@ -89,12 +89,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-004",
@@ -110,12 +110,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-005",
@@ -131,12 +131,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-006",
@@ -152,12 +152,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-007",
@@ -173,12 +173,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-008",
@@ -194,12 +194,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-009",
@@ -215,12 +215,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-010",
@@ -236,16 +236,16 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-011",
-      "prompt": "A Spark platform supports plug-in connectors from third parties. What is the strongest supply-chain boundary?",
+      "prompt": "A future Spark architecture proposal includes third-party plug-in connectors. What is the strongest supply-chain boundary?",
       "options": [
         "Allow connector packages to run with application privileges",
         "Trust package names from a marketplace",
@@ -257,12 +257,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-012",
@@ -278,12 +278,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-013",
@@ -299,12 +299,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-014",
@@ -320,12 +320,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-015",
@@ -341,12 +341,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-016",
@@ -362,12 +362,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-017",
@@ -383,12 +383,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-018",
@@ -404,12 +404,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-019",
@@ -425,12 +425,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-020",
@@ -446,12 +446,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-021",
@@ -467,12 +467,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-022",
@@ -488,12 +488,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-023",
@@ -509,12 +509,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-024",
@@ -530,12 +530,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-025",
@@ -551,12 +551,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-026",
@@ -572,12 +572,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-027",
@@ -593,12 +593,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-028",
@@ -614,12 +614,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-029",
@@ -635,12 +635,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-030",
@@ -656,12 +656,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-031",
@@ -677,12 +677,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-032",
@@ -698,12 +698,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-033",
@@ -719,12 +719,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-034",
@@ -740,12 +740,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-035",
@@ -761,12 +761,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-036",
@@ -782,12 +782,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-037",
@@ -803,12 +803,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-038",
@@ -824,12 +824,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-039",
@@ -845,12 +845,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-040",
@@ -866,12 +866,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-041",
@@ -887,12 +887,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-042",
@@ -908,12 +908,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-043",
@@ -929,12 +929,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-044",
@@ -950,12 +950,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-045",
@@ -971,12 +971,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-046",
@@ -992,12 +992,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-047",
@@ -1013,12 +1013,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-048",
@@ -1034,12 +1034,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-049",
@@ -1055,12 +1055,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-050",
@@ -1076,12 +1076,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-051",
@@ -1097,12 +1097,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-052",
@@ -1118,12 +1118,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-053",
@@ -1139,12 +1139,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-054",
@@ -1160,12 +1160,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-055",
@@ -1181,12 +1181,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-056",
@@ -1202,12 +1202,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-057",
@@ -1223,12 +1223,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-058",
@@ -1244,12 +1244,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-059",
@@ -1265,12 +1265,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-tech-060",
@@ -1286,12 +1286,12 @@
       "domain": "technical",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-001",
@@ -1307,12 +1307,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-002",
@@ -1328,12 +1328,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-003",
@@ -1349,12 +1349,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-004",
@@ -1370,12 +1370,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-005",
@@ -1391,12 +1391,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-006",
@@ -1412,12 +1412,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-007",
@@ -1433,12 +1433,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-008",
@@ -1454,12 +1454,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-009",
@@ -1475,12 +1475,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-010",
@@ -1496,12 +1496,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-011",
@@ -1517,12 +1517,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-012",
@@ -1538,12 +1538,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-013",
@@ -1559,12 +1559,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-014",
@@ -1580,12 +1580,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-015",
@@ -1601,12 +1601,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-016",
@@ -1622,12 +1622,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-017",
@@ -1643,12 +1643,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-018",
@@ -1664,12 +1664,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-019",
@@ -1685,12 +1685,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-020",
@@ -1706,12 +1706,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-021",
@@ -1727,12 +1727,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-022",
@@ -1748,12 +1748,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-023",
@@ -1769,12 +1769,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-024",
@@ -1790,12 +1790,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-025",
@@ -1811,12 +1811,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-026",
@@ -1832,12 +1832,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-027",
@@ -1853,12 +1853,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-028",
@@ -1874,12 +1874,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-029",
@@ -1895,12 +1895,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-030",
@@ -1916,12 +1916,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-031",
@@ -1937,12 +1937,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-032",
@@ -1958,12 +1958,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-033",
@@ -1979,12 +1979,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-034",
@@ -2000,12 +2000,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-035",
@@ -2021,12 +2021,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-036",
@@ -2042,12 +2042,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-037",
@@ -2063,12 +2063,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-038",
@@ -2084,12 +2084,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-039",
@@ -2105,12 +2105,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-040",
@@ -2126,12 +2126,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-041",
@@ -2147,12 +2147,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-042",
@@ -2168,12 +2168,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-043",
@@ -2189,12 +2189,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-044",
@@ -2210,12 +2210,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-045",
@@ -2231,12 +2231,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-046",
@@ -2252,12 +2252,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-047",
@@ -2273,12 +2273,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-048",
@@ -2294,12 +2294,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-049",
@@ -2315,12 +2315,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-050",
@@ -2336,12 +2336,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-051",
@@ -2357,12 +2357,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-052",
@@ -2378,12 +2378,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-053",
@@ -2399,12 +2399,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-054",
@@ -2420,12 +2420,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-055",
@@ -2441,12 +2441,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-056",
@@ -2462,12 +2462,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-057",
@@ -2483,12 +2483,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-058",
@@ -2504,12 +2504,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-059",
@@ -2525,12 +2525,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-arch-060",
@@ -2546,12 +2546,12 @@
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-001",
@@ -2567,12 +2567,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-002",
@@ -2588,12 +2588,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-003",
@@ -2609,12 +2609,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-004",
@@ -2630,12 +2630,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-005",
@@ -2651,12 +2651,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-006",
@@ -2672,12 +2672,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-007",
@@ -2693,12 +2693,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-008",
@@ -2714,12 +2714,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-009",
@@ -2735,12 +2735,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-010",
@@ -2756,12 +2756,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-011",
@@ -2777,12 +2777,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-012",
@@ -2798,12 +2798,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-013",
@@ -2819,12 +2819,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-014",
@@ -2840,12 +2840,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-015",
@@ -2861,12 +2861,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-016",
@@ -2882,12 +2882,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-017",
@@ -2903,12 +2903,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-018",
@@ -2924,12 +2924,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-019",
@@ -2945,12 +2945,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-020",
@@ -2966,12 +2966,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-021",
@@ -2987,12 +2987,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-022",
@@ -3008,12 +3008,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-023",
@@ -3029,12 +3029,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-024",
@@ -3050,12 +3050,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-025",
@@ -3071,12 +3071,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-026",
@@ -3092,12 +3092,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-027",
@@ -3113,12 +3113,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-028",
@@ -3134,12 +3134,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-029",
@@ -3155,12 +3155,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-030",
@@ -3176,12 +3176,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-031",
@@ -3197,12 +3197,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-032",
@@ -3218,12 +3218,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-033",
@@ -3239,12 +3239,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-034",
@@ -3260,12 +3260,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-035",
@@ -3281,12 +3281,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-036",
@@ -3302,12 +3302,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-037",
@@ -3323,12 +3323,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-038",
@@ -3344,12 +3344,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-039",
@@ -3365,12 +3365,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-040",
@@ -3386,12 +3386,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-041",
@@ -3407,12 +3407,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-042",
@@ -3428,12 +3428,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-043",
@@ -3449,12 +3449,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-044",
@@ -3470,12 +3470,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-045",
@@ -3491,12 +3491,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-046",
@@ -3512,12 +3512,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-047",
@@ -3533,12 +3533,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-048",
@@ -3554,12 +3554,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-049",
@@ -3575,12 +3575,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-050",
@@ -3596,12 +3596,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-051",
@@ -3617,12 +3617,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-052",
@@ -3638,12 +3638,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-053",
@@ -3659,12 +3659,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-054",
@@ -3680,12 +3680,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-055",
@@ -3701,12 +3701,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-056",
@@ -3722,12 +3722,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-057",
@@ -3743,12 +3743,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-058",
@@ -3764,12 +3764,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-059",
@@ -3785,12 +3785,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-060",
@@ -3806,12 +3806,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-061",
@@ -3827,12 +3827,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-062",
@@ -3848,12 +3848,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-063",
@@ -3869,12 +3869,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-064",
@@ -3890,12 +3890,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-065",
@@ -3911,12 +3911,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-066",
@@ -3932,12 +3932,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-067",
@@ -3953,12 +3953,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-068",
@@ -3974,12 +3974,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-069",
@@ -3995,12 +3995,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-070",
@@ -4016,12 +4016,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-071",
@@ -4037,12 +4037,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-072",
@@ -4058,12 +4058,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-073",
@@ -4079,12 +4079,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-074",
@@ -4100,12 +4100,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-075",
@@ -4121,12 +4121,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-076",
@@ -4142,12 +4142,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-077",
@@ -4163,12 +4163,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-078",
@@ -4184,12 +4184,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-079",
@@ -4205,12 +4205,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     },
     {
       "id": "vsasce-exp-scn-080",
@@ -4226,12 +4226,12 @@
       "domain": "scenario",
       "difficulty": "expert",
       "review_status": "draft",
-      "technical_review_status": "pending",
+      "technical_review_status": "passed",
       "owner_approval_status": "pending",
       "sme_validation_status": "pending",
       "sme_reviewer_name": null,
       "sme_review_reference": null,
-      "review_notes": "Internally authored draft. Full technical and semantic review, product-owner approval and independent qualified SME validation remain pending."
+      "review_notes": "Internally authored expert-level draft against the approved Vorqara Spark feature baseline. AI-assisted internal first-pass technical review completed on 28 December 2026. Full semantic answer-key audit, founder/owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
