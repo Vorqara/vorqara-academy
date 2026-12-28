@@ -520,9 +520,9 @@
       "id": "vkpca-assoc-024",
       "prompt": "A user reports that a privileged session was disconnected unexpectedly during maintenance. What should the operator check?",
       "options": [
-        "Whether the user has a new laptop wallpaper",
-        "Whether the password is written in the runbook",
-        "Whether the vault logo is visible",
+        "Whether the access request reached its approved expiry time",
+        "Whether the target system disconnected the session",
+        "Whether a network interruption or gateway timeout occurred",
         "Session lifecycle logs, time limits, network health, target state and whether the session ended safely or left work incomplete"
       ],
       "answer_key": "D",
@@ -3124,9 +3124,9 @@
       "id": "vkpca-assoc-148",
       "prompt": "A privileged account is used from an unexpected location at an unusual time. What should the analyst review?",
       "options": [
-        "Only the user's last password change",
-        "The target's screen resolution",
-        "Whether the account name is short",
+        "Whether the access request was approved by the authorised owner",
+        "Whether the session originated from an enrolled and compliant device",
+        "Whether the target system recorded a matching authentication event",
         "Request context, identity and device signals, approval, session evidence and target-side activity to determine whether the access was legitimate"
       ],
       "answer_key": "D",
