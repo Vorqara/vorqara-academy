@@ -2,8 +2,7 @@ import { NextRequest,NextResponse } from "next/server";
 import { supabaseFetch } from "@/lib/supabase-server";
 const URL=process.env.NEXT_PUBLIC_SUPABASE_URL!,KEY=process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!;
 export async function GET(){
- const q="academy_live_events?select=id,slug,title,description,event_type,is_free,price_minor,currency,starts_at,ends_at,capacity,status&status=eq.published&ends_at=gt."+encodeURIComponent(new Date().toISOString())+"&order=starts_at.asc";
- const r=await fetch(URL+"/rest/v1/"+q,{headers:{apikey:KEY},cache:"no-store"});
+ const r=await fetch(URL+"/rest/v1/rpc/academy_public_live_events",{method:"POST",headers:{apikey:KEY,"Content-Type":"application/json"},body:"{}",cache:"no-store"});
  if(!r.ok)return NextResponse.json({error:"Unable to load Academy Live events."},{status:502});
  return NextResponse.json({events:await r.json()});
 }
