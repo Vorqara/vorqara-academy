@@ -25,11 +25,10 @@
     "architecture": 60,
     "scenario": 0,
     "answer_key_distribution": {
-      "A": 30,
+      "A": 31,
       "B": 31,
       "C": 31,
-      "D": 27,
-      "All database rows": null
+      "D": 27
     }
   },
   "review_statement": "120-question Expert draft in progress: 60 technical and 60 architecture questions. Remaining 80 scenario questions are outstanding. Not imported, approved or available for live examination.",
@@ -2390,13 +2389,13 @@
       "id": "vsasce-exp-arch-053",
       "prompt": "A customer requires strict separation of customer support diagnostics from investigation content. What should be collected centrally?",
       "options": [
+        "Minimised health and operational metadata with explicit exclusions for customer content and audited exceptions",
         "Full prompts and evidence by default",
         "Raw source files",
-        "Screenshots of analyst consoles",
-        "Minimised health and operational metadata with explicit exclusions for customer content and audited exceptions"
+        "All database rows"
       ],
-      "answer_key": "All database rows",
-      "explanation": "D",
+      "answer_key": "A",
+      "explanation": "Support observability should collect only necessary operational metadata; investigation content requires explicit authorization and minimisation.",
       "domain": "architecture",
       "difficulty": "expert",
       "review_status": "draft",
