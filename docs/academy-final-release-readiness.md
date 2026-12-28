@@ -215,3 +215,11 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - Admin event listing exposes only whether a recording exists; storage paths remain private. Public event listings do not disclose meeting URLs or recording object paths.
 - Database function privileges and storage policy definitions were verified. No anonymous execute permission is granted to the recording functions or private helper.
 - The manual recording workflow has not yet been exercised with a real upload and authenticated attendee playback. Live meeting provider integration and automatic recording ingestion remain outstanding.
+
+
+## Security hardening update — 28 December 2026
+
+- The public professional certification catalogue now uses a SECURITY INVOKER wrapper. Its implementation is in the non-exposed `private` schema, preserving the published-only catalogue behavior while removing the anonymous SECURITY DEFINER API warning.
+- The event recording attendee Storage policy now calls a private SECURITY DEFINER authorization helper rather than querying RLS-protected event and registration tables directly. The helper checks the authenticated user, exact event ID and object path, completed event status and attended registration.
+- Verified: public catalogue wrapper is SECURITY INVOKER; private implementation is SECURITY DEFINER; anonymous and authenticated execution are granted only as required for the public wrapper/private implementation. Anonymous execution is revoked from recording helper and recording RPCs.
+- Security advisor no longer reports the public anonymous SECURITY DEFINER catalogue warning. Remaining authenticated SECURITY DEFINER warnings are expected for guarded application RPCs that perform their own staff, role, tenant or user checks. Leaked-password protection remains a Supabase Auth configuration warning and is not yet enabled.
