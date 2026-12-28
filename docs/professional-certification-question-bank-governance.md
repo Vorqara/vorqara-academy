@@ -90,3 +90,10 @@ A new npm run validate:certification:all command checks all 18 canonical program
 - Every question in the two newly completed Spark banks remains a draft. The Spark Professional answer-key distribution is A51/B51/C50/D48; Spark Expert is A51/B51/C51/D47. Both are within the validator's accepted balance range.
 - No new questions were imported into Supabase. No owner approval, independent qualified SME validation or programme publication has been recorded. Structural validation does not replace a full semantic review of every question and answer-key mapping.
 - The repository-wide validator's passing result is an internal structural check performed against the committed feature-branch file contents. The npm script still needs to be run in CI or a local build environment as a separate reproducibility check.
+
+
+### Technical-review metadata clarification — 28 December 2026
+
+- Sixteen previously authored bank snapshots carry `technical_review_status=passed` as an internal first-pass status. This is not product-owner approval, independent SME validation or a substitute for the full semantic answer-key audit.
+- The newly completed Spark Professional (VSASCP) and Spark Expert (VSASCE) snapshots deliberately retain `technical_review_status=pending`. Their structural validation passed, but their full technical/content review has not yet been completed.
+- Across all 3,600 questions, owner approval and independent qualified SME validation remain pending. No bank is publishable.
