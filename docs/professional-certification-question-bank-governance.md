@@ -59,9 +59,9 @@ The Entry Associate seed snapshot now contains 200 draft questions: 60 technical
 ## Consolidated bank inventory — 28 December 2026
 
 - The canonical programme catalogue contains 18 programmes: six products multiplied by Associate, Professional and Expert.
-- Sixteen canonical draft-bank snapshots are now present on the feature branch, each with 200 questions and the 60 technical / 60 architecture / 80 scenario composition (3,200 draft questions total).
-- The 16 files cover all three levels for Beacon, Entry, Flock, Forge and Keybox, plus Spark Associate.
-- The remaining two missing snapshots are Vorqara Spark Professional (VSASCP) and Vorqara Spark Expert (VSASCE).
+- Seventeen canonical draft-bank snapshots are now present on the feature branch, each with 200 questions and the 60 technical / 60 architecture / 80 scenario composition (3,400 draft questions total).
+- The 17 files cover all three levels for Beacon, Entry, Flock, Forge and Keybox, plus Spark Associate and Spark Professional.
+- The remaining missing snapshot is Vorqara Spark Expert (VSASCE).
 - The Spark Associate bank was completed in this workstream: 200 total, 60 technical, 60 architecture and 80 scenario questions. The final assembled file has unique IDs and prompts, four distinct options per question, valid A–D keys, explanations of at least 20 characters, and a balanced A50/B50/C50/D50 answer-key distribution.
 - The Beacon Expert snapshot's programme code and filename were corrected to the canonical catalogue code VBSE (vbse-expert-draft-bank-v1.json). The former VBCE code/file was not a valid catalogue programme identifier.
 - Entry Associate, Entry Professional and Flock Expert bank metadata were corrected to reflect that their 200-question snapshots are structurally complete; this does not mean their questions have passed semantic review.
@@ -73,9 +73,10 @@ The Entry Associate seed snapshot now contains 200 draft questions: 60 technical
 A new npm run validate:certification:all command checks all 18 canonical programme filenames, programme codes, products, levels, question counts, domain composition, duplicate IDs/prompts, options, answer keys, explanations and draft governance state. It is intentionally expected to fail while either Spark Professional or Spark Expert bank is missing. The validator is a structural gate only; it does not perform semantic answer-key verification or independent SME review.
 
 
-## Spark Professional authoring progress — 28 December 2026
+## Spark Professional draft bank — 28 December 2026
 
-- The Spark Professional (VSASCP) bank has been started at `supabase/seed/certification/vsascp-professional-draft-bank-v1.json`.
-- Current count: 90 draft questions — 30 technical, 30 architecture and 30 scenario. The remaining target is 30 technical, 30 architecture and 50 scenario questions.
-- The current 90-question snapshot has unique IDs and prompts, four distinct options per question, valid answer-key labels and explanations meeting the minimum length. All items remain draft, owner-pending and SME-pending.
-- This is an incomplete working bank and must not be imported for examination or represented as a completed programme. The repository-wide validator is expected to fail until the 200-question blueprint is met for all 18 programmes.
+- The Spark Professional (VSASCP) snapshot at `supabase/seed/certification/vsascp-professional-draft-bank-v1.json` now contains 200 draft questions: 60 technical, 60 architecture and 80 scenario.
+- Structural validation of the assembled snapshot passed: 200 unique IDs, 200 unique prompts, four distinct options per question, valid A–D answer keys, explanations meeting the minimum length, Professional difficulty and draft/owner-pending/SME-pending governance state. Answer-key positions are A51/B51/C50/D48.
+- The bank has not been imported into Supabase, owner-approved, independently validated by a qualified SME or published for examination. Structural checks do not establish semantic correctness of every answer key; full-bank content review remains required.
+- The only missing canonical snapshot is Vorqara Spark Expert (VSASCE). The repository-wide validator is expected to fail until that final bank is completed.
+
