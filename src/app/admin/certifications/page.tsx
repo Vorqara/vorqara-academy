@@ -32,6 +32,7 @@ export default function CertificationReviewPage(){
  const [editDifficulty,setEditDifficulty]=useState("associate");
  const [editing,setEditing]=useState(false);
  const [importJson,setImportJson]=useState("");
+ const [importFileName,setImportFileName]=useState("");
  const selectedProgramme=programmes.find(p=>p.id===selected)||null;
  const loadProgrammes=useCallback(async()=>{
   const r=await fetch("/api/admin/certifications");if(r.status===401){router.replace("/login");return}
@@ -63,6 +64,22 @@ export default function CertificationReviewPage(){
   if(!question)return;setBusy(true);setError("");setNotice("");
   try{const r=await fetch("/api/admin/certifications",{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify({question_id:question.id,prompt:editPrompt,options:editOptions,answer_key:editAnswer,explanation:editExplanation,domain:editDomain,difficulty:editDifficulty})});const d=await r.json();if(!r.ok)throw Error(d.error);setNotice("Question updated. All prior review approvals were reset; it must go through the review process again.");setEditing(false);await refresh()}
   catch(e){setError(e instanceof Error?e.message:"Unable to update question.")}finally{setBusy(false)}
+ }
+ async function loadImportFile(event:React.ChangeEvent<HTMLInputElement>){
+  const file=event.target.files?.[0];if(!file)return;
+  setError("");setNotice("");
+  try{
+   if(file.size>2*1024*1024)throw Error("Certification bank JSON must be 2 MB or smaller.");
+   const text=await file.text();const parsed=JSON.parse(text);const batch=Array.isArray(parsed)?parsed:parsed?.questions;
+   if(!Array.isArray(batch)||batch.length<1||batch.length>200)throw Error("The selected file must contain between 1 and 200 questions.");
+   if(!Array.isArray(parsed)&&parsed?.programme){
+    if(parsed.programme.code!==selectedProgramme?.credential_code)throw Error("This file is for "+parsed.programme.code+"; select the matching programme before importing.");
+    if(parsed.programme.level!==selectedProgramme?.level)throw Error("The bank difficulty does not match the selected programme.");
+    if(parsed.programme.product!==selectedProgramme?.product)throw Error("The bank product does not match the selected programme.");
+   }
+   setImportJson(text);setImportFileName(file.name);setNotice("Loaded "+file.name+" ("+batch.length+" questions). Review the selected programme and batch before importing.");
+  }catch(e){setImportJson("");setImportFileName("");setError(e instanceof Error?e.message:"Unable to read certification bank JSON.");}
+  finally{event.target.value="";}
  }
  async function importQuestions(){
   if(!selected)return;setBusy(true);setError("");setNotice("");
@@ -111,7 +128,7 @@ export default function CertificationReviewPage(){
      <div className="cert-review-stats">{stats.map(([label,value])=><article key={String(label)}><b>{value}</b><small>{label}</small></article>)}</div>
      <div className="cert-review-bank-gate"><b>Publication standard</b><span>200+ fully approved questions · 30% technical · 30% architecture · 40% scenario · 100 per sitting · 80 minutes · 80% pass · 2-year credential.</span></div>
      <div className="cert-owner-bulk"><div><b>Owner approval</b><p>{questions.filter(q=>q.technical_review_status==="passed"&&q.owner_approval_status==="pending").length} technically reviewed questions are awaiting your decision. Bulk approval does not bypass independent SME validation.</p></div><button className="button" disabled={busy||!questions.some(q=>q.technical_review_status==="passed"&&q.owner_approval_status==="pending")} onClick={()=>bulkOwnerDecision("approved")}>Owner approve all technically reviewed questions</button></div>
-     <details className="cert-import-panel"><summary>Import a reviewed draft batch (JSON)</summary><p>Use this for generated question batches. Imports are limited to 200 per request, validated for unique prompts, four distinct options, a valid answer key, explanation, domain and difficulty. All imported questions start as drafts with technical, owner and SME review pending.</p><textarea rows={8} value={importJson} onChange={e=>setImportJson(e.target.value)} placeholder={'[{"prompt":"...","options":["A","B","C","D"],"answer_key":"A","explanation":"...","domain":"technical","difficulty":"associate"}]'}/><button className="button" disabled={busy||!importJson.trim()} onClick={importQuestions}>Validate and import draft questions</button></details>
+     <details className="cert-import-panel"><summary>Import a reviewed draft batch (JSON)</summary><p>Use this for generated question batches. Imports are limited to 200 per request, validated for unique prompts, four distinct options, a valid answer key, explanation, domain and difficulty. All imported questions start as drafts with technical, owner and SME review pending.</p><label>Choose a certification bank JSON file<input type="file" accept=".json,application/json" onChange={loadImportFile}/></label>{importFileName&&<p className="admin-hint">Loaded: {importFileName}</p>}<textarea rows={8} value={importJson} onChange={e=>{setImportJson(e.target.value);setImportFileName("");}} placeholder={'[{"prompt":"...","options":["A","B","C","D"],"answer_key":"A","explanation":"...","domain":"technical","difficulty":"associate"}]'}/><button className="button" disabled={busy||!importJson.trim()} onClick={importQuestions}>Validate and import draft questions</button></details>
      <div className="cert-review-tools"><input value={search} onChange={e=>setSearch(e.target.value)} placeholder="Search question text"/><select value={filter} onChange={e=>setFilter(e.target.value)}><option value="all">All questions</option><option value="draft">Draft</option><option value="approved">Fully approved</option><option value="rejected">Rejected</option><option value="passed">Technical review passed</option><option value="needs_revision">Needs revision</option><option value="pending">Pending review</option></select></div>
      <div className="cert-question-workspace">
       <div className="cert-question-list"><div className="cert-question-list-title">Question bank <span>{visible.length} shown / {questions.length}</span></div>
