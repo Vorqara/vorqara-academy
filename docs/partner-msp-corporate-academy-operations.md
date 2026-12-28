@@ -29,3 +29,12 @@ This implementation assigns only courses already marked free in the Academy cata
 ## Vorqara One product subscription integration status
 
 Partner/MSP product-subscription-based free training is not yet enforced. The current Academy organisation assignment workflow supports published free course assignment but does not validate active product subscription status. The proposed server-to-server entitlement contract, required fields, webhook security, enforcement points and open policy decisions are documented in `docs/vorqara-one-academy-entitlement-integration-contract.md`. Integration remains blocked until the authoritative Vorqara One API and service identity are available.
+
+
+## Fail-closed subscription boundary — 28 December 2026
+
+A database guard now rejects organisation-managed course assignment for partner and MSP organisations until a verified active Vorqara One product-training entitlement can be checked. This is deliberate fail-closed behaviour: Academy must not grant subscription-funded partner/MSP training based only on an organisation profile or a client-supplied product selection.
+
+The Academy entitlement mirror table is present with RLS and restricted direct access, but no authoritative Vorqara One event/API integration or service credential is connected and no entitlement records have been provisioned. Individual free training remains unaffected. Corporate organisation learning assignments remain available for published free courses subject to the existing organisation role and membership checks.
+
+The source migration for this live guard is committed at supabase/migrations/20261228012306_academy_partner_msp_entitlement_fail_closed_v1.sql. This guard closes the unsafe grant path; it does not complete the subscription integration.
