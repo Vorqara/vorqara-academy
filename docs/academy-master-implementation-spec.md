@@ -415,3 +415,11 @@ Manual event recording upload and attendee-only playback foundations are now imp
 ### CI status — 28 December 2026
 
 The current feature-branch head passed GitHub Actions Academy CI run #147, including the all-18-bank catalogue validator, individual certification-bank validators and the Next.js production build. Vercel deployment remains blocked by the account's build-rate limit, so the latest commit has not been preview-deployed or production-deployed and browser QA is still pending.
+
+
+## Final CI verification — 28 December 2026
+
+- GitHub Actions Academy CI run **#151** for feature-branch commit `3ba94f2f6e8189a7618b7b380ab31714d78bf308` completed successfully.
+- The run passed dependency installation, full 18-programme catalogue validation, every individual bank validator and the Next.js production build.
+- No source changes have been made after this commit at the time of this record.
+- Vercel still reports a deployment-rate-limit failure for the feature branch. The latest source is CI-green but has not been preview-deployed or production-deployed.
