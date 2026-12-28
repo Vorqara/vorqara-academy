@@ -104,3 +104,75 @@ A new npm run validate:certification:all command checks all 18 canonical program
 - The live Supabase certification catalogue was queried for all 18 programme UUIDs, product names, codes and levels.
 - All 18 seed snapshots now match the authoritative programme UUID, credential code, product and level exactly. Three stale/missing programme UUIDs were corrected in the Beacon Professional, Beacon Expert and Flock Expert snapshots.
 - The repository-wide validator now checks the programme UUID against the canonical 18-programme mapping, and the admin JSON import flow checks the file UUID against the selected live catalogue record before importing.
+
+
+## Independent SME qualification and evidence standard — 28 December 2026
+
+This section supersedes earlier point-in-time bank inventory statements above where they conflict with the consolidated 18-bank inventory and current live database snapshot.
+
+### Reviewer eligibility
+
+An independent SME reviewer must demonstrate relevant competence for the product domain and certification level being reviewed. Evidence may include a combination of:
+
+- Recent hands-on engineering, architecture, implementation, consulting, incident-response or operational responsibility in the relevant security domain.
+- Relevant professional certifications, formal education or recognised specialist training.
+- Verifiable professional history, publications, conference material, technical work or other evidence that supports the reviewer's claimed expertise.
+- Familiarity with the technical standards, protocols, architectures and operational practices covered by the bank.
+
+A specific commercial certification is not mandatory if equivalent practical expertise is demonstrated. A reviewer must not be assigned outside their demonstrated subject-matter competence. Expert-level architecture banks should be reviewed by people with appropriate enterprise architecture and design experience, not solely entry-level operational experience.
+
+### Independence and conflict-of-interest controls
+
+Before review begins, each reviewer must:
+- Declare current and recent employment, consulting, financial, commercial or personal relationships that could affect impartiality.
+- Disclose whether they authored, edited or previously approved any of the questions under review.
+- Confirm confidentiality and secure handling of unreleased examination content.
+- Agree not to share, reproduce, retain or use candidate-facing exam content outside the authorised review.
+- Recuse themselves from any item or programme where a material conflict cannot be managed.
+
+A reviewer must not independently validate their own authored question. If a reviewer helped author a bank, another qualified reviewer must validate those items.
+
+### Required review scope
+
+SME validation is an item-level review, not a superficial sample check. For every question proposed for publication, the reviewer should assess:
+
+1. Technical correctness of the keyed answer.
+2. Whether the keyed answer is the single best defensible answer under the stated facts.
+3. Whether any distractor could also reasonably be correct.
+4. Whether the explanation accurately supports the answer and explains relevant trade-offs.
+5. Product-scope fidelity and whether the question assumes an unreleased capability.
+6. Appropriate Associate, Professional or Expert difficulty.
+7. Realism and sufficiency of scenario facts.
+8. Security, safety, legal and operational implications.
+9. Duplication or excessive overlap with other items.
+10. Alignment with the approved programme blueprint and competency objective.
+
+The reviewer must record one of: approved, rejected, or revision required. Rejected or revised questions must be corrected and re-reviewed before approval. An approved question must have a recorded reviewer identity and evidence reference.
+
+### Reviewer record and evidence
+
+For each reviewer, retain:
+- Full name and professional contact details.
+- Relevant qualifications and experience summary.
+- Evidence supporting the assigned product/domain/level scope.
+- Conflict-of-interest declaration and confidentiality acknowledgement.
+- Products, levels and item ranges reviewed.
+- Review date and review method.
+- Per-question decision or a traceable item-level report.
+- Review notes, required corrections and re-review outcomes.
+- Final signed report or controlled evidence reference.
+
+The Academy's existing SME reviewer name, SME review reference and review-status fields are intended to link the item record to this evidence. The reviewer identity and evidence reference must not be invented or populated by an automated assistant.
+
+### Practical reviewer coverage model
+
+Vorqara does not need 18 separate reviewers. A smaller panel may cover multiple programmes where each person's documented expertise supports the assignment. Coverage must span all six product domains and all three certification levels. Reviewers may divide banks by product, domain or question range, but the item-level record must identify who reviewed each question.
+
+### Current status — 28 December 2026
+
+- The feature branch contains 18 complete draft banks of 200 questions each (3,600 total), structurally validated by CI.
+- Sixteen banks carry internal first-pass technical-review metadata of 'passed'; Spark Professional and Spark Expert remain technical-review pending.
+- The internal metadata is not a completed independent semantic answer-key audit.
+- All 3,600 questions remain owner-pending and independent-SME-pending.
+- Live Supabase contains 151 imported draft questions across the certification question table; zero programmes are published and zero questions are approved for live examination.
+- No independent reviewer has been appointed or recorded. No SME approval is claimed.
