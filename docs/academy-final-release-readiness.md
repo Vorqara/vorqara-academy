@@ -154,3 +154,10 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - All 18 programmes remain unpublished. Flock Associate has 51 draft questions; no questions have review approvals. The other 17 banks are empty.
 - Database migrations applied to the Academy Supabase project. New admin RPCs deny anonymous execution and check the Academy staff administrator role internally.
 - Source build for these newest commits is awaiting CI; Vercel remains blocked by its deployment request limit. No production deployment was made.
+
+## Update — 28 December 2026 (practical review workflow verification)
+
+- The learner reflection submission flow is complemented by an administrator review interface at `/admin/reviews`.
+- The interface supports review outcomes (reviewed, passed, needs revision), an optional 0–100 score and required written feedback. The API validates the request and checks the signed-in Academy staff administrator role.
+- The live review RPCs are SECURITY DEFINER with an empty search path; anonymous EXECUTE is false and authenticated EXECUTE is true. The review function independently checks `private.academy_staff` for the admin role, validates status, score and feedback, and records reviewer identity/time.
+- Live data check: six practical labs exist and all six are published; there are currently zero learner submissions and zero instructor records. Therefore, the workflow is implemented and its database permissions/function guard were inspected, but a real instructor/learner end-to-end review has not yet been exercised.
