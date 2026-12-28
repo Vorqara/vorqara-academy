@@ -17,6 +17,8 @@ jobs:
         with:
           node-version: 24
       - run: npm install --no-audit --no-fund
+      - name: Lint updated practical lab and organisation surfaces
+        run: npx eslint src/app/labs/page.tsx src/app/organization/page.tsx src/app/api/academy/labs/route.ts
       - name: Validate the complete 18-programme certification catalogue
         run: npm run validate:certification:all
       - name: Audit cross-bank certification question quality
