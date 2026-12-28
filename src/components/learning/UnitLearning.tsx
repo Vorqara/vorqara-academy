@@ -2,8 +2,9 @@
 import { useState } from "react";
 
 type Option = { key: string; text: string };
-type Question = { id: string; prompt: string; options: Option[]; difficulty: string };
-type Unit = { id: string; title: string; unit_order: number; learning_objectives: string[]; content_md: string; estimated_minutes: number; academy_unit_questions?: Question[] };
+type Question = { id: string; question_order: number; prompt: string; options: Option[]; difficulty: string };
+type UnitSource = { title: string; publisher: string; url: string; published_date?: string };
+type Unit = { id: string; title: string; unit_order: number; learning_objectives: string[]; content_md: string; sources?: UnitSource[]; estimated_minutes: number; academy_unit_questions?: Question[] };
 type Feedback = { question_id: string; correct: boolean; correct_option: string; explanation: string; option_explanations?: Record<string,string> };
 type Result = { score: number; correct_count: number; question_count: number; passed: boolean; feedback: Feedback[] };
 
@@ -44,8 +45,9 @@ function UnitCard({ unit }: { unit: Unit }) {
     <h4>{unit.title}</h4>
     {unit.learning_objectives?.length>0&&<div className="unit-objectives"><b>Learning objectives</b><ul>{unit.learning_objectives.map(x=><li key={x}>{x}</li>)}</ul></div>}
     <Markdown content={unit.content_md}/>
+    {(unit.sources||[]).length>0&&<section className="unit-sources"><h5>References and further reading</h5><ul>{unit.sources!.map((source,i)=><li key={source.url}><a href={source.url} target="_blank" rel="noreferrer">{source.title}</a> — {source.publisher}{source.published_date?` (${source.published_date})`:""}</li>)}</ul></section>}
     {questions.length>0&&<section className="unit-assessment"><h5>Unit knowledge check</h5><p>Select one answer for each question. Feedback and explanations are shown after submission.</p>
-      {questions.slice().sort((a,b)=>a.id.localeCompare(b.id)).map((q,i)=><fieldset key={q.id} disabled={!!result}><legend>{i+1}. {q.prompt}</legend>{(Array.isArray(q.options)?q.options:[]).map(option=><label key={option.key}><input type="radio" name={q.id} value={option.key} checked={answers[q.id]===option.key} onChange={()=>setAnswers(v=>({...v,[q.id]:option.key}))}/><span><b>{option.key}.</b> {option.text}</span></label>)}
+      {questions.slice().sort((a,b)=>a.question_order-b.question_order).map((q,i)=><fieldset key={q.id} disabled={!!result}><legend>{i+1}. {q.prompt}</legend>{(Array.isArray(q.options)?q.options:[]).map(option=><label key={option.key}><input type="radio" name={q.id} value={option.key} checked={answers[q.id]===option.key} onChange={()=>setAnswers(v=>({...v,[q.id]:option.key}))}/><span><b>{option.key}.</b> {option.text}</span></label>)}
         {result&&<div className={result.feedback.find(f=>f.question_id===q.id)?.correct?"unit-answer-correct":"unit-answer-incorrect"}>{result.feedback.find(f=>f.question_id===q.id)?.correct?"Correct":"Not quite"} — Correct answer: {result.feedback.find(f=>f.question_id===q.id)?.correct_option}<p>{result.feedback.find(f=>f.question_id===q.id)?.explanation}</p></div>}
       </fieldset>)}
       {error&&<p className="form-error">{error}</p>}
