@@ -281,3 +281,10 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - The progress table has RLS enabled and no direct client table privileges. Only authenticated guarded RPCs can read/write the current user's progress.
 - Transaction-only database test verified completion, readback and idempotency; transaction rollback confirmed no persistent test progress rows.
 - Foundation progress remains optional and advisory. It does not gate any course, assessment, exam or certification. No foundation certificate is issued. Browser E2E remains pending.
+
+
+### Programme identity integrity check — 28 December 2026
+
+- The live Supabase certification catalogue was queried for all 18 programme UUIDs, product names, codes and levels.
+- All 18 seed snapshots now match the authoritative programme UUID, credential code, product and level exactly. Three stale/missing programme UUIDs were corrected in the Beacon Professional, Beacon Expert and Flock Expert snapshots.
+- The repository-wide validator now checks the programme UUID against the canonical 18-programme mapping, and the admin JSON import flow checks the file UUID against the selected live catalogue record before importing.
