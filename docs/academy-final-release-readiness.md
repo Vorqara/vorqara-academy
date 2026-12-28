@@ -461,3 +461,8 @@ After the 26 flagged items were corrected, GitHub Actions run #216 passed:
 - Next.js production build.
 
 This result means the configured structural and heuristic checks are clean. It does not replace a full expert semantic audit or independent SME review. The two Spark higher-level banks remain explicitly pending internal first-pass technical review; all 3,600 questions remain founder/owner-pending and SME-pending.
+
+
+### Course-completion badge workflow verification
+
+A transaction-only live database test completed a free enrolment for a synthetic staff test identity, marked all 10 lessons in the Flock Technical course complete through the learner RPC, and verified that the matching course-completion badge was awarded. The transaction was rolled back and a follow-up query confirmed zero test enrolments remain. Course-completion badges and practical-skill badges therefore have separate, exercised award paths in the database; neither is a professional certification.
