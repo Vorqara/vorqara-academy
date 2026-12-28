@@ -1,0 +1,667 @@
+{
+  "schema_version": 1,
+  "programme": {
+    "id": "871c8741-ff6e-4d2d-a5b6-bc428be535b5",
+    "code": "VSASCE",
+    "product": "Vorqara Spark",
+    "level": "expert"
+  },
+  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "blueprint": {
+    "required_total": 200,
+    "required_domains": {
+      "technical": 60,
+      "architecture": 60,
+      "scenario": 80
+    },
+    "sitting_questions": 100,
+    "duration_minutes": 80,
+    "pass_mark": 80,
+    "validity_days": 730
+  },
+  "counts": {
+    "total": 30,
+    "technical": 30,
+    "architecture": 0,
+    "scenario": 0,
+    "answer_key_distribution": {
+      "A": 8,
+      "B": 7,
+      "C": 8,
+      "D": 7
+    }
+  },
+  "review_statement": "30-question Expert draft in progress: 30 technical questions. Remaining 30 technical, 60 architecture and 80 scenario questions are outstanding. Not imported, approved or available for live examination.",
+  "questions": [
+    {
+      "id": "vsasce-exp-tech-001",
+      "prompt": "A Spark retrieval cluster must support tenant-specific ACL revocation across asynchronous index replicas. Which consistency strategy is most defensible?",
+      "options": [
+        "Use versioned authorization epochs, invalidate affected caches/replicas and deny stale reads until the revocation watermark is met",
+        "Rely on eventual consistency with no bound",
+        "Rebuild the entire global index after every revocation",
+        "Trust the model to omit revoked content"
+      ],
+      "answer_key": "A",
+      "explanation": "A bounded revocation watermark and fail-closed reads prevent stale replicas from bypassing current authorization.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-002",
+      "prompt": "A customer requests a cryptographic proof that a generated report was not altered after approval. Which evidence design is strongest?",
+      "options": [
+        "A screenshot stored in the same editable folder",
+        "A signed digest over canonical report content and provenance, anchored in an access-controlled append-only audit record",
+        "A model-generated statement that it was not changed",
+        "A mutable database boolean"
+      ],
+      "answer_key": "B",
+      "explanation": "A signed content digest tied to immutable provenance can verify integrity after approval.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-003",
+      "prompt": "A model provider supports regional inference but its abuse-monitoring service processes prompts globally. What is the correct architectural conclusion?",
+      "options": [
+        "Regional inference alone proves residency",
+        "Only output data needs residency review",
+        "Assess the complete processing chain, including abuse monitoring, support, telemetry and subprocessors",
+        "Disable regional routing"
+      ],
+      "answer_key": "C",
+      "explanation": "Residency claims must cover all provider-side processing, not only the inference endpoint.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-004",
+      "prompt": "A customer needs deterministic replay of a Spark investigation months later. Which design best supports it?",
+      "options": [
+        "Store the final answer only",
+        "Store only the model name",
+        "Store prompt text but not retrieval versions",
+        "Preserve authorised input snapshots or references, source/index versions, prompt/model/config versions, tool results and human decisions"
+      ],
+      "answer_key": "D",
+      "explanation": "Reproducibility depends on versioned inputs and execution provenance, subject to retention and privacy controls.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-005",
+      "prompt": "A multi-tenant Spark service uses shared GPU inference. Which control is most important to prevent cross-request leakage?",
+      "options": [
+        "Strong request isolation, no shared mutable context, bounded memory lifecycle and adversarial isolation tests",
+        "One global conversation buffer",
+        "Reuse hidden state between tenants for performance",
+        "Trust provider defaults without verification"
+      ],
+      "answer_key": "A",
+      "explanation": "Shared compute requires explicit isolation of request state and memory.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-006",
+      "prompt": "A tenant wants customer-managed keys but also asks the vendor to perform disaster recovery. What must be resolved?",
+      "options": [
+        "Give the vendor permanent access to all keys",
+        "Define recovery key custody, dual-control or escrow model, tested restore access and revocation responsibilities",
+        "Disable key rotation",
+        "Store keys in application logs"
+      ],
+      "answer_key": "B",
+      "explanation": "Customer-managed encryption and vendor-assisted recovery require an explicit, tested custody model.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-007",
+      "prompt": "A retrieval index has a poisoned document that influenced many cached summaries. What is the best response model?",
+      "options": [
+        "Delete only the original document",
+        "Change the model temperature",
+        "Maintain dependency lineage, identify derived artifacts, invalidate or re-review affected outputs and preserve incident evidence",
+        "Assume the summaries are independent"
+      ],
+      "answer_key": "C",
+      "explanation": "Poisoning remediation must follow provenance from source to dependent generated artifacts.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-008",
+      "prompt": "A customer requires proof that a model cannot directly execute a privileged action. Which assurance is strongest?",
+      "options": [
+        "A system prompt forbidding execution",
+        "A UI confirmation dialog alone",
+        "A high model confidence threshold",
+        "A separately authenticated action broker with explicit policy, allowlists, approval and negative integration tests"
+      ],
+      "answer_key": "D",
+      "explanation": "Architectural separation and independent enforcement are stronger than prompt-level restrictions.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-009",
+      "prompt": "An enterprise's retrieval corpus contains data with incompatible legal bases for processing. What should the ingestion architecture enforce?",
+      "options": [
+        "Purpose and lawful-basis metadata with policy-bound indexing, retrieval and deletion controls",
+        "One consent flag for the whole tenant",
+        "A global search index without classification",
+        "Let each analyst decide at query time"
+      ],
+      "answer_key": "A",
+      "explanation": "Processing constraints need to be represented and enforced throughout the data lifecycle.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-010",
+      "prompt": "A provider's embedding model changes dimensions and semantic behavior. What is the safest migration strategy?",
+      "options": [
+        "Overwrite vectors in place without version metadata",
+        "Version embedding spaces, run parallel evaluation, migrate with rollback and prevent mixed-space comparisons",
+        "Keep old and new vectors in one unlabelled index",
+        "Assume equal dimensions mean equal semantics"
+      ],
+      "answer_key": "B",
+      "explanation": "Embedding model changes affect retrieval compatibility and require versioned, testable migration.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-011",
+      "prompt": "A Spark platform supports plug-in connectors from third parties. What is the strongest supply-chain boundary?",
+      "options": [
+        "Allow connector packages to run with application privileges",
+        "Trust package names from a marketplace",
+        "Signed and reviewed artifacts, isolated execution, scoped secrets, egress controls and runtime monitoring",
+        "Give each connector database-owner credentials"
+      ],
+      "answer_key": "C",
+      "explanation": "Connector extensibility creates code and data access risk that requires layered isolation.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-012",
+      "prompt": "A tenant asks to run an expert model locally on confidential data. What should architecture review assess first?",
+      "options": [
+        "Only benchmark accuracy",
+        "Only GPU availability",
+        "Whether the UI supports the model",
+        "Threat model, artifact provenance, hardware isolation, patching, telemetry, data flow and operational ownership"
+      ],
+      "answer_key": "D",
+      "explanation": "Self-hosted inference moves responsibility for model and infrastructure security into the deployment boundary.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-013",
+      "prompt": "A cross-region recovery test restores a Spark index but not the corresponding policy snapshot. What is the risk?",
+      "options": [
+        "The index may serve data under stale or incorrect authorization rules",
+        "Only search quality may decrease",
+        "Nothing if the model is unchanged",
+        "The backup is automatically invalidated"
+      ],
+      "answer_key": "A",
+      "explanation": "Data recovery without matching policy state can cause unauthorized retrieval.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-014",
+      "prompt": "A customer requires verifiable deletion from a vector store with replicas and backups. Which evidence is most appropriate?",
+      "options": [
+        "A success toast from the UI",
+        "Deletion workflow records, replica acknowledgements, backup expiry/crypto-erasure evidence and residual search tests",
+        "A count of rows in the primary node",
+        "A model confirmation"
+      ],
+      "answer_key": "B",
+      "explanation": "Deletion assurance must include all copies and test that removed material is no longer retrievable.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-015",
+      "prompt": "A high-availability design uses a global cache for generated answers. What is the key architectural constraint?",
+      "options": [
+        "Cache by query string only",
+        "Ignore tenant identity for common questions",
+        "Bind cache entries to tenant, principal entitlements, source versions and policy epoch; invalidate on changes",
+        "Allow stale answers indefinitely"
+      ],
+      "answer_key": "C",
+      "explanation": "A global cache must not collapse security contexts or serve answers after policy changes.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-016",
+      "prompt": "A customer asks to route only low-classification prompts to a public model. What component should make that decision?",
+      "options": [
+        "The model itself",
+        "The browser based on a hidden field",
+        "The analyst's free-text judgement",
+        "A trusted policy decision point using authoritative classification and tenant/provider rules"
+      ],
+      "answer_key": "D",
+      "explanation": "Routing decisions must be deterministic and external to model-generated content.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-017",
+      "prompt": "A prompt-injection vulnerability is found in a tool-enabled agent. Which remediation has the strongest security properties?",
+      "options": [
+        "Constrain tool capabilities and arguments in a broker, isolate untrusted content and require authorization for each action",
+        "Add more warning text to the system prompt",
+        "Increase the model's temperature",
+        "Hide tool names from users"
+      ],
+      "answer_key": "A",
+      "explanation": "Prompt hardening helps, but independent capability and authorization controls are essential.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-018",
+      "prompt": "An enterprise uses multiple identity providers for separate subsidiaries. What should the identity architecture prevent?",
+      "options": [
+        "Federated login",
+        "Explicit tenant mapping",
+        "Identity collisions and privilege confusion from untrusted or ambiguous subject identifiers",
+        "Audited account linking"
+      ],
+      "answer_key": "C",
+      "explanation": "Identity resolution must preserve issuer and tenant context and avoid merging ambiguous subjects.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-019",
+      "prompt": "A customer wants immutable evidence of who approved a model-generated remediation. What should the approval record bind?",
+      "options": [
+        "Only the approver's display name",
+        "The exact action payload, target scope, policy context, approver identity, timestamp and resulting execution reference",
+        "Only a boolean approved flag",
+        "The model confidence value"
+      ],
+      "answer_key": "B",
+      "explanation": "Approval must be tied to the specific operation and context that was reviewed.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-020",
+      "prompt": "A data pipeline uses approximate nearest-neighbour retrieval. A security review asks how to prevent tenant leakage through index partitioning mistakes. What is the strongest answer?",
+      "options": [
+        "Rely on tenant labels in result text",
+        "Filter results in the browser",
+        "Enforce tenant scope before and during retrieval, validate returned IDs server-side and run cross-tenant adversarial tests",
+        "Use a larger vector dimension"
+      ],
+      "answer_key": "C",
+      "explanation": "Tenant isolation must hold at retrieval and response validation, not only in UI rendering.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-021",
+      "prompt": "A customer asks to preserve a report while erasing the source data under a valid deletion request. What should the platform do?",
+      "options": [
+        "Keep all source excerpts indefinitely",
+        "Delete the report without checking legal obligations",
+        "Copy the source to an untracked archive",
+        "Apply retention/legal rules, remove or redact source-derived personal data where required and preserve only permitted integrity metadata"
+      ],
+      "answer_key": "D",
+      "explanation": "Derived reports may themselves contain personal data and must be included in deletion analysis.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-022",
+      "prompt": "A new connector requests access to both incident data and user directory data, but only incident access is necessary. What should architecture review decide?",
+      "options": [
+        "Reject excess scopes and issue a credential limited to the required incident permissions",
+        "Grant both scopes to simplify onboarding",
+        "Share a platform-wide connector token",
+        "Let the connector self-select scopes"
+      ],
+      "answer_key": "A",
+      "explanation": "Least-privilege connector scopes reduce the impact of compromise and misuse.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-023",
+      "prompt": "A model's output quality regresses only after long multi-turn conversations. What test design is most useful?",
+      "options": [
+        "Single-turn benchmarks only",
+        "Stateful, long-context and adversarial conversation suites with memory isolation and reset checks",
+        "Latency tests only",
+        "A/B tests with no recorded prompts"
+      ],
+      "answer_key": "B",
+      "explanation": "Long-session regressions can arise from accumulated context and require stateful evaluation.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-024",
+      "prompt": "A Spark service must guarantee that customer prompts are not used for model training. Which assurance is strongest?",
+      "options": [
+        "A prompt asking the provider not to train",
+        "A checkbox in Spark without provider integration",
+        "Contractual/provider configuration controls, verified account settings, data-flow restrictions and periodic evidence review",
+        "Deleting prompts after 30 days only"
+      ],
+      "answer_key": "C",
+      "explanation": "A no-training guarantee requires controls at the provider and contract boundary, not just application wording.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-025",
+      "prompt": "A customer wants signed updates for an on-prem Spark appliance. What should the release system require?",
+      "options": [
+        "HTTPS download alone",
+        "A checksum published beside the same unsigned package",
+        "A mutable release manifest",
+        "Signed artifacts and manifests, trusted key rotation, rollback protection and verification before installation"
+      ],
+      "answer_key": "D",
+      "explanation": "Authenticity and integrity require cryptographic signatures rooted in a trusted key lifecycle.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-026",
+      "prompt": "A security team wants to compare generated detections across tenants without sharing raw logs. What architecture is appropriate?",
+      "options": [
+        "Privacy-preserving aggregate metrics with minimum cohort thresholds and controls against re-identification",
+        "A shared raw-event warehouse",
+        "A global model prompt containing all tenant logs",
+        "Public dashboards with customer names"
+      ],
+      "answer_key": "A",
+      "explanation": "Aggregate evaluation can support comparison while minimising cross-tenant data exposure.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-027",
+      "prompt": "A customer reports that a model provider's safety filter blocks legitimate incident artifacts. What is the appropriate governance path?",
+      "options": [
+        "Disable all safety filters",
+        "Use an approved exception/evaluation process, classify the use case and preserve independent data and action controls",
+        "Send data to an unapproved provider",
+        "Allow analysts to bypass the policy silently"
+      ],
+      "answer_key": "B",
+      "explanation": "Exceptions should be evidence-based and governed without removing independent safeguards.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-028",
+      "prompt": "A tenant wants to use an external vector database. Which controls must be reviewed?",
+      "options": [
+        "Only its query latency",
+        "Only whether it supports cosine similarity",
+        "Data residency, tenant isolation, encryption/key custody, deletion, backups, access controls and subprocessor terms",
+        "Whether its logo can be displayed"
+      ],
+      "answer_key": "C",
+      "explanation": "An external vector store becomes part of the sensitive data processing boundary.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-029",
+      "prompt": "A customer requires separation between model experimentation and production. Which design is strongest?",
+      "options": [
+        "One shared project with naming conventions",
+        "Shared credentials with different prompt prefixes",
+        "A single index and a separate UI",
+        "Distinct environments, identities, data stores, secrets, egress policies and controlled promotion gates"
+      ],
+      "answer_key": "D",
+      "explanation": "Environment isolation must extend to credentials and data, not only labels or interfaces.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-tech-030",
+      "prompt": "An organization wants to permit AI-assisted response but prohibit automated changes. How should policy be expressed?",
+      "options": [
+        "Separate read/recommendation capabilities from action capabilities and deny execution unless a separately authorised workflow is invoked",
+        "Rely on the model's refusal behavior",
+        "Hide action buttons",
+        "Allow tools but ask the model to avoid them"
+      ],
+      "answer_key": "A",
+      "explanation": "Capabilities should be separated so that a recommendation path has no implicit execution authority.",
+      "domain": "technical",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    }
+  ]
+}
