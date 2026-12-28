@@ -365,3 +365,31 @@ Do not trust client-provided subscription claims. Use authenticated server-to-se
 - Production UI/browser QA and final Vercel deployment.
 
 This specification is the source of truth for the expanded Academy implementation. Do not label planned capabilities as live or complete until implemented and tested.
+
+
+## Implementation status snapshot — 28 December 2026
+
+The source-of-truth scope above remains the target. The following status distinguishes implemented foundations from outstanding production gates.
+
+### Implemented on the current feature branch
+- Six product curricula across Sales, Sales Technical and Technical tracks (18 published courses).
+- Three optional foundation pathways with authored learning units and advisory readiness assessments. They do not gate course access or certification.
+- Six published guided practical simulations, learner written reflections and staff review workflow.
+- Academy Live event administration, public event catalogue and registration foundations.
+- Instructor Centre / Learning Studio foundations for controlled resource uploads, review and lesson assignment.
+- Partner/MSP/Corporate organisation course assignment and learning-progress reporting foundations.
+- Separate course knowledge checks and professional certification exam engine.
+- Professional certification admin review/import/publication governance and 18 programme catalogue entries.
+- All 18 canonical certification seed banks, 200 questions each (3,600 draft questions), with 60/60/80 domain composition. Repository-wide structural validation passed 18/18. The latest two Spark banks remain technical-review pending; all owner approval and independent SME validation remains pending.
+
+### Not yet complete or verified
+- Full semantic question and answer-key audit, owner approval and qualified independent SME validation for every certification question.
+- Import of the complete draft banks into the Academy review database; live Supabase still has 151 Flock Associate draft questions and zero approved questions.
+- Vorqara One server-to-server subscription/organisation entitlement integration for Partner/MSP product training.
+- Executable isolated lab provisioning; current labs are guided synthetic exercises, not command-enabled sandboxes.
+- Configured live meeting provider, event recording ingestion and on-demand replay workflow.
+- Authenticated end-to-end verification for learner, instructor, organisation admin and Academy staff roles.
+- Branded email sender and Paystack/FX checkout, intentionally deferred until the external configuration is available.
+- Final CI/build confirmation, feature-branch reconciliation with the two commits on main, responsive/browser QA and production deployment.
+
+No item in the outstanding list should be described as live or complete until the implementation and verification evidence exists.
