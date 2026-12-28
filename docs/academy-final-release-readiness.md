@@ -374,3 +374,26 @@ The zero counts for organisations, live events, instructor uploads and learner b
 10. Reconcile the branch divergence without losing the complete VFCP bank, then complete the consolidated production release after the Vercel quota permits deployment.
 
 **Release decision remains NO-GO for claiming the expanded Academy is fully production-ready, for advertising accredited certifications, or for opening paid professional examinations.** The source build is green; operational, governance, integration and release gates remain open.
+
+
+## Database security and performance re-check — 28 December 2026
+
+A fresh Supabase advisor run and targeted SQL checks were completed after the recent Academy changes.
+
+### Security posture
+
+- No anonymous SECURITY DEFINER function warning was reported.
+- Supabase reports 68 SECURITY DEFINER functions executable by authenticated users. These are application RPCs that require elevated database privileges; a targeted catalogue scan found all 68 have a visible user/staff/organisation authorization guard pattern and a configured function search_path. This pattern scan is useful evidence but does not replace a full manual review of each function's data-access logic.
+- Eight tables have RLS enabled and no direct RLS policies because their client access is intentionally RPC-only. A direct grant check returned no anon/authenticated table privileges for those eight locked tables.
+- Supabase still reports leaked-password protection disabled. This remains an Auth configuration/platform-plan item and should be reviewed when the appropriate Supabase plan and Auth settings are available.
+
+### Performance posture
+
+- A multiple-permissive-policy warning on lesson SELECT access was removed. The preview policy now applies to anon only; authenticated learners use the existing published-course preview/enrolment policy. The resulting advisor run no longer reports multiple permissive policies.
+- Remaining performance INFO findings: 56 foreign keys without covering indexes and 8 currently unused indexes. These should be reviewed against expected query volume and workload evidence; unused indexes should not be removed merely because the new Academy database has little production traffic.
+
+### Partner/MSP fail-closed control
+
+- A live transaction-only test verified that partner/MSP organisation course discovery returns an empty catalogue and assignment attempts are rejected before any assignment/enrolment write until authoritative Vorqara One entitlements are connected.
+- The same test verified that corporate free-course discovery remains available. All temporary test records were rolled back and a follow-up query confirmed zero test organisations and assignments remain.
+- The live fail-closed migration source is committed at supabase/migrations/20261228012306_academy_partner_msp_entitlement_fail_closed_v1.sql. The lesson policy optimisation is committed at supabase/migrations/20261228013322_academy_lesson_preview_policy_dedup_v1.sql.
