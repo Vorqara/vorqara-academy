@@ -496,3 +496,10 @@ The live database constraint requires question prompts to contain at least 40 ch
 Run #230 passed after the 40-character prompt rule was aligned across the database, import RPC, question editor RPC and repository validators. The run passed targeted lint for the updated lab and organisation surfaces, the 18-programme catalogue validator, the zero-warning cross-bank quality gate, all 18 individual 200-question bank validators and the Next.js production build.
 
 A transaction-only editor test also confirmed that editing a question resets technical, owner and SME review states to pending, as required by the governance model; the transaction was rolled back and no live review state was changed.
+
+
+## All 18 certification programmes — internal first-pass review complete
+
+The two Spark higher-level banks have completed internal AI-assisted first-pass technical review. The guarded bulk-review RPC recorded the status and audit event for all 200 questions in each bank. Their two product-scope statements were clarified as future architecture proposals rather than current Spark features.
+
+The live database now confirms 3,600/3,600 questions internally first-pass technical-review passed, 3,600/3,600 still draft, 3,600/3,600 owner-pending, 3,600/3,600 SME-pending and zero published programmes. This does not mean the full semantic answer-key audit or independent SME validation is complete. Those remain required before owner approval and publication.
