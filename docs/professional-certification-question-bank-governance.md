@@ -176,3 +176,12 @@ Vorqara does not need 18 separate reviewers. A smaller panel may cover multiple 
 - All 3,600 questions remain owner-pending and independent-SME-pending.
 - Live Supabase contains 151 imported draft questions across the certification question table; zero programmes are published and zero questions are approved for live examination.
 - No independent reviewer has been appointed or recorded. No SME approval is claimed.
+
+
+## Live draft-bank import status — 28 December 2026
+
+All 18 programme banks are now imported into the live Academy review workspace: 200 questions per programme, 3,600 total. The 151 pre-existing VFCA Associate records were retained and the 49 missing questions were added.
+
+The database currently records 3,200 questions as internally first-pass technically reviewed and 400 Spark Professional/Expert questions as technical-review pending. All 3,600 remain draft, owner approval pending and independent SME validation pending. All 18 programmes remain unpublished.
+
+The guarded import RPC preserves internal technical-review metadata from the controlled seed files but unconditionally resets/keeps owner and SME approvals pending. The prompt minimum is 40 characters, aligned across the database constraint, import/editor RPCs and repository validators.
