@@ -410,3 +410,8 @@ Manual event recording upload and attendee-only playback foundations are now imp
 - Verification query confirms the only remaining client DML grants are the three policy-backed tables above; no anon DML grants, no client TRUNCATE/MAINTAIN grants and no client sequence access remain.
 - The seven RLS-enabled/no-policy advisor INFO findings remain intentionally locked tables. They now have no direct client DML grants; access is through guarded RPCs only.
 - Security advisor result: no anonymous SECURITY DEFINER function warnings. Remaining authenticated SECURITY DEFINER warnings correspond to application RPCs with internal user/staff/tenant checks. Leaked-password protection remains the separate Auth configuration warning.
+
+
+### CI status — 28 December 2026
+
+The current feature-branch head passed GitHub Actions Academy CI run #147, including the all-18-bank catalogue validator, individual certification-bank validators and the Next.js production build. Vercel deployment remains blocked by the account's build-rate limit, so the latest commit has not been preview-deployed or production-deployed and browser QA is still pending.
