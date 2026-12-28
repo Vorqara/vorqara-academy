@@ -225,3 +225,12 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - Security advisor no longer reports the public anonymous SECURITY DEFINER catalogue warning. Remaining authenticated SECURITY DEFINER warnings are expected for guarded application RPCs that perform their own staff, role, tenant or user checks. Leaked-password protection remains a Supabase Auth configuration warning and is not yet enabled.
 
 - The attendee authorization helper was exercised in a transaction-only database test: attended + completed was allowed; registered-only and non-completed cases were denied. The test transaction was rolled back and created no persistent event or registration rows.
+
+
+## Live event direct-grant security fix — 28 December 2026
+
+- A table privilege audit found excessive direct grants on `academy_live_events`, including TRUNCATE for anon/authenticated roles. RLS write policies were absent, but table-level TRUNCATE is not protected by RLS.
+- All direct table privileges on `academy_live_events` have been revoked from anon and authenticated.
+- The public event listing now uses a safe SECURITY INVOKER RPC wrapper backed by a private published-only implementation. It returns only public event fields and excludes meeting URLs and recording paths.
+- Admin management, learner registration and recording access remain available through guarded RPCs.
+- Verified: direct anon/authenticated SELECT, INSERT, UPDATE, DELETE and TRUNCATE grants are false; public RPC returns the expected empty array when there are no published upcoming events.
