@@ -185,3 +185,18 @@ All 18 programme banks are now imported into the live Academy review workspace: 
 The database currently records 3,200 questions as internally first-pass technically reviewed and 400 Spark Professional/Expert questions as technical-review pending. All 3,600 remain draft, owner approval pending and independent SME validation pending. All 18 programmes remain unpublished.
 
 The guarded import RPC preserves internal technical-review metadata from the controlled seed files but unconditionally resets/keeps owner and SME approvals pending. The prompt minimum is 40 characters, aligned across the database constraint, import/editor RPCs and repository validators.
+
+
+## Superseding status update — 28 December 2026
+
+The two Spark higher-level banks have now completed the same internal AI-assisted first-pass technical review as the other 16 programmes. A guarded bulk technical-review RPC recorded the result for 200 questions in each programme, with an audit event for each bank. The 400 Spark questions were reviewed against the approved Spark product baseline, including answer-key logic, distractor plausibility, explanations and product-scope framing. Two statements were clarified as future architecture proposals rather than existing product capabilities.
+
+Current live state:
+- 18 programmes × 200 questions = 3,600 questions.
+- 3,600/3,600 have internal first-pass technical-review status passed.
+- 3,600/3,600 remain draft.
+- 3,600/3,600 remain owner approval pending.
+- 3,600/3,600 remain independent SME validation pending.
+- 0/18 programmes are published.
+
+This is an internal AI-assisted first-pass review, not independent SME approval and not accreditation. A separate full semantic answer-key audit across the entire 3,600-question set remains a release gate, as do founder approval and independent qualified SME validation.
