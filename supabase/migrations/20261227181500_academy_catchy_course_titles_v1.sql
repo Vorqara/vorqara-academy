@@ -1,0 +1,43 @@
+-- Rename the initial six-product learning paths with outcome-led titles.
+update public.courses c set title=case c.slug
+ when 'flock-sales-associate' then 'Selling Endpoint Resilience: Positioning Vorqara Flock'
+ when 'flock-sales-technical-associate' then 'Designing the Modern Endpoint: Flock Pre-Sales & Solution Architecture'
+ when 'flock-technical-associate' then 'Deploying and Operating Flock: Endpoint Security in Practice'
+ when 'entry-sales-associate' then 'Selling Identity Security: Positioning Vorqara Entry'
+ when 'entry-sales-technical-associate' then 'Designing Secure Identity: Entry Architecture & Pre-Sales'
+ when 'entry-technical-associate' then 'Engineering Identity Operations with Vorqara Entry'
+ when 'keybox-sales-associate' then 'Selling Privileged Access Security: Positioning Vorqara Keybox'
+ when 'keybox-sales-technical-associate' then 'Designing Privileged Access: Keybox Solution Architecture'
+ when 'keybox-technical-associate' then 'Operating Privileged Access: Keybox Deployment & Administration'
+ when 'forge-sales-associate' then 'Selling Secure Software: Positioning Vorqara Forge'
+ when 'forge-sales-technical-associate' then 'Designing Application Security: Forge Pre-Sales & Integration'
+ when 'forge-technical-associate' then 'Engineering Application Security with Vorqara Forge'
+ when 'beacon-sales-associate' then 'Selling Security Visibility: Positioning Vorqara Beacon'
+ when 'beacon-sales-technical-associate' then 'Designing Detection & Response: Beacon Solution Architecture'
+ when 'beacon-technical-associate' then 'Operating Security Detection: Beacon Deployment & Investigation'
+ when 'spark-sales-associate' then 'Selling AI-Powered Security Intelligence with Vorqara Spark'
+ when 'spark-sales-technical-associate' then 'Designing AI Security Intelligence: Spark Solution Architecture'
+ when 'spark-technical-associate' then 'Operating AI Security Intelligence: Spark Configuration & Governance'
+ else c.title end,
+summary=case c.slug
+ when 'flock-sales-associate' then 'Learn to discover endpoint security challenges, communicate business value, qualify opportunities and position Vorqara Flock responsibly.'
+ when 'flock-sales-technical-associate' then 'Build confidence in endpoint discovery, solution mapping, deployment conversations, demonstrations and technical validation for Flock.'
+ when 'flock-technical-associate' then 'Develop practical foundations for endpoint security deployment, policy operations, endpoint visibility and secure troubleshooting with Flock.'
+ when 'entry-sales-associate' then 'Learn to uncover identity and access challenges, explain business outcomes and position Vorqara Entry with clarity.'
+ when 'entry-sales-technical-associate' then 'Explore identity architecture, authentication and access workflows, integration discovery and solution demonstrations for Entry.'
+ when 'entry-technical-associate' then 'Build practical capability in identity lifecycle operations, access policy administration and secure troubleshooting with Entry.'
+ when 'keybox-sales-associate' then 'Learn to identify privileged-access risks, articulate control benefits and position Vorqara Keybox for enterprise environments.'
+ when 'keybox-sales-technical-associate' then 'Develop pre-sales capability in privileged-access architecture, controlled workflows, integrations and customer demonstrations.'
+ when 'keybox-technical-associate' then 'Build practical foundations for privileged-access deployment, account operations, credential controls and audit workflows with Keybox.'
+ when 'forge-sales-associate' then 'Learn to connect application-security challenges to business risk and position Vorqara Forge responsibly.'
+ when 'forge-sales-technical-associate' then 'Explore secure development workflows, application-security architecture, integration discovery and demonstrations for Forge.'
+ when 'forge-technical-associate' then 'Build practical capability in application-security operations, risk review, remediation workflows and secure development practices with Forge.'
+ when 'beacon-sales-associate' then 'Learn to identify detection and response challenges, explain security-operations value and position Vorqara Beacon.'
+ when 'beacon-sales-technical-associate' then 'Develop pre-sales capability in security telemetry, detection architecture, investigation workflows and customer demonstrations.'
+ when 'beacon-technical-associate' then 'Build practical foundations in security event operations, alert triage, investigation and response workflows with Beacon.'
+ when 'spark-sales-associate' then 'Learn to explain AI-assisted security intelligence, qualify customer needs and position Vorqara Spark with responsible claims.'
+ when 'spark-sales-technical-associate' then 'Explore AI security architecture, data boundaries, evaluation, integrations and demonstrations for Spark.'
+ when 'spark-technical-associate' then 'Build practical capability in AI-assisted security intelligence workflows, governance, evaluation and human oversight with Spark.'
+ else c.summary end
+where c.slug in ('flock-sales-associate','flock-sales-technical-associate','flock-technical-associate','entry-sales-associate','entry-sales-technical-associate','entry-technical-associate','keybox-sales-associate','keybox-sales-technical-associate','keybox-technical-associate','forge-sales-associate','forge-sales-technical-associate','forge-technical-associate','beacon-sales-associate','beacon-sales-technical-associate','beacon-technical-associate','spark-sales-associate','spark-sales-technical-associate','spark-technical-associate');
+update public.academy_badge_definitions b set title='Course Completed: '||c.title from public.courses c where b.course_id=c.id and b.badge_type='course_completion';

@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "validate:certification": "node scripts/validate-certification-bank.mjs",
+    "validate:certification:all": "node scripts/validate-all-certification-banks.mjs",
+    "validate:certification:quality": "node scripts/audit-certification-question-quality.mjs"
   },
   "dependencies": {
     "lucide-react": "^0.468.0",

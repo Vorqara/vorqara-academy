@@ -24,9 +24,14 @@ export async function GET(_req: NextRequest, { params }: { params: Promise<{ slu
   const progress = progressRes?.ok ? await progressRes.json() : [];
   const completed = progress.filter((p: { completed_at: string | null }) => !!p.completed_at).map((p: { lesson_id: string }) => p.lesson_id);
 
-  course.course_modules = (course.course_modules || []).map((module: { lessons: Array<{ is_preview: boolean }> }) => ({
+  const allLessonIds=(course.course_modules||[]).flatMap((m:any)=>(m.lessons||[]).map((l:any)=>l.id));
+  let lessonResources:any[]=[];
+  if(enrolled&&allLessonIds.length){const rr=await supabaseFetch("rpc/academy_learner_lesson_resources",{method:"POST",body:JSON.stringify({p_lesson_ids:allLessonIds})});lessonResources=rr?.ok?await rr.json():[];
+    for(const resource of lessonResources){const signed=await fetch(URL+"/storage/v1/object/sign/academy-instructor-content/"+String(resource.storage_path).split("/").map(encodeURIComponent).join("/"),{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+session.access_token,"Content-Type":"application/json"},body:JSON.stringify({expiresIn:1800})});const sd=await signed.json().catch(()=>({}));const path=sd.signedURL||sd.signedUrl||sd.url;resource.signed_url=signed.ok&&path?(String(path).startsWith("http")?path:URL+"/storage/v1"+path):null;}
+  }
+  course.course_modules = (course.course_modules || []).map((module: { lessons: Array<{ id:string; is_preview: boolean }> }) => ({
     ...module,
-    lessons: (module.lessons || []).filter((lesson) => enrolled || lesson.is_preview)
+    lessons: (module.lessons || []).filter((lesson) => enrolled || lesson.is_preview).map((lesson:any)=>({...lesson,resources:lessonResources.filter((resource:any)=>resource.lesson_id===lesson.id&&!!resource.signed_url)}))
   }));
   const examRes = await supabaseFetch("exams?select=id,title,duration_minutes,pass_mark,question_count&course_id=eq." + encodeURIComponent(course.id) + "&is_published=eq.true");
   const exams = examRes?.ok ? await examRes.json() : [];
