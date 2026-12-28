@@ -458,9 +458,9 @@
       "prompt": "A user reports that an application tile is missing from the access portal. What is the most relevant first check?",
       "options": [
         "Whether the user has the required assigned entitlement and whether the application is available to that user's organisation or group",
-        "Whether the user has cleared browser history",
-        "Whether another employee can see a different wallpaper",
-        "Whether the application has a public marketing website"
+        "Whether the application is assigned to a different access group",
+        "Whether the application's federation connector is healthy",
+        "Whether the user has a pending access request that requires approval"
       ],
       "answer_key": "A",
       "explanation": "Portal visibility commonly depends on assigned entitlements and application availability scope.",
@@ -626,9 +626,9 @@
       "prompt": "A company plans to connect an application using SAML. Which architectural element must be configured consistently on both sides?",
       "options": [
         "Trust metadata and claim/attribute mappings, including identifiers, endpoints and signing certificates",
-        "The employee's desktop wallpaper",
-        "The application's public marketing description",
-        "The user's personal phone number only"
+        "The application's branding settings and post-login display preferences",
+        "The password reset URL and account recovery policy",
+        "The user's role display name and department label"
       ],
       "answer_key": "A",
       "explanation": "Federation succeeds when both parties agree on trust metadata and the claims required by the application.",
@@ -2830,10 +2830,10 @@
       "id": "veica-assoc-134",
       "prompt": "An organisation wants to connect a cloud identity provider to on-premises directories. What should be considered?",
       "options": [
-        "Only the directory server's screen resolution",
+        "Directory synchronisation schedule and the last successful delta state",
         "Secure connector placement, network paths, service identity, credential protection, synchronisation scope and failure handling",
-        "Whether all users work from the same office",
-        "Whether the cloud provider uses the same email format"
+        "Directory schema mapping and attribute ownership",
+        "Whether user groups are named consistently across environments"
       ],
       "answer_key": "B",
       "explanation": "Hybrid identity requires secure, scoped connectivity and robust handling of synchronisation failures.",
@@ -3523,10 +3523,10 @@
       "id": "veica-assoc-167",
       "prompt": "A user cannot sign in after their email address changed, and the application treats email as its account identifier. What should support check?",
       "options": [
-        "Whether the user has changed their phone wallpaper",
-        "Whether the employee's manager is online",
+        "Whether the target application supports a controlled account-identifier update",
+        "Whether the user completed a fresh authentication after the address change",
         "The identity-to-application account mapping and supported identifier update process, preserving the stable identity link",
-        "Whether the user can create a personal account"
+        "Whether the new email address has been verified"
       ],
       "answer_key": "C",
       "explanation": "Mutable email identifiers can break account matching; the target mapping should be corrected without creating a duplicate identity.",
