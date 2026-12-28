@@ -6,7 +6,7 @@
     "product": "Vorqara Entry",
     "level": "professional"
   },
-  "status": "draft_bank_in_progress_not_imported_or_approved",
+  "status": "draft_bank_complete_pending_full_semantic_review_owner_approval_and_independent_sme_validation",
   "blueprint": {
     "required_total": 200,
     "required_domains": {
@@ -31,7 +31,7 @@
       "D": 50
     }
   },
-  "review_statement": "Incomplete internal draft; not imported, approved or available for live examination. Owner approval and independent qualified SME validation remain pending.",
+  "review_statement": "Complete 200-question professional draft bank with 60 technical, 60 architecture and 80 scenario questions. Structural validation is recorded separately from semantic review. Full semantic review, owner approval and independent qualified SME validation remain pending. Not imported, approved or available for live examination.",
   "questions": [
     {
       "id": "veicp-prof-001",
