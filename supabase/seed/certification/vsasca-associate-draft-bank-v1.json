@@ -38,9 +38,9 @@
       "prompt": "A security analyst asks Vorqara Spark to summarise a threat-intelligence report. What should the analyst verify before relying on the summary?",
       "options": [
         "Source provenance, publication date, confidence and whether the summary accurately reflects the original report",
-        "Only the summary's length",
-        "The model's display name",
-        "The report's font"
+        "Whether the report contains dated source citations",
+        "Whether the summary preserves the original report's uncertainty and caveats",
+        "Whether the analyst can trace each key claim to the source"
       ],
       "answer_key": "A",
       "explanation": "AI summaries should be checked against the original source, its provenance and freshness.",
@@ -3080,12 +3080,12 @@
     },
     {
       "id": "vsasca-assoc-146",
-      "prompt": "A case contains duplicated alerts.",
+      "prompt": "A security analyst reviews a case containing multiple alerts that appear to describe the same underlying activity. What should Spark recommend?",
       "options": [
-        "Delete duplicate records.",
-        "Identify likely duplicates while preserving source records and explaining the deduplication basis.",
-        "Count each duplicate as a separate incident without comment.",
-        "Replace evidence with the summary."
+        "Delete duplicate alert records to reduce analyst workload",
+        "Identify likely duplicates while preserving original source evidence and documenting the deduplication basis",
+        "Count every repeated alert as a separate incident without checking correlation",
+        "Replace the underlying event evidence with an AI-generated summary"
       ],
       "answer_key": "B",
       "explanation": "Deduplication should be transparent and must not destroy evidence.",
