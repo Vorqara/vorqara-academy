@@ -407,3 +407,14 @@ A fresh Supabase advisor run and targeted SQL checks were completed after the re
 - The initial attempt to add the repository-wide ESLint command to the release CI exposed an existing lint backlog: 52 errors and 39 warnings across older UI files (including root-navigation anchors, explicit `any` types, unescaped text and a React effect pattern). This is separate from the production build, which is already type/build checked by `next build`.
 - To avoid blocking the actual release build with a newly introduced unrelated lint gate, the ESLint step was removed from the release workflow. The existing `npm run lint` command remains available for a dedicated cleanup pass. The lint backlog is not represented as fixed.
 - The cross-bank quality gate is structural and heuristic only. It does not prove technical correctness, a uniquely defensible answer, appropriate difficulty or SME acceptance. It does not change any question's review/owner/SME status.
+
+
+## Final-phase implementation additions — 28 December 2026
+
+- Added a cross-bank quality gate covering all 18 draft banks. It verifies global question-ID uniqueness, normalised prompt uniqueness, basic option/explanation integrity and flags suspicious distractors or repeated option sets for human review.
+- GitHub Actions run #194 passed the 18-programme catalogue validator, cross-bank quality gate, all 18 individual bank validators and the Next.js production build for the source including the practical-lab and partner-organisation UI copy corrections.
+- Added the consolidated production release runbook, covering environment variables, migration discipline, security checks, browser smoke tests, deployment sequence and rollback.
+- Added the instructor and Academy Live delivery handbook, covering instructor onboarding, lesson quality, media requirements, practical review rubric, live event operation, accessibility, and training/certification separation.
+- The practical-lab learner copy now accurately states that a passing instructor review awards the relevant practical-skills badge; it no longer says badges are not enabled.
+- The partner/MSP organisation workspace now explains that product course assignment remains unavailable until Vorqara One verifies an active subscription entitlement.
+- These additions improve release controls and operational clarity; they do not close the external integration, SME, owner-approval, browser-QA or production-deployment gates.
