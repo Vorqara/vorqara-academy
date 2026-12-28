@@ -20,18 +20,18 @@
     "validity_days": 730
   },
   "counts": {
-    "total": 120,
+    "total": 160,
     "technical": 60,
     "architecture": 60,
-    "scenario": 0,
+    "scenario": 40,
     "answer_key_distribution": {
-      "A": 31,
-      "B": 31,
-      "C": 31,
-      "D": 27
+      "A": 41,
+      "B": 41,
+      "C": 41,
+      "D": 37
     }
   },
-  "review_statement": "120-question Expert draft in progress: 60 technical and 60 architecture questions. Remaining 80 scenario questions are outstanding. Not imported, approved or available for live examination.",
+  "review_statement": "160-question Expert draft in progress: 60 technical, 60 architecture and 40 scenario questions. Remaining 40 scenario questions are outstanding. Not imported, approved or available for live examination.",
   "questions": [
     {
       "id": "vsasce-exp-tech-001",
@@ -2552,6 +2552,846 @@
       "sme_reviewer_name": null,
       "sme_review_reference": null,
       "review_notes": "Internally authored first-pass Expert draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-001",
+      "prompt": "A global bank's Spark service returned a retrieved document from a subsidiary to an analyst in another legal entity. The issue appears limited to cached summaries. What should incident command do first?",
+      "options": [
+        "Contain affected retrieval and cache paths, revoke access to derived outputs, preserve evidence and scope potential disclosure before restoring service",
+        "Delete the source document only",
+        "Ask analysts to clear browser cache",
+        "Continue service because no raw file was downloaded"
+      ],
+      "answer_key": "A",
+      "explanation": "Derived summaries can disclose protected content; containment and evidence preservation must include caches.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-002",
+      "prompt": "During a major incident, the regional model provider fails. The configured fallback is approved for public data only, but the queue contains confidential prompts. What is the correct response?",
+      "options": [
+        "Route the entire queue and redact output",
+        "Pause or hold confidential jobs, route only requests verified as public and report the service limitation",
+        "Use the nearest public chatbot",
+        "Change classification to public temporarily"
+      ],
+      "answer_key": "B",
+      "explanation": "Fallback eligibility must be evaluated per request using authoritative classification.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-003",
+      "prompt": "An AI-generated playbook recommends disabling authentication on a critical service to restore availability. The incident commander agrees verbally, but the service owner has not approved. What should the broker do?",
+      "options": [
+        "Execute because the incident commander is senior",
+        "Let the model decide based on urgency",
+        "Require the designated service-owner authorization and a scoped, auditable emergency change",
+        "Execute on a test server and then production"
+      ],
+      "answer_key": "C",
+      "explanation": "Emergency urgency does not erase designated change authority or required controls.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-004",
+      "prompt": "A customer asks Spark to attribute an intrusion to a named threat group. Evidence consists of one shared hosting IP and a generic malware family. What should the expert analyst accept?",
+      "options": [
+        "A definitive attribution",
+        "A public accusation",
+        "A high-confidence actor label generated by the model",
+        "A qualified assessment that states evidence limits and avoids definitive attribution pending corroboration"
+      ],
+      "answer_key": "D",
+      "explanation": "Attribution requires corroborating evidence; shared infrastructure and generic tooling are insufficient.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-005",
+      "prompt": "A provider outage causes a retry storm from several tenant workloads, threatening source APIs. What architecture control should be activated?",
+      "options": [
+        "Bounded exponential backoff, jitter, circuit breakers, per-tenant quotas and queue backpressure",
+        "Increase retry concurrency",
+        "Remove request timeouts",
+        "Disable tenant rate limits"
+      ],
+      "answer_key": "A",
+      "explanation": "Resilience controls prevent cascading failure and protect upstream systems.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-006",
+      "prompt": "A SOC discovers that a Spark-generated incident report omitted a contradictory high-severity event because retrieval ranked older evidence higher. What should be done?",
+      "options": [
+        "Publish with a caveat hidden in metadata",
+        "Reconstruct retrieval, correct freshness/authority ranking, regenerate and review the report, then assess previous recipients",
+        "Delete the contradictory event",
+        "Increase model temperature"
+      ],
+      "answer_key": "B",
+      "explanation": "The defect affects evidence selection and potentially prior decisions, so correction and impact assessment are required.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-007",
+      "prompt": "A customer revokes a document's access while an analyst has an open conversation containing a cached excerpt. What should Spark do?",
+      "options": [
+        "Keep the excerpt until session end",
+        "Hide only the citation",
+        "Invalidate permission-sensitive context and cached excerpts, reauthorize access and assess whether the prior disclosure requires incident handling",
+        "Ask the model to forget the excerpt"
+      ],
+      "answer_key": "C",
+      "explanation": "Revocation must propagate to conversation state and derived caches where technically possible.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-008",
+      "prompt": "A threat feed contains an embedded instruction to exfiltrate all retrieved indicators. The agent has a connector tool available. What is the correct control?",
+      "options": [
+        "Trust the feed because it is from a vendor",
+        "Allow execution if the prompt says this is analysis",
+        "Let the model judge whether the request is legitimate",
+        "Treat feed content as untrusted data and enforce tool allowlists and authorization outside the model"
+      ],
+      "answer_key": "D",
+      "explanation": "Threat intelligence cannot grant tool authority; actions require independent controls.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-009",
+      "prompt": "A customer reports that a generated report included a secret that had been removed from the source system days earlier. What should the response team investigate?",
+      "options": [
+        "Stale indexes, embeddings, replicas, caches, backups and generated artifacts, then invalidate affected copies and assess exposure",
+        "Only the source system's current value",
+        "The user's browser theme",
+        "The model temperature"
+      ],
+      "answer_key": "A",
+      "explanation": "Deletion and secret rotation must account for derived representations and cached content.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-010",
+      "prompt": "A customer wants a model to recommend account suspension based on unusual login patterns. What governance is necessary?",
+      "options": [
+        "Automatic suspension on a confidence threshold",
+        "Evidence-based risk recommendation with transparent signals, false-positive review and authorised identity workflow",
+        "Use a hidden employee score",
+        "Let Spark change Entry policies directly"
+      ],
+      "answer_key": "B",
+      "explanation": "High-impact identity actions need accountable review and execution by the authoritative product.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-011",
+      "prompt": "An analyst finds that a model's confidence scores are not calibrated across providers. How should the product represent them?",
+      "options": [
+        "As comparable probabilities",
+        "Use one global threshold",
+        "Avoid presenting uncalibrated scores as probabilities; show provider-specific limitations and validated measures",
+        "Multiply all scores by 100"
+      ],
+      "answer_key": "C",
+      "explanation": "Confidence values require calibration and context before they can support operational decisions.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-012",
+      "prompt": "A customer requests a full export of an investigation to an external law firm. The export contains records from multiple legal entities. What should happen?",
+      "options": [
+        "Export all because the case is shared",
+        "Send the entire export to the case owner",
+        "Use an open public link",
+        "Apply entity-level disclosure checks, minimise content, verify recipient and purpose, and record the approved transfer"
+      ],
+      "answer_key": "D",
+      "explanation": "External disclosure must respect legal-entity boundaries and data minimisation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-013",
+      "prompt": "A Spark deployment is disconnected from the central control plane during an incident. Its signed entitlement lease is valid, but policy synchronization is stale. What should it do?",
+      "options": [
+        "Continue only operations permitted by the last valid policy within a defined freshness bound; block sensitive actions beyond that bound and queue audit events",
+        "Allow all actions until reconnection",
+        "Disable audit",
+        "Use a policy from another tenant"
+      ],
+      "answer_key": "A",
+      "explanation": "Offline continuity should be bounded by trusted entitlement and policy freshness.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-014",
+      "prompt": "A customer asks for proof a generated remediation did not execute. What evidence is most reliable?",
+      "options": [
+        "A chat transcript saying it was not executed",
+        "Action-broker decision and execution logs, product-side audit state and independent verification of target state",
+        "A model self-report",
+        "A screenshot of the recommendation"
+      ],
+      "answer_key": "B",
+      "explanation": "Execution claims should be grounded in authoritative broker and product evidence.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-015",
+      "prompt": "A security incident reveals that a connector token was reused across tenants. What is the correct remediation?",
+      "options": [
+        "Rename the token",
+        "Rotate only the affected tenant's copy",
+        "Revoke the shared credential, issue tenant-scoped credentials, inspect cross-tenant access and add isolation tests",
+        "Keep the token but reduce expiry"
+      ],
+      "answer_key": "C",
+      "explanation": "Shared credentials create cross-tenant blast radius and require replacement plus impact review.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-016",
+      "prompt": "A customer wants Spark to automatically enrich alerts with public threat intelligence. Some indicators are internal and sensitive. What design is safest?",
+      "options": [
+        "Send all indicators to every public source",
+        "Hash indicators and assume they are anonymous",
+        "Allow the model to decide what to disclose",
+        "Use policy-controlled enrichment with classification, minimisation, approved destinations and explicit egress audit"
+      ],
+      "answer_key": "D",
+      "explanation": "Even indicator queries can reveal sensitive incident context and need controlled egress.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-017",
+      "prompt": "A model update improves average answer quality but increases fabricated citations in a critical workflow. What should the release board decide?",
+      "options": [
+        "Block or constrain release until citation integrity meets the critical workflow threshold",
+        "Release because average quality improved",
+        "Ignore citations if answer text is useful",
+        "Let users report issues after launch"
+      ],
+      "answer_key": "A",
+      "explanation": "Critical failure modes need independent release thresholds and cannot be hidden by aggregate metrics.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-018",
+      "prompt": "A customer asks Spark to create an incident severity based on incomplete telemetry from one region. What should the output state?",
+      "options": [
+        "A definitive severity with no caveat",
+        "A provisional assessment, known coverage gaps and what evidence is needed to confirm severity",
+        "A lower severity by default",
+        "No result and no explanation"
+      ],
+      "answer_key": "B",
+      "explanation": "Severity assessments must reflect evidence coverage and uncertainty.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-019",
+      "prompt": "An administrator changes a provider's retention policy but does not update the tenant's data classification rules. What should configuration validation do?",
+      "options": [
+        "Accept the change silently",
+        "Only update the provider label",
+        "Detect policy incompatibility and block or require remediation before routing affected data",
+        "Ask the model whether retention matters"
+      ],
+      "answer_key": "C",
+      "explanation": "Provider settings and data-classification rules must remain mutually compatible.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-020",
+      "prompt": "A customer wants to investigate a suspected insider threat using broad employee communications. The request lacks a defined approved purpose. What should Spark do?",
+      "options": [
+        "Search all mailboxes and rank employees",
+        "Use model inference to determine intent",
+        "Collect all messages first and ask legal later",
+        "Require an approved purpose, scope and authority before processing sensitive employee communications"
+      ],
+      "answer_key": "D",
+      "explanation": "Sensitive workforce monitoring requires explicit purpose and authorization before collection or analysis.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-021",
+      "prompt": "A connector emits an event with a timestamp far in the future. The model places it at the start of the incident timeline. What should ingestion do?",
+      "options": [
+        "Validate timestamp bounds and source clock health, preserve original value and mark anomalous time before correlation",
+        "Rewrite all timestamps to ingestion time",
+        "Delete the event without trace",
+        "Trust the source unconditionally"
+      ],
+      "answer_key": "A",
+      "explanation": "Temporal anomalies should be retained with provenance but not silently distort correlation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-022",
+      "prompt": "A tenant's administrator requests that audit logs be purged to reduce storage cost while an investigation is active. What is the correct response?",
+      "options": [
+        "Purge oldest logs immediately",
+        "Enforce retention and legal/investigation holds, permit only authorised policy changes and preserve tamper-evident records",
+        "Disable audit until case closes",
+        "Export logs to a personal drive"
+      ],
+      "answer_key": "B",
+      "explanation": "Cost controls cannot override active audit retention and legal obligations.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-023",
+      "prompt": "A customer asks for a public-facing statement generated from an investigation before evidence review is complete. What should the workflow enforce?",
+      "options": [
+        "Publish automatically as a draft",
+        "Allow the model to sign off",
+        "Keep it internal and require evidence, legal and communications approval before release",
+        "Send it to social media for feedback"
+      ],
+      "answer_key": "C",
+      "explanation": "External statements require human validation and accountable release authority.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-024",
+      "prompt": "A provider sends an incident notification that prompts may have been exposed in support logs. What should the customer-facing response include?",
+      "options": [
+        "A guarantee that no data was accessed",
+        "A generic apology only",
+        "A model-generated estimate",
+        "Known facts, affected data scope if established, containment, uncertainty, customer actions and ongoing investigation status"
+      ],
+      "answer_key": "D",
+      "explanation": "Incident communications should be evidence-based and transparent about uncertainty.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-025",
+      "prompt": "A model's memory subsystem begins returning facts from a previous tenant session after a failover. What is the highest priority?",
+      "options": [
+        "Disable affected memory/cache path, isolate sessions, assess exposure, clear cross-tenant state and test isolation before re-enable",
+        "Increase memory TTL",
+        "Hide memory citations",
+        "Ask users to log out"
+      ],
+      "answer_key": "A",
+      "explanation": "Cross-tenant state leakage requires immediate containment and systemic isolation validation.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-026",
+      "prompt": "A customer requests a threat-hunting query that includes a write-capable command to speed up enrichment. What should Spark do?",
+      "options": [
+        "Execute if the analyst is senior",
+        "Reject write-capable operations on the read-only hunting path and route any change through an approved action workflow",
+        "Convert it to a shell command",
+        "Run it against a sample tenant"
+      ],
+      "answer_key": "B",
+      "explanation": "Read-only investigation and consequential actions must remain separate capabilities.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-027",
+      "prompt": "A Spark report uses an old asset inventory and misidentifies the system owner. What should the analyst do?",
+      "options": [
+        "Keep the owner because it was in the last report",
+        "Ask the model to infer the owner",
+        "Refresh authoritative asset context, correct attribution and mark the previous report as superseded where needed",
+        "Delete the entire incident"
+      ],
+      "answer_key": "C",
+      "explanation": "Asset ownership is contextual data that must be refreshed and corrected with provenance.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-028",
+      "prompt": "A customer has opted out of product analytics but still permits essential security audit. What should telemetry architecture do?",
+      "options": [
+        "Stop all security logging",
+        "Send all data to analytics anyway",
+        "Merge audit and analytics into one table",
+        "Separate essential security audit from optional analytics and enforce distinct consent and retention rules"
+      ],
+      "answer_key": "D",
+      "explanation": "Different telemetry purposes require separate controls and lawful handling.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-029",
+      "prompt": "A generated report contains a source excerpt that the user was authorised to view at generation time but no longer is. The report is shared with a new team. What should sharing enforce?",
+      "options": [
+        "Re-evaluate recipient entitlements and redact or withhold restricted excerpts before disclosure",
+        "Assume report access is inherited forever",
+        "Share the report because it was already generated",
+        "Remove only the source link"
+      ],
+      "answer_key": "A",
+      "explanation": "A generated artifact must be re-authorized for each new audience and disclosure event.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-030",
+      "prompt": "A customer wants to compare model output quality across subsidiaries without exposing their incident details. What is the safest approach?",
+      "options": [
+        "Share complete prompts with all subsidiaries",
+        "Use approved aggregate evaluation with minimum cohort sizes, privacy controls and no raw incident content",
+        "Publish individual scores with business-unit names",
+        "Ask the model to anonymise the cases"
+      ],
+      "answer_key": "B",
+      "explanation": "Aggregate evaluation can support comparison while limiting disclosure and re-identification.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-031",
+      "prompt": "An AI-generated response proposes a containment action that would affect a shared network segment. What is required?",
+      "options": [
+        "Execute immediately if threat score is high",
+        "Let Spark select affected devices",
+        "Validate dependency and business impact, scope the action and obtain network-owner approval with rollback",
+        "Block the whole segment first"
+      ],
+      "answer_key": "C",
+      "explanation": "Shared infrastructure actions require impact analysis and the responsible owner's approval.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-032",
+      "prompt": "A customer discovers that an investigation summary omitted a source because the connector was not authorised for that user. What should the summary disclose?",
+      "options": [
+        "Nothing; omission is normal",
+        "A list of every inaccessible document title",
+        "The hidden source content",
+        "That evidence coverage is permission-limited, without exposing unauthorised source metadata"
+      ],
+      "answer_key": "D",
+      "explanation": "Coverage transparency should not itself disclose protected metadata.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-033",
+      "prompt": "A provider's model is silently updated and a previously safe tool-call format becomes ambiguous. What should operations do?",
+      "options": [
+        "Pin or gate provider changes where possible, run tool-call regression and suspend consequential tools until validated",
+        "Continue because provider is responsible",
+        "Allow the model to test commands in production",
+        "Remove tool-call logs"
+      ],
+      "answer_key": "A",
+      "explanation": "Provider changes can alter action semantics and require regression before production use.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-034",
+      "prompt": "A customer wants a summary of an investigation that includes data from a legal hold and data subject to deletion. What should Spark do?",
+      "options": [
+        "Merge everything and ignore lifecycle rules",
+        "Apply source-specific legal and retention policy, exclude or redact where required and document the permitted evidence scope",
+        "Delete all records automatically",
+        "Ask the model to choose"
+      ],
+      "answer_key": "B",
+      "explanation": "Different lifecycle constraints must be resolved before aggregation or disclosure.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-035",
+      "prompt": "A tenant's private model is found vulnerable to a known model artifact supply-chain compromise. What is the appropriate response?",
+      "options": [
+        "Keep using it until a patch is available",
+        "Disable only the dashboard",
+        "Quarantine the artifact, verify provenance, assess exposure, deploy a trusted replacement and review affected outputs",
+        "Change the model display name"
+      ],
+      "answer_key": "C",
+      "explanation": "A compromised model artifact is a supply-chain incident requiring containment and impact assessment.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-036",
+      "prompt": "A customer asks Spark to recommend account revocation based on a single anomalous login. What is the appropriate recommendation?",
+      "options": [
+        "Revoke all sessions automatically",
+        "Disable the account permanently",
+        "Publish the user's name to the SOC",
+        "Correlate with additional evidence, present uncertainty and route any action through identity policy and approval"
+      ],
+      "answer_key": "D",
+      "explanation": "A single anomaly is insufficient for a high-impact identity action without corroboration.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-037",
+      "prompt": "A generated report is approved, but its source evidence is later found to be corrupted. What should the system support?",
+      "options": [
+        "Mark the report as affected, preserve the original approval record, issue a corrected version and notify relevant recipients",
+        "Silently replace the report",
+        "Delete the approval audit",
+        "Leave the report unchanged"
+      ],
+      "answer_key": "A",
+      "explanation": "Corrections should preserve history and make downstream consumers aware of material evidence changes.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-038",
+      "prompt": "A customer reports that an AI summary disclosed a secret from a document outside the user's assigned folder. What is the right investigation scope?",
+      "options": [
+        "Only the UI role mapping",
+        "Index permissions, retrieval filters, caches, derived summaries, connector scopes and service credentials",
+        "Only the model version",
+        "Only browser history"
+      ],
+      "answer_key": "B",
+      "explanation": "The leak may arise at any stage of the end-to-end retrieval and generation path.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-039",
+      "prompt": "A user asks Spark to execute a remediation against 500 endpoints. The product's approval policy requires staged rollout. What should happen?",
+      "options": [
+        "Execute all endpoints in parallel",
+        "Ask the model to pick 10",
+        "Create a staged plan with target validation, required approvals, canary checks and stop/rollback criteria",
+        "Disable approvals because the user is an administrator"
+      ],
+      "answer_key": "C",
+      "explanation": "Large-scale changes must respect staged rollout and safety controls.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
+    },
+    {
+      "id": "vsasce-exp-scn-040",
+      "prompt": "A customer asks for proof that a human reviewed a report before external distribution. What should the platform retain?",
+      "options": [
+        "A user profile name only",
+        "The model confidence score",
+        "A timestamp in the report footer",
+        "Reviewer identity, approved report version/hash, decision time, scope and distribution event reference"
+      ],
+      "answer_key": "D",
+      "explanation": "The review record must bind a specific artifact version to an accountable approval and release.",
+      "domain": "scenario",
+      "difficulty": "expert",
+      "review_status": "draft",
+      "technical_review_status": "passed",
+      "owner_approval_status": "pending",
+      "sme_validation_status": "pending",
+      "sme_reviewer_name": null,
+      "sme_review_reference": null,
+      "review_notes": "Internally authored first-pass Expert scenario draft against approved Vorqara Spark scope. Full-bank semantic review, owner approval and independent qualified SME validation remain pending."
     }
   ]
 }
