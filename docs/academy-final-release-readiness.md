@@ -489,3 +489,10 @@ Live database verification confirms:
 The import RPC now preserves only the internal technical-review status and review notes supplied in the controlled seed bank. It always forces owner approval and SME validation to `pending`, keeps the review status at `draft`, and writes an audit event with the imported and internal-review counts. A transaction-only test verified this behavior before the full imports.
 
 The live database constraint requires question prompts to contain at least 40 characters. The import RPC, question editor RPC, individual bank validator and cross-bank quality gate have been aligned to that same minimum. Spark Associate question 193 was expanded to satisfy it. This prevents an administrator from receiving a misleading validation pass followed by a database constraint failure.
+
+
+### Certification bank import and prompt-validation CI — run #230
+
+Run #230 passed after the 40-character prompt rule was aligned across the database, import RPC, question editor RPC and repository validators. The run passed targeted lint for the updated lab and organisation surfaces, the 18-programme catalogue validator, the zero-warning cross-bank quality gate, all 18 individual 200-question bank validators and the Next.js production build.
+
+A transaction-only editor test also confirmed that editing a question resets technical, owner and SME review states to pending, as required by the governance model; the transaction was rolled back and no live review state was changed.
