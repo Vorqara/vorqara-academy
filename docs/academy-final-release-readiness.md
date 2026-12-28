@@ -397,3 +397,13 @@ A fresh Supabase advisor run and targeted SQL checks were completed after the re
 - A live transaction-only test verified that partner/MSP organisation course discovery returns an empty catalogue and assignment attempts are rejected before any assignment/enrolment write until authoritative Vorqara One entitlements are connected.
 - The same test verified that corporate free-course discovery remains available. All temporary test records were rolled back and a follow-up query confirmed zero test organisations and assignments remain.
 - The live fail-closed migration source is committed at supabase/migrations/20261228012306_academy_partner_msp_entitlement_fail_closed_v1.sql. The lesson policy optimisation is committed at supabase/migrations/20261228013322_academy_lesson_preview_policy_dedup_v1.sql.
+
+
+## Cross-bank question quality gate and lint baseline — 28 December 2026
+
+- Added `scripts/audit-certification-question-quality.mjs` and the `validate:certification:quality` npm command.
+- The gate scans all 18 draft banks together, checks for globally duplicated question IDs and normalised prompts, validates question structure and explanations, and flags repeated option sets, unusually short prompts and obvious gimmick distractors for human review.
+- GitHub Actions run #190 passed both the complete 18-programme catalogue validator and this cross-bank quality gate.
+- The initial attempt to add the repository-wide ESLint command to the release CI exposed an existing lint backlog: 52 errors and 39 warnings across older UI files (including root-navigation anchors, explicit `any` types, unescaped text and a React effect pattern). This is separate from the production build, which is already type/build checked by `next build`.
+- To avoid blocking the actual release build with a newly introduced unrelated lint gate, the ESLint step was removed from the release workflow. The existing `npm run lint` command remains available for a dedicated cleanup pass. The lint backlog is not represented as fixed.
+- The cross-bank quality gate is structural and heuristic only. It does not prove technical correctness, a uniquely defensible answer, appropriate difficulty or SME acceptance. It does not change any question's review/owner/SME status.
