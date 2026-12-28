@@ -14,7 +14,7 @@ export async function POST(req:NextRequest){
    const programmes=catalogue?.ok?await catalogue.json():null;
    const target=Array.isArray(programmes)?programmes.find((p:{id:string;credential_code:string;level:string;product:string})=>p.id===b.program_id):null;
    if(!target)return NextResponse.json({error:"The selected certification programme could not be verified."},{status:400});
-   if(target.credential_code!==b.programme.code||target.level!==b.programme.level||target.product!==b.programme.product)return NextResponse.json({error:"The selected JSON bank does not match the selected certification programme."},{status:400});
+   if(target.id!==b.programme.id||target.credential_code!==b.programme.code||target.level!==b.programme.level||target.product!==b.programme.product)return NextResponse.json({error:"The selected JSON bank does not match the selected certification programme."},{status:400});
   }
   const r=await supabaseFetch("rpc/academy_admin_import_certification_questions",{
    method:"POST",body:JSON.stringify({p_program_id:b.program_id,p_questions:b.questions})
