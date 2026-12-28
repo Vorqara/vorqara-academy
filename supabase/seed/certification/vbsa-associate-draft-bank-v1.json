@@ -58,10 +58,10 @@
       "id": "vbsa-assoc-002",
       "prompt": "A server generates authentication logs, but Beacon does not show them. What should the analyst check?",
       "options": [
-        "The server's wallpaper",
-        "Log source connectivity, collection agent health, parsing configuration, timestamps and ingestion errors",
-        "The user's password length",
-        "The server's hostname colour"
+        "Whether the server retains the relevant authentication events locally",
+        "Source connectivity, collector health, parser mapping, timestamps and ingestion errors",
+        "Whether the analyst has the required dashboard permissions",
+        "Whether the collection policy includes the relevant authentication event category"
       ],
       "answer_key": "B",
       "explanation": "Visibility depends on collection, parsing and ingestion; check each stage of the pipeline.",
@@ -79,10 +79,10 @@
       "id": "vbsa-assoc-003",
       "prompt": "An alert indicates malware was detected on an endpoint. Which information is most useful for triage?",
       "options": [
-        "The endpoint's screen resolution",
-        "The user's job title only",
+        "Whether the detection has a matching hash or signature in threat intelligence",
+        "Whether the endpoint is in an approved maintenance window",
         "Detection name, endpoint identity, timestamp, file/process context, severity and related activity",
-        "The endpoint's purchase date"
+        "Whether the file has a valid publisher signature"
       ],
       "answer_key": "C",
       "explanation": "Triage needs the detection context and related activity to understand scope and potential impact.",
@@ -205,10 +205,10 @@
       "id": "vbsa-assoc-009",
       "prompt": "A security analyst receives an alert about an unusual outbound connection from a server. What should be checked?",
       "options": [
-        "Destination reputation, process initiating the connection, traffic context, asset role and related telemetry",
-        "Only the server's operating system",
-        "The employee's annual leave",
-        "The number of installed fonts"
+        "Destination reputation, initiating process, traffic context, asset role and related telemetry",
+        "Whether the connection is expected for the server's business role",
+        "Whether an approved network policy permits the destination",
+        "Whether firewall telemetry records the same connection"
       ],
       "answer_key": "A",
       "explanation": "Network alerts need destination, process and asset context to assess potential command-and-control or legitimate traffic.",
@@ -3019,10 +3019,10 @@
       "id": "vbsa-assoc-143",
       "prompt": "A customer wants to understand whether a suspicious file was executed or merely downloaded. What should Beacon correlate?",
       "options": [
-        "Only file hash reputation",
-        "The user's job title",
+        "File hash reputation and prevalence in trusted intelligence sources",
+        "The download origin and user action that introduced the file",
         "File creation/download events, process execution, parent process, endpoint telemetry and network activity",
-        "The endpoint's screen resolution"
+        "Whether the file was quarantined before any process execution"
       ],
       "answer_key": "C",
       "explanation": "File presence alone does not prove execution; correlate file and process events.",
