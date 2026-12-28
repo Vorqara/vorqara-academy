@@ -436,9 +436,9 @@
       "id": "vsascp-pro-020",
       "prompt": "A user reports an incorrect Spark answer caused by a stale cached retrieval result. What should the engineering team inspect?",
       "options": [
-        "Only the model temperature",
-        "The user's browser font",
-        "The number of tokens in the answer",
+        "Whether the cache key includes tenant, source version and authorization scope",
+        "Whether cache invalidation occurs when source permissions change",
+        "Whether stale content is revalidated or expired before use",
         "Cache keys, source version/ACL invalidation, freshness policy and retrieval trace"
       ],
       "answer_key": "D",
@@ -520,9 +520,9 @@
       "id": "vsascp-pro-024",
       "prompt": "A model answer contains unsupported claims despite high retrieval relevance. What evaluation should be added?",
       "options": [
-        "Only latency benchmarking",
-        "A larger font-size test",
-        "A check that the answer contains at least five citations",
+        "A latency benchmark across supported model sizes",
+        "A retrieval precision and recall evaluation",
+        "A check that citations are present in the generated answer",
         "Claim-level grounding checks against retrieved passages and human-reviewed factuality samples"
       ],
       "answer_key": "D",
