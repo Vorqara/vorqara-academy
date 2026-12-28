@@ -161,3 +161,40 @@ If the 28 December release proceeds before certification banks, labs, instructor
 - The interface supports review outcomes (reviewed, passed, needs revision), an optional 0–100 score and required written feedback. The API validates the request and checks the signed-in Academy staff administrator role.
 - The live review RPCs are SECURITY DEFINER with an empty search path; anonymous EXECUTE is false and authenticated EXECUTE is true. The review function independently checks `private.academy_staff` for the admin role, validates status, score and feedback, and records reviewer identity/time.
 - Live data check: six practical labs exist and all six are published; there are currently zero learner submissions and zero instructor records. Therefore, the workflow is implemented and its database permissions/function guard were inspected, but a real instructor/learner end-to-end review has not yet been exercised.
+
+
+## Superseding consolidated status — 28 December 2026
+
+This section supersedes earlier point-in-time counts and readiness notes above where they conflict.
+
+### Professional certification banks
+
+- All 18 canonical certification bank seed files now exist on the feature branch.
+- Each contains exactly 200 questions: 60 technical, 60 architecture and 80 scenario questions. Total: **3,600 draft questions**.
+- Repository-wide structural validation was performed against all 18 files: 18/18 passed the structural checks, with no missing banks, invalid programme metadata, duplicate IDs/prompts, invalid option sets, invalid answer keys, short explanations, wrong difficulty, incorrect domain composition or changed draft governance state.
+- Answer-key distribution is within the validator's accepted balance range for every bank.
+- This is structural validation only. It does not prove every question and answer key is semantically correct, unambiguous or suitable for a high-stakes examination. Full question-by-question semantic review remains required.
+- All 3,600 questions remain drafts. Owner approval and independent qualified SME validation remain pending. No questions have been imported beyond the previously recorded partial Flock Associate import (151 draft questions); no programme is published and no professional certification exam is open.
+- The certification publication gate remains closed. The seed banks must not be exposed to learners or served in live exams.
+
+### Current implementation and release boundaries
+
+- The expanded Academy source is committed to the feature branch `academy/expanded-ecosystem-rollout`; it is not merged to `main` and is not the current production release.
+- The branch currently compares as 473 commits ahead and 2 commits behind `main`. The two commits on `main` include an older, incomplete 108-question Flock Professional seed snapshot. The feature branch contains the more complete 200-question Flock Professional snapshot. This divergence must be reconciled deliberately before merge; do not overwrite the newer feature-branch bank with the stale main version.
+- The latest Vercel status is a failure caused by the account's deployment-rate limit. No production deployment was made from the current feature branch. The previously successful preview deployment predates the final 18-bank completion and later documentation commits.
+- The Academy CI workflow is configured to validate each certification seed bank and run the Next.js production build. A fresh CI run for the latest final-bank commit has not yet been confirmed in this status check. Do not claim the latest source passed CI until the corresponding workflow run is green.
+- The feature branch must undergo the final merge-base reconciliation, current CI/build, deployment preview smoke tests and responsive/browser QA before production release.
+
+### Remaining release gates
+
+1. Full semantic answer-key and question-quality audit for all 3,600 draft questions.
+2. Product-owner approval and independent qualified SME validation. These are separate gates; internal AI-assisted review is not external SME validation.
+3. Decide whether to import reviewed/approved questions into Supabase. No bank is eligible for publication until the full 200-question bank for that programme passes all approval gates.
+4. End-to-end learner/instructor/admin testing for authentication, course access, practical submissions and reviews, event registration/attendance, instructor resource upload/review/playback, organization assignments and certification exam integrity.
+5. Integrate Partner/MSP product-subscription entitlements with authoritative Vorqara One APIs. Current Academy organisation course assignment supports published free courses but does not yet verify active Vorqara product subscriptions.
+6. Build or connect isolated executable lab infrastructure. Current six labs are guided synthetic exercises with written reflections and admin review; they are not isolated executable sandboxes.
+7. Complete event recording ingestion/replay and meeting-provider integration. Current Instructor Learning Studio supports manual resource uploads, but no verified event-specific recording ingestion pipeline or configured live meeting provider is in place.
+8. Configure branded email delivery and Paystack/FX checkout after the user's planned next-week setup. Payment remains disabled.
+9. Complete responsive UI/browser QA, merge reconciliation and final production deployment after the Vercel daily deployment limit resets.
+
+**Release decision: NO-GO for describing the Academy as fully production-ready or opening professional certification sales/exams. The feature branch contains a substantially expanded implementation and all 18 structurally complete draft banks, but the release gates above remain outstanding.**
