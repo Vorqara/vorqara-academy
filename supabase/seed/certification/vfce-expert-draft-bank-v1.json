@@ -3482,9 +3482,9 @@
       "prompt": "A customer reports that a newly rotated endpoint credential works in one region but fails in another. What should the identity owner investigate?",
       "options": [
         "Credential propagation and version state, regional caches, issuer/key trust, endpoint binding and revocation timing",
-        "Whether the endpoint has a different wallpaper",
-        "Whether the customer has a different billing plan",
-        "Whether the user has changed their password"
+        "Whether regional clocks are synchronised and timestamps are within the accepted tolerance",
+        "Whether endpoint policies are consistent across regions",
+        "Whether a regional deployment is still using an older credential policy"
       ],
       "answer_key": "A",
       "explanation": "Regional credential failures often involve propagation and trust-state divergence; diagnose lifecycle consistency before weakening validation.",
@@ -3985,10 +3985,10 @@
       "id": "vfce-exp-189",
       "prompt": "A customer experiences an unexpected increase in endpoint isolation after a detection model update. What should the product owner investigate?",
       "options": [
-        "Model and rule version changes, confidence calibration, policy thresholds, action authorization and affected endpoint cohorts; halt unsafe automation if needed",
-        "Whether the dashboard font changed",
-        "Whether the endpoint inventory count increased",
-        "Whether users have accepted the new terms"
+        "Model and rule version changes, confidence calibration, policy thresholds, action authorisation and affected endpoint cohorts; halt unsafe automation if needed",
+        "Whether the new model version changed event classification or confidence calibration",
+        "Whether the rollout included a different endpoint cohort",
+        "Whether policy thresholds changed in the same release"
       ],
       "answer_key": "A",
       "explanation": "A surge in disruptive actions requires immediate analysis of model/rule changes and authorization; unsafe automation should be constrained.",
