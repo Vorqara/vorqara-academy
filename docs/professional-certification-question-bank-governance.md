@@ -97,3 +97,10 @@ A new npm run validate:certification:all command checks all 18 canonical program
 - Sixteen previously authored bank snapshots carry `technical_review_status=passed` as an internal first-pass status. This is not product-owner approval, independent SME validation or a substitute for the full semantic answer-key audit.
 - The newly completed Spark Professional (VSASCP) and Spark Expert (VSASCE) snapshots deliberately retain `technical_review_status=pending`. Their structural validation passed, but their full technical/content review has not yet been completed.
 - Across all 3,600 questions, owner approval and independent qualified SME validation remain pending. No bank is publishable.
+
+
+### Programme identity integrity check — 28 December 2026
+
+- The live Supabase certification catalogue was queried for all 18 programme UUIDs, product names, codes and levels.
+- All 18 seed snapshots now match the authoritative programme UUID, credential code, product and level exactly. Three stale/missing programme UUIDs were corrected in the Beacon Professional, Beacon Expert and Flock Expert snapshots.
+- The repository-wide validator now checks the programme UUID against the canonical 18-programme mapping, and the admin JSON import flow checks the file UUID against the selected live catalogue record before importing.
