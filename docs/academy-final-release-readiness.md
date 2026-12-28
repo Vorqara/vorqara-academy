@@ -246,3 +246,12 @@ This section supersedes earlier point-in-time counts and readiness notes above w
 - Verification query confirms the only remaining client DML grants are the three policy-backed tables above; no anon DML grants, no client TRUNCATE/MAINTAIN grants and no client sequence access remain.
 - The seven RLS-enabled/no-policy advisor INFO findings remain intentionally locked tables. They now have no direct client DML grants; access is through guarded RPCs only.
 - Security advisor result: no anonymous SECURITY DEFINER function warnings. Remaining authenticated SECURITY DEFINER warnings correspond to application RPCs with internal user/staff/tenant checks. Leaked-password protection remains the separate Auth configuration warning.
+
+
+### Default privilege safeguards for future migrations — 28 December 2026
+
+- Future tables created by the Academy migration owner (`postgres`) in the public schema now receive no default client SELECT or DML grants. Future sequences receive no anon/authenticated access.
+- Future public functions created by `postgres` no longer receive default EXECUTE from anon/authenticated or PUBLIC. Each new RPC must explicitly grant only the roles it requires.
+- Future functions/tables/sequences created by `postgres` in the private schema also default to owner-only access.
+- A transaction-only probe confirmed a newly created private function is executable by its owner but not by anon or authenticated; the probe was rolled back.
+- These default-privilege changes apply to objects created by the Academy migration owner. Supabase-managed objects owned by platform roles remain under Supabase's own privilege lifecycle.
