@@ -450,3 +450,14 @@ All 18 are synthetic, guided simulations. They do not provision isolated executa
 The cross-bank quality gate on CI run #203 reported 26 human-review warnings (25 questions with implausible/gimmick distractors and one unusually short prompt). I reviewed and revised all 26 flagged questions across the affected draft banks. During that review, I also found and corrected one answer-key mismatch in VFCA Associate question `00000155-f10c-4a01-9a01-000000000155` (correct answer is option B, not C).
 
 The corrections are itemised in `docs/certification-question-bank-quality-corrections-2026-12-28.md`. Draft, owner-pending and SME-pending governance states were preserved. These edits are an internal focused correction pass, not a full semantic audit of all 3,600 questions and not independent SME approval.
+
+
+### Post-correction certification quality gate — CI run #216
+
+After the 26 flagged items were corrected, GitHub Actions run #216 passed:
+- Complete 18-programme catalogue validation.
+- Cross-bank quality audit: 18 banks, 3,600 questions, zero duplicate question IDs, zero duplicate normalised prompts, zero repeated option sets and **zero remaining heuristic quality warnings**.
+- All 18 individual bank validators.
+- Next.js production build.
+
+This result means the configured structural and heuristic checks are clean. It does not replace a full expert semantic audit or independent SME review. The two Spark higher-level banks remain explicitly pending internal first-pass technical review; all 3,600 questions remain founder/owner-pending and SME-pending.
